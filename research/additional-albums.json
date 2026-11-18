@@ -1,0 +1,905 @@
+[
+  {
+    "id": 4530,
+    "messages": [
+      {
+        "id": 4520,
+        "text": "",
+        "date": "2026-11-01T11:48:44+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/pjl1mRdB2E6a627GR8m5HvTL2e0E7A1UsfSm-NqhHKobZj6mYJFVE2MhlykoikjFjiDoCPs_RqNGi1SSVf2aP8eSdd5MuMH0gks5cKkWpleE6oeoKDE5PvW28Dhg5CDmSDGD4xBW9sKP3V0R0vL2kk-aT4tQ-WHqHCdQxkFK-vU_d-xgs0dvZ9OCTHlcM8ftblHMyvjRQz9za7edcVdlFvk9Fov_NJHu8RKTRS9-T3ka9x3nV6Tld6yb4iimE7TDlZdUtMQmlhevnxc0y0bs9q80RsvvYEoC0YSDVDoVahdFzleoTLbC-csWIJNa2pI-NEMY0AEOHyhgZ7It0-q3_A.jpg",
+            "post": "https://t.me/tsymbalovmarket/4520?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/nAQlVgnuOaRb6kKhb0zqp7DaR22zdu9RL0XdZOGdsAtIafOpF3zLcTPIXtTH0ENHFr2bb6x9oYKL60Qj_yPMWIITxsGUoILBOts9ZhOLZCgcx-LDHG28uahKT_apThKp8OZhwKE533xKUIheG8P9YmQ9rPxfeVTcNXOnFrbY-Mj2AgBcVQEouDwXVzkdZWaRX2_AzLKT2jtYr-pDquo_VrbLZr9zQc-8t2wH-MPtHH586L610soTvVb0-SY3_qSLRoZfDj7Ts9IPvkKy0PwWCi54PYFPYzU_0DSxyHG5BVIDxQCXBHy5S6e25iaTHt2tPIPonch63opnqd3M2iG-jA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4521?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/nSoApJVx3IgAJeE1h274MylAxyDESLz8MNT4j4uwtg6I20PWcXyh9K4VGwfKLn-5fgqrAOq9JnJz1-o5nUT2kdMLS6cYl0HPnvaofyqubK9ZI3O8v-cvBjbkU8GvOo8EzaQfs7CyWyd6fO1Nr_4Tr7mQCWe44gCcMviWTcm8xX6cjVvZFzVpsdjFPD874DrgVjCW0LpkL5TT8bVlERpaqAyf2xVzpeq7Hkt8-wBsceAQBzmfrOwXfU7weCPfUVbI96Z5SuvS15D48Ju63PwzIrwwjZWbMsic5J31VdyXCiDBdL2he2EHXCX8-Tmfdfc7Typ6JqPXAzI79cuWfihn5Q.jpg",
+            "post": "https://t.me/tsymbalovmarket/4522?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/fFkkmMrG_kvug3cJHqhXwDMWZ005mqtiG_KJ0kyMMVMV7dO_eLaYyvCTdTS6_gBekEHij2R2Pyl1vLfqL6u_-Vmlcy63FGw5u1l5OyM5N35WODze1SekFCX_TnD7PGXuBsA45BDx6Gyvg12d2MRwa3I6sdij-jIwIpWv-CoTABnykNh87li2nwFUTUlW3ihXLnH3rIV0iFX-QeKmmCv-wYLVmHjFXLtDdsrOo4Hwj3BZM8UzfeuP0JT-j2fmo80WG86WE5f2awbZu8_cfD3XIEHEOtuG6eJnXOhuDTSfTfPpouN8T6drCRycz3_NsIYYhIcKwoJn7hFXiBKzIZBzTQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4523?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/MXbl1Ii9O8FfRZ1Kom0vhxZwoqCoZUNkw9ReGZK0P0lo1LRgAE4Vds2JPo1LKc09d5QWaVoiPKLtyIa80jd3wfkJml-NwjZQ5si8eCiTuMt3Tn_zTTGFEQu7fMaIGEeH-_87eJzmwhKI9ZvlNqgYaEV3o_1iqafh-qSV7dcIH1xPVX01QJPBz_npCDh3h9YE6DfH60DSVU22aENGFegA6cFZDP80hS_cCOQwWK95ew9TyrAB_yVxbvJXmu6VjhByeI9tJRA1ZrL9VuPT8tee3Kht49orLwSTp0V222l_jRtyqWQlsKo6vAMZ_18EhsdB7PBQFEGan74-sJk1mQXLvA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4524?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/GKO-ST49e0W1ypi6rTDNE5IKVC66pCn81IJkeW1E96rU6gqSjGnmWR1R7SuD8XUp2LsXQ4fbHVUZDqrH-tefbb_mBPcNko7wmr_fdmc-sUh99p5iCVZUNwpKi04EVEbob-T9l3aHSGBP8dbCBTnpv3KgWRcS7tb0Ppadd_0QpJusWmFeo6oHr0dIJaBIKXhvZzKhcXQd607x2_xc4lVVOx4gv9JkjZY5RTAcTJW9pBAJqPGAvWF9UDjdrMiKJkBWbhN_BWG6jonq5OBVf9b37RSlUVIsNGeLzVl1K-YSVYMMNHV_2gdwml9jtA2C8cLUWNGo_lF3aF-ftsRHCsm81A.jpg",
+            "post": "https://t.me/tsymbalovmarket/4525?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/i5JzXXYLdcb43bKsXtqV8tvVrddQ7hTEMcc9nrg9dgbbtH0glcAoVq6oUS8xt8VRp120_7O45GcgXpk9QCU3rxx2Io7COub1_qKUk6JOtJEmNncOAsEew986kATVrJ4ftuB_HuN210plAVPtb2H9S6YcRLf9jYghcbkeuM5bo7kpIugP4bzJf4A0sy8aXzrLpNZAgGH0mGGnGV3UkOjRxFTGV6F0IkOM5nqKZ_RiSLFUIgDQgdXFGl1HmwVcCDQKV98m-cfnQrYrW7GTPGxonRToYfM6D4kcnpkDy2_ogg5hSp39mwYOI5ymwMbvoxE8ssrcSxKUrZk6div8jLmM_w.jpg",
+            "post": "https://t.me/tsymbalovmarket/4526?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Hipfu2cAqLbJSjhecmT7GxGMWpj8zmnoQQBKo9gwCdIlSTdI-DS4sN6Em5CsLEvvQRNpb4gpLXuUS5Go_BVny1yP9DxlrcWcUU5mKpKSiv6mdY44P_tXpS6M4Kz0NInbc-T9csveac3F4QEd-jo_d0j-5gq3nQ9qbwJOuYrd643qjVAbA3k1jAU9A1QQ9EroL7aDW85X9uB_4AN9w6k2fUbfK10j18eLIgbCHC6ga-ea6Yp40I_0YuKH_4BIujBKjNZBfx0IfDXPVnOfmwMWC6Hv58m6zqkrerTHzV81fjSmIhboQdtSYbtG7S1nSKleFdDK4PQT4VTGUUTZtPFNsw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4527?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Y_JNOASpas3fxjGVHCzyUSgGFf6jU-hV69LoNophZ9XCbglUuywUWMNLjepSFK2b_y1rfIwdH67LCb7asC3LHTfMH782ea3YeRKMfbHn3nqsyf1BuAZ1L3AZW4fbYi0QMxFlBWTO2rRj3Np60kC2yvCjzUaT5cvCo1huEKTFvrxy65uLJ2KIrYWJtILpOxCPlAGCrgUnk1MuH5mWBlZUSqjPAhi_CaJOBR0IBPaDQNZPUu031AOCWLsr_sj5MY_XdqUHHbImv_HePdCsyw5l_zyYucFhVGN_1mnVSgt2pP53_pYSgbSoMkJjnORjHwrgPobRVlUT7lVu69nV7dNP6Q.jpg",
+            "post": "https://t.me/tsymbalovmarket/4528?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/aZ0FvX9UKMvr67l1GjDwFu136x8ekwtYqVh4y59p4u2NJxH_BcopJ2WvdSa-CtEgbYm-eg7gRsSOAPDuHo37fG4kZ7SLpFbPXPnG2bT_OLTiO9a_h4d6pTDTEQleHZFR10RjpUFkMFBvZO40MFfVtlEH22N2T-O8i6_wsmHpKkwSR1uAGmiwICfWeVwT2STMueSvg5Fujfmxl1Iiwu2Gjd0SYhs4sj7pNsGNhylo9YTVKqeUIqcQdntAxJHHpP9io3qLJ_oSUXM-OR1aLe_vSO0wqDF5TRK5gigSwkZaWsCJqbjdgGd9AiOzMdIVXtXMHX4iAFUI5rG_LuSECnfPGg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4529?single"
+          }
+        ]
+      },
+      {
+        "id": 4530,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Доступна к заказу в формате офф-маркет предложения: <br><br>16M Bianco Avus<br>4 791 км<br>Без окрасов<br>499 машин выпущено<br><br>Хорошее предложение по цене, инвест потенциал х1.5-2 в среднесрочной перспективе.<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\">@tsymbalov_manager</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49 (Цымбалов Классика)</div>",
+        "date": "2026-11-01T12:29:33+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/N-H3skViLSnPPtvMBMfHYtszmlcbtk8MD_JEmrrEipmY8ApRCmJgvV0aUcgL20gggk0siK3vcBcdmghHL0fbUlJSTimqIdS6ybD4JzYdhFa6N4IVX8IumZ2-noRcAxAW_aMJoUkw3LrexEjelkvIRiXwU9okRswwdv5Xv1JtCqSwrbSoqct_UFbHxSrU--Bq__DzCb0Cs7TK-3Da1Ai0LNaAIhNfAeiy8xGlSCosV38Qe0X_NpXI3nanxVQUuUz9QLbm-oFNOtaCh1bCH3RQKsN847EFS5N_nBBbz3jV35HOIlOExIrcXCNnFdX1ez47tNRt7KQW--rdNh19T1f-rg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4530?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/V1203ToVeRy3VsMBQCdkgPvJk7_Oz4Z5QevZgLncMXrhXUCIiDl35njL-o-x9b1oTfw0yiUme4DudxxJ6nPvk3EUzM_MRCnZef7OjfZhemR8GJoJZPRE11IptSXIfbY4OYlxd_OnvlM2L2Z0kSy_A_OLWhI1SIzl2nVT0ZfpRlXVHWjOmgMrpdWBd5YY_3vp2gV9ghLwPevhmHHiSrOBPiT3M-fvhmRHSyyrqG-CCKXqHv1ZCs8Ttnc-LQxyyAhURycIApCb4lEb4MObNqDml-vBl4SJ4F55Qhegsno7a-rmCC_5fnok-PhVYL-9GI_uZYrCBBGxRFwD8HVAYQxOWw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4531?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/BVhysq9ZNn3d3Gpq0gt6xXGODxeIgC2iEF9XbjbymCht3cvae0wowwWP8Endsrewfyzx-MnZBJOOfU-fac1GN8A32QFQuARu6AYow_RK0IMKtLt5kN6D2AMvnzfmYJRg9_vz4ig7GI-XRFFEfhjbFm-doIZpd17nGp-YzDvtn_V3zG1r5evRwdpg8ofewomMCc3fzQwBjdxhdiTkLLYq4KHRIEbsf4pHoymALrDwBx1n50kl4AqoThox_QbXva6OZvg3XxoC57WXW-qFsqOjasA-9FonCnOW6NfGgVDmpu4mbAQTTid8lmFE5sFcOo2LkTwT4FF0pP2XhCKIqHcmZg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4532?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/BlrvkspRS7y6BN_SdENKJHrxrQmOgxTCtZkc3DL0VDheTDZ9xXqusxoKA6ign5HfBDwBbWwVPLd9E11f_8EpDZWRoG9d-c8rGHues3jSjdI2-GzQJgk4hIui-hjq6DKodP2Yjaacd7l5ATZtL6ErVDpnEmETRCheOMOEqoXNRXjd_gbBSJyRn-f3vzUMQUZLUEbUR-GcT6zFRg9xmq57ctNVRXF3iH2a7m7WRW1UR0-wJlosPkr5U99hJMI3nNrvpaxvw6ikbER9T6ANzo_owTsJFJT2UzByqojANzB4K-5ZqZBILbqM8nO-d8RXmhX98vWBw19pQ_qcebXu8w7qJw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4533?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/SILBft1vzWsiCpGg78DnzBVkYt7iHsO7CNM0-EnyNoWjUqQbHOO3sELieI1x9xud2T8pweRU3tHj-3ExFfe8kqn-IxoUlMxt7B8-zjsikOfx8OZFu6i0cR7cY41p65FEqt5DyZOSodCeRQTNGaqzNEpJ8c1Yy6U7ihOUfK0VfeMsA8-qiSDaIHY2fytVufhR5DB3JEPeR5mJHz0QKrpjLISGHUWjAPnWin8yhgAxo3wOoNIBQmsq5HPXzeOMixtKZkua_h3R-sAcmDWNopnG56R83TOA8H99GoezVy9xzwk45s9HugqtVgGRHGa9xuZO1mcwq5bUVsqkRl1HzfrAhA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4534?single"
+          }
+        ]
+      },
+      {
+        "id": 4535,
+        "text": "<s>7 900 000</s> 7 700 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/4415\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-11-02T10:05:09+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/snsbymMQb1DBbQon5kU3X5ESic6GqIJ2XwnQUcsUkGvRkdT2w4BhX9aciB8ezcvK8qNjplgqv0IsmEJJUUkF1KmxWjt0D2gIpxFFaexG6jA6CvPhTG3t-Vy0dbamp3qQ1jJYl8uwvBNeNDTNdYwxSczbJkpWdpiBjH9tO1WiZfRw9M5n63E-DJk20lOZ1mw1XEzZ-RA9FvqQd4VBOtRZGXUPmlpS-dzRfDP7Vv_A8-hlsdxTucShCcFO24zOUefu6f29O8tXte_uK8grD6caEVrLorM2VoepZQUK68SZOgFYky8Ga6NE3eKfIug71mtOtYlKXRzmip6BdkORE9OJPw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4535"
+          }
+        ]
+      },
+      {
+        "id": 4536,
+        "text": "<s>4 580 000</s> 4 499 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/4445\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-11-02T10:06:50+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/FWrINp7rqyCe6pE_OA66KfHc8XUNWni7iiHh4NuXVGi-AfR-F7bqN9sjDSeeoXs8X8qEi7Esy0DxdMyHpwIpgKEvHAPg0p6Ux4o1doslgOtNvF8duaBaMg2NIvjnniRVfb1-ILSoFPck1KKiw7whGPQpoW7Scw5G8u5-iNfUXfCx_NIZcgqcRL0yLFTySPqCwyc_rbEUabXD3zocAyFLFbCtBHNvg5bTqpGli08JjFdSgKdrp6feRpwxPG7oJz9phJ4cksTmoYmOnE9hk2Zc30KHJ6RE1eExDmd0VM9UHGnKXF9HpPSK_-joJn9fTCxUEmplIvf9zQmNULcN-qSigw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4536"
+          }
+        ]
+      },
+      {
+        "id": 4537,
+        "text": "<s>2 899 000</s> 2 499 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3541\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-11-02T10:08:21+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/YQJbOm4thdIJjoifu0hEcRSMy5XtGaMkY7M1AleVJIyJcOTw2eNegkxFHnMS2zl48G0ts7K_3sPcoNcJENl9q3cx66sK3zENY-pRIFz-IxDtpzzkXV_sxQdVrQGZ95jvbYDbrFL_gMyftkrSSt3frpOSVV-j78XDgzc3Mi96emLD3419NdrEMLFgIlA8Y0jgkjRRO_zhpXHy1XrQ5aIjTMLwP7SUVP1-bjFRq4ycl1BBYd-HrjXdLQWkoUP--wrDXpIPAIKRJq4SPOPY2bfwtNBG7-KbzJ0CNJqPR8vAoNhJFEl21kT4RsrNSVBEg8ww66gywf0cO4ZJTmYJR3nsmw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4537"
+          }
+        ]
+      },
+      {
+        "id": 4538,
+        "text": "<s>12 990 000</s> 12 250 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3828\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-11-02T10:09:31+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/uvwH5pXkH7dgY003nUW4UBpryXv2b7l5XVHWg6l49pejA9e--yEzzcf6qkEZJV0oq3EoosM7sFDgaiuiR5vGQBNpBZm_ziyPAOcD8vNnh2yevGQYPRaAGJMrNo76s2W7x1nh_d-MJQBD0jr17MhYSOxc3TNMMurrxIGbqFEcWC6cDEZK5qNQAvjSTj0WXGHNymXcm21SfdMbfc3--AMRgO9w8UbFwrv0e71fxeFA1Meuh_vYcKMv3yxZrj7Dh_fljXL06rsZTrhC7XZbRdHIWdtzrBE2i_mxFupp_DRDsS2G0i9Ws23kQD0O611_l4ohHJ9Xeoy0VgZDQQSHk0dKag.jpg",
+            "post": "https://t.me/tsymbalovmarket/4538"
+          }
+        ]
+      },
+      {
+        "id": 4539,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">На аукционах в Японии будут торговаться интересные лоты, заслуживающие Вашего внимания.<br><br><b>Ferrari 360 Challenge Stradale, 2004</b><br><br>16 000 км, оценка 4C<br>Торги 06.11.2026, Нагоя.<br>Старт цены: 59 880 000 ¥.<br><br><b>Peugeot 205 GTI, 1989</b><br><br>Механика. 61 000 км, оценка RC.<br>Торги 03.11.2026, Йокогама.<br>Старт цены: 250 000 ¥.<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">@tsymbalov_manager</a><br><a href=\"https://t.me/tsymbalovauto\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">@tsymbalovauto</a><br>+7 (929) 928-89-92<br>+7 (926) 787-05-49</div>",
+        "date": "2026-11-02T13:37:28+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/fzqdYeGBcevszG0Ni_3WBkc_Y1mVQXmxB0nbgfg6aF9WUvObaBbc5aPyNgbaBrricmT_YTGdkXmYPNfj4wBxcsYzDIcpmvN9QSrA1XjhXgTMYOspIuGU3lHYS9Z4ddy0tomdKlWRxAMYso9n_ZEY_ZJPCVjHSZSCLrUurXM3GAaE67JAswxwHeSjSAqZKZadWKEwPN68rR_QmW-u4nEAfXqhSFdHu84dChNX6hEINJg0A-cIBcZek3f0fmAbU9ScVGpcV_kL2_VPWtM26DRSym5yIzq2MM9NM4lCZz0jHf715vtbNVSdDSqJwdkD0bV-Els-fvkePGZv3ij7a8CaKg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4539?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/GycNR46AaZiGo3JdRUZqg5pLO7efwhGvrFpcx4GNNH9zInO2JSsRW7ETERoJtrhFkMhnJRQJkVN93fHHH4TBor0q6FD5UEOsPKE690Wr1-fqoZOH7qJB2wJJtOVEbjNz7PL_jXV_eSHiAhMHYBvZgJYuCKDbeoX8qKOwrrD22262fYxaR1z5x3cz8dCfUzPmdm5ahJbwRhWWaz422gp00R6lhpdsyoGHid5oviFN18QRlsnLpRkDeJQOs_EVPsn96rLZu7p6ORtimXDW8bpHExdXcRkiJM8FTN_1bMQcpcUbegGB5ceblAKSe140JwSVA5v-ifW-O6V9XegOwjCqcg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4540?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/JTdqLrW28gmaYKQKTPcJRaiV3rV9Us7vYCE5WkSacvXqDV0xrztp5ugy9VAdtmb6LzY1z7cAMK0XdrOzng6z0jIZeHzhgJSW_O1_kLmv4UTD8nMn85H5y8C2Yu28ZGFYpzODp1YzMwhUAfXBI8coI8N7FFENUHzBZcWk3xYvNkEaXLNzwJZIlm19vKw-QcKBd6h5gZqOIv02vlqx-6ELryP6RJmMaUPb-uO19n68rYh7rVUKtIu70RpfDeEkcMpzcW0FWCjfN0VCGkwKU67HgE2WCyTdxbhqTDccW5ge42Oz6LvivL20RYMPa-yZ3IdiS1C4uhgXvSAOlzErNtW5EQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4541?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/B3CgGmtPZD45C9nkKg0PxBvQNjU5esTrAnZ1JnHNX9raA_-n-DVUFfeDEIQgy-_5mQu7c0RZ0_vdJvNBh7yZa3l5LsPr6G3Y6RwsZ1o-Dhl2lFmNc2ILESuWphP9hBfJfFiur6_UQgG2F08qYyzHRAAncDHMflONuFzTd1sJ0LA5bX0VYDYN3ostybaGo0hwvcvbtAvfbcGBwbdJ5yMqNmQn480Sj_TAgCS9yzWPQyHABjafHgbogklazU3hYhVfJZPSseNKtTwygdP-4oE9UBpXPTdNOZ9Lxtxk8jhFTSE6pxLY-JX_F0XGxrxVwk9YbEEStQxEf00p2JGNFLx2tg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4542?single"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4492,
+    "messages": [
+      {
+        "id": 4480,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9FA2.png')\"><b>🟢</b></i> «Цымбалов Импорт<b>»</b><br><br><b>Доступен к заказу из Японии</b>!<br><br>Ferrari 296 GTS, 2024<br>1 600 км<br><br>31 560 000 под ключ в Москве<br><br>Срок доставки в Москву до 2,5 месяца<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><u>@tsymbalov_manager</u></a><br><a href=\"https://t.me/tsymbalovauto\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><u>@tsymbalovauto</u></a><br>+7 (929) 928-89-92<br>+7 (926) 787-05-49</div>",
+        "date": "2026-10-27T14:54:46+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/LCuXxaYKk8Yy10FJBC7jw4bURYbPfcjwZsxUQNrcpiHFwNoxG66BxrX2pukLbSwIac6F76ViKyN3m0x3EcYyzbPR2gKyxb4bDP_QXYcTkFhb-8dXUt6zk6YIS_7Tia-XQsDBfp8HmUYLpwy4eGC9E6EQIWAvmeDysoMka4qeyOECI9BmD6V6O6xfY3leJrE1sBzxNvQKK1c-Y1EnhZjfqgqGGoTHNdQ6lrVlqxEIjPqhQ_bqGBuzO6t4v0iRFNksF3CuaFZQrYUin6N1yPqlb_GiJ4lASg8K4CnGXM2I1_O6JU_thvlEXwsk7Um4P-P9a8IayICMO_AOuP-0k3OSdQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4480?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/LSftBnVwtru-Ccz8SROMlpIl4xp_4BXiCCqnAXXumee5Y8xz37N_YBlHJXM59oTuYDkzqGrrId_mVto6GPIjgUKBsTQ3sEPRKlHP9GZUl4U49yiqknvORLYjgxrqHrx2Kx6DphQZvBzbwQf1G2bFcAXySvXLxcN9Js-o4AlbbwqxkJwHUeN7FvIeWxysoH96Nj3liWCTMrG6OXAxI1z0a-WegtWksBGf8p5h_teXibVVdGuwXSbQteeSJZ48xxa6R00Uw8F1_mnVM8Jz1eX5vrBkZhdR-ElmBu_Guh29-niMJM21lEEww6NDeM6u3_SL766hR6HNM9wgVjcQr_nARw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4481?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/mtvoLQ26_eKI56ByyyVz_TXpE6XbDizV-R42VD1uERJLqMRWdD1vT6-HZA_a6VsUa5aXcUFlMwyEPTmHRzeaxiswzM4EHHJqQhkbMK-Ms_CVBGs6bpT1vEziMWJE_IapTH7YUP1F7uKCcW9W9dBAxHHCCDuzPs530Q5nYn4ERJKfUYUSxBznVXJp2xc1P9iLgAb3tnvn8S-MXbHN2pBZIC2Y-4tTBNI-OC0FRJnbuQe8HD5y5fGAoJ-rntEz_E0l9V9MThtNMsZx2scjklRl67qFv71KGAmAvg7dUjaifUXtqW0HEOAMBRWIFqPjFheGR5hnO9Ta-aoQQQd2QFQ43g.jpg",
+            "post": "https://t.me/tsymbalovmarket/4482?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/DzML2bZAnupZuGFCGH0GIgzZ--ek3Z93nrziqBACGDTvvvzLdKd9o0a9Q7d9d70qh7nvdlhhqVpY2sqlRLhIEs0R9jE6Pyk4UdETlvNCvE48HGym79coBY6SDss0MSdttvMeD4SwTxd4XEds19RiKiXKbW6iO8SS4sWCL18m8zBq3R_hMWqXNjfg6toHERZHdFSplANoHJUovhd4aIYiWWgjKoWi9bec4bVaWAh-wlEzoAP79lzZotGhQ9hl_QvUglFBG6enruK0ZZwCSV4BYsypxoMRyHVoL7pTkzZ-2ec8shXSIAGSe-8YfpFufeZdsAY4JpD8-1Bn9ikjTwbOWQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4483?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/XFkSGRGhRfQd_nDkcegmyQUd0h0ufO6YtGkW_LYG1G_G7K5rBPRyJIzDriTfepKxNhcRsiPlaKJX8zrDK6m-r7tTiWTt06rmItTzfC7tPL9DFAw4C7OzV31fEKq1aoYqwixY0a31Il1ARr5gCALZbP5tVWUAH_Pv0A_14pQvuGCjk5g2gZKDEf6brlROZ8hU4tU3Nj1w-Gp6ZgyezCsLh35ZmFpyWCKUijIxZeebcqlRufdDCFXNWNU7L3n9M_jHtXwcdTiMrfV1a7W43sq4tlBv6hKVtm2kslLpJHgAn0xH4w43EXmSCVKF_Hs7KcBQBQTWgUV58M_rF-3D-PIMwQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4484?single"
+          }
+        ]
+      },
+      {
+        "id": 4485,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Два бюджетных предложения из направления «Цымбалов Цена». <br><br>1) MB CLA200 2017<br>Три владельца, пробег 106 000 км, без окрасов, сухая под капотом, свежая резина и тормоза. AMG пакет. <br><br>1 605 000 рублей. <br><br>2) <a href=\"https://t.me/tsymbalovmarket/4002\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">NISSAN X-TRAIL 2017</a><br>Один владелец, пробег 103 000 км, два комплекта резины, не ржавый. Комплектация SE+. <br><br>1 690 000 рублей. <br><br>Автомобили доступны к проверке и бронированию. <br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\">@tsymbalov_manager</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49 (Цымбалов Классика)</div>",
+        "date": "",
+        "photos": []
+      },
+      {
+        "id": 4487,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">RS4 B7 – 60 000 км.<br>Впечатления от тест-драйва скоро на основном <a href=\"https://t.me/tsymbalov_auto\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">канале</a> ЦА.</div>",
+        "date": "2026-10-29T11:56:42+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/BOYi9dabhNVwXdGByjpb2Vg6G9DZHWWb054pyTazaTVh72P7mGu4AWijrW759oDtLZ3i4A7RbnoEdKVD3srh2rOCyRLdJndwN_yxwnZIniOhiISS_I8pbqMBToCA9SV3cC6PTbBw6YF2bVecMSd40Gxem1UAtoRtgZYoCTfNcp7W2XjuU0SIDKbGFdwsMxjM3RhAjxJyBhvZlMqbhL_xHQ2_Wg8dSCld0ZgznC3MVSkGg1mh4_RE_ANThQrEK_YdWkseiH3A6wxq1r3q-tHWRYVR9e9jnJX7eBwu3CmP48z7ya8-KSkUYX_VMx9FVw_gcxVO3LaqaixxYXoEqnnRNQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4487?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/H-egCMO4qHBJZ0RX7m_0hI1_qJ622LdE-oLX8CLbsMf1UhMsrLsA6kjAxRuiUDCIiEHstwMUyJWWGDXCZPU5g6rTskYFekjol20YuVxXNXHL30QABcliUW5bUC3NilzQMhn9F9Ic-pYe-SGphsELghHglDOolJK9sAv7gZRbijed6RomqMuoyZf4DCCpR15GGHtBl5lbDPUmO00taIq5cZGQWLif3vfjFQ23pV-teLQ39R_V8hChJA_78lZkOMFV-lBeIwblMHkyFsx9CIpAjn7VesUJ4Ll6V_yV7kogHh7hhX6IrUmgcvdmDTemhgJOFMbpk0qcY2RD0kd3aMdQKA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4488?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/qCM8kvcZK3HRlF9Ayxyv7hMEzBJM-Nw5xIk2AqxTBzlG5KbhEv0a_SUDEE3BvjKChV6zcBsxL0VM2htgbOEU3lzA1YXGrG-GPTr06bKDQ8LfaMXAGk5ZjYaMZYgrgpGNZnPsXoNBBwU-fi-LvnBSqP8bprUPY4IGey5sLXH9946X8wblgQ8LSBOUaA3-Tw21LIARxnwXIvdcRKZDpyF3XmExvslFOJZKTVG6tt0yMsac5FARBfWqH7s3Wgf5QXX1PM_ThYHOMI9gaSr7RzKen4vIqB4ZBg2yYCmqETleCkjW9sbKIXgvzp1MCsu13LxC6f9go_IvBXQlk0lr8FIicg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4489?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/hBayeh0w_v7RSh49UmpU_1prJeHc8uZhCgW3cbaIyuxpz5Z8bOxUo_OGT6d6BAr7fG4ksnYYL3Zo5_GLtHm2o-lnHp6qQmjfJTtuAs3KHc4n2q4udjxINtUEsijz6seUgz4ZtUbyBWphdKgpcdWCcRDcHQD-GTms5u_EBMZKmTvw_SXd1mOjHWRaFB4UY2PLM_YfVzOXhpJIuY_jxzN9Hsou39X4sldYh_K3fU7wc4CyX6gaTpnmooZKhUtGfK6fG5LV0p1Nj1hIRCiAi4dfwMSrGI-rpiYRH3i3t6XJdXlx8T7OoiFc_EP1-RwADzQxUQwSooRL-L9Sa2yaiwYkpA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4490?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/YN1_5tewq_8TFoa-XBMYpDayoXsui37rmy9KNAy8neXq93ps2mck1x2ft39iAXAddCxanZaNiFuQXGPIjdcuUc4VYeF2VMK2Er76H0B30tIvkxEWUSHFLgkBPWtGd-TLAU7qdaY-u8nP969wJLlptsr9F5C-OIsaSJiriW-2tOlTTp0oKQPMq8gne6-H7jz__5W7KSvBsWoRof4Ut6EAnpmsGaFX784R3y3MP_tVY-xFKecJf2GvrTxat_WqQ5JPFP3kkbdI8CIjVdomvfDHbxAE1OBi-r3TBcyCTNfD0b-ktKIBcGLMOydW94bfdS-IhdUuNPB--11CahHZsRCixw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4491?single"
+          }
+        ]
+      },
+      {
+        "id": 4492,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Доступны к заказу в формате офф-маркет предложений: <br><br>360 Challenge Stradale <br><s>F12 TDF</s>  - ПРОДАНО<br><br>Цены ниже мирового рынка.<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\">@tsymbalov_manager</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49 (Цымбалов Классика)</div>",
+        "date": "2026-10-30T11:19:48+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/NXr_-CJE2QdkDKPEHxkQeimO51783FNB4-8rzNTUB_ykeTAT0Vhu7hASYfVRUamO5Qma8K2T4_quvplvsc_pxo2f-n3UWc1mU3lXiTzKFZPcvwZXq0hUiPkPinyO6BWK7j66zgfuFdrLfzo8NJFEMLEEXd6m5yoIMTeTYrkHobdu9wP5XHytMUfHJCBhbtVN1NZHefGRk8WmDrOHeVrAzlLaShZt0gTbVZMteQ5hoBbE9O77CWa4EB40H9hNdPKflasU6xFaQUm_s4r28_XZrjXd1j4aZ5oenSIqCtpQBftNhTzzb1tqQGCutqyAmokDJ64u3L_zTrRhkm2kqrgXCQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4492?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/KXItBoYXbcRknSjKmY8PodoR-IdwH_dMP7TUM3eiwnWISCTkuHOCEVbNklWeiptNUfZW_6HhW5MrBeKkiXzH9HALE0CCb6N5fh63ddNpjXiJoERh42QUD87Y5X1yQMUpAHQ8qO-f0iI9rVFBPSiSqBUwyQTaegfG7WcqbxAz3lT-cYvWylSdPqhgw0svSYoP-TrU27lgrRfreesSQTozz93iLIlhghlnyFPoNKRD7k-bPefQG36XsddbODTB6l3Nbd0bS7HCIv88C_o3cTMoQtzgvD0yUefaz92T6E-78jVmIcLF4shDEJXcxc21iUp_-1swMdxbP0Yo3GTrmBVcqg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4493?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/N29q09IWrS_8pQvQj_ROnEAToRsutFzk2b2Gr3UMHHrg8_mg2qRXwnirdIU37YjqUt2opY_wqk7HTBJPmXz7ZQJh4YxA1lh93R93DZxng9HZH_2_GGqfZVmX0Lz9d_X5WZTTdHOOQR2y_2yZAGXjzfkbGzFEShXL-6KNgKTtBlb678DMjaedVwJyshyRWC70CP4Dsv0Zcwqs4IDAGIO3d7w8TlWr4s8wZGFQbLOMtqEcPwB8cezqB56UqSCsDXCFfmmZaASU94egJYp6mRoV7kLkUcoVXUck2L_VjqYZIL6Vbu_dlB7MVZrU9RaJqCEh6WKKcrDER-k5oyK5FEieGA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4494?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/b1-82N4oNh9zmJY7IcG5PUHXIJt-C2lnMfTqbU-yO-TTToqv8tUimvWMPhN2HunbkYnXlspC1VaD6X7SCDcXGAykuI5JHLqTYcz1-8T4MTS7nuC5kFG9HdMPwQknRT-znaUVLnAN5MOnd1OITK4M6In6agv_id0T47TaSr-4BFZgfM0DcLft60OFqDHVtPX_Fq0vWxaatlJvZrYMjNgqp8FBvYJvxTkmN3oTMrBKX7Ipzwuw8HjyNSNc5tdHL0o8ebJPTbjgp13eS0lnLigu3stFQaNHfxJZvzaQv0u63mK_SrAHm4jVRdlKg9hqg-MPjh03DjCw71mhFMV-Ic57Nw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4495?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/briFeH6LYhcxF77B6si3C4Sp89n9eIk47TLmC6v3LUuN4ADsA0AzN0Rf0_a7DtQMxdoojdoxqZNrtMsXqP4L4rwRHZxmFtPRBm2k4A2cK6CPEMXaCPaiDOdHtDJaXfDcmXcN772XJLDcHU2Jy1YECT0dcfphOOKO8uvOxbZrGpe4eywfry-LQmSKsfh1MjG_-SRARa_yczM6jH7sJniivwrP9n4MMcEKdr2DJssLlI75kavAPSgyXN_CIi2IXI46UwrEcGN8SMk2wliLZr89HuiFSN2jxoFuRz5VBDOV74AtIcGrOgnnufDMRyMEEe8zCKbaT11UHNbpMoWV7ww5kA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4496?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Zew_t1FFuAgMvz-VF8XzvVBC2w0hieMyvScYltrAdGmvHaLFc8xXTEd27Fxa6xRYSeT3uj4U8AvQnx7Sc0S3m0YNnG6_CHeXf4h58tWCFc5wimzS7E604T4Dkr0y9Lfv_M8N1RBldg1NZLysfCTMWAz52W9M0oT4gmtCzJLM_LiH-JBWk9RI2Lxmuo5dmgN7vxA_jegc8oc-3vL0sUfvJs7lvLP8gGNRfPN66SFtGbFgNzsgYuii_WeTcakgFpx39gzr57XncJurJPooJxELnScaKvdEECceyvnavnTiLZ3DGhdiJ6QvoR1Oqx0EiUm5S23ZURpJUdSe64Fybg3eFg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4497?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/pTfN1iEpjg4rIaBBQliqptnvw7BzISy-dfHeIloFN6nh1jccvtVqXVQ0klbQAk4de22XUeH8mAsPN47PVPbhz2YdPfXVcDzI7hhoE5IXrc7HRVSIDKCXvtdhloXHPB-SQLMqpxddR0T8kco7bo5xHaRIhXVHYmzw0XgQpPWLvWIjgwvd5eQNkfvoBFtoWaNiIN0brXlzG3c2SthKekEAbFZjkJHmh8b8j6aVAUlqS5h1RvK9qzDQYPvWAGv0hJTW_S3nHihQ9vkvT3pq9Qzvn-k6UYVZmll7cqYAA7R6NHw1ZefahxmRQS3jK8zsSEhfiW44NP6RdelgHrqW9znk_w.jpg",
+            "post": "https://t.me/tsymbalovmarket/4498?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/BVYVHBYSiGqxFjHz1Cjc4Rk-76TVJvXtp1OiX7JoaIlH9uAjn1tFMUhL4Qixel3Gnpy-mYi4dTVz_UODDCAhRQUnkR_F0CAbF68FLfsfjzhlqtusMw25sVA5VOZe5LqyuzZmHzvgEFooju17GBVgEGmlmcQS3BBr7YQAPtbihagK5QEDQc7th1v5NIGlPdoWE92__fZpnf1sIEGEveFrxOJMEka7G72GdaH6HL1QQkjNklYon_6UzS2eJbhTBRM7puVGNTXTKTJplpO2SKfXdBW-6PlDrlDW3UZLu0CY0j8LVwVeaIEZl_2nWdaawxoWzatV3rChaqHdzXQRhk9bwA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4499?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/CYft0oUIbv6hf0PLswlBKtVoa1rkgaM-eQ6LrCvBhnbRxYXRgP5u5n5bxCQcp5qIdoR0iQ98Nvgg-ureeMjMh8TjXR-h_rjcDbauzMYGVm57m38--yoQ7r0pP3cK5HeKGBr4vHafF7UQGFWqs9i8JoQ1lyCXNYpbrJKH7w60I_bmk46dGZbrXqtfOzxVxki07Gprg2mkThL4lB0uCTUrpcgFWGFSQn2IXPak3e5H8ch2lBzkYEReiYBUjGhzgpwKqSBMC57ZKyLl7B_-G1DPVfT8Ojw-w4hSm97muRQc5BFccRGmw9s23BVt0kg7IiFln_D_RvoVIEV7PcdNZyhw5g.jpg",
+            "post": "https://t.me/tsymbalovmarket/4500?single"
+          }
+        ]
+      },
+      {
+        "id": 4501,
+        "text": "<s>11 750 000</s> 11 550 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3706\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> с полным НДС снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-10-30T11:41:33+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/UOnrtQ8cb56bB5r1MZYEhcDY_5AOsJkdJkjsxpzAJN2HFPR2rPhkNGJsEYG-ShzzxYHcOkq2I7a1gN1mwVD5H1OTozZbgvOYLBGqRlgR5FcROihpiPWqf_Wf28yAeOGI2_cuUMA4Yp7TM5iLid5yl6ehwYo-OE8XClQ302poX-5zW_PvlpyWZJrf7uJ7aIEoSu30I1CmEF49XkvIRhfRbBlbUHy4igoFh8g97Gl7McEfhganQ3yWcNyq-FdDeaW5jBLqWYvft5MtSFEUwiVyx5g4HF0MlZliBd7SUW-HjWcTby0nE9LmR9Th8iLaFhV1FaL0Gq_yeRV9PLK0SERBdg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4501"
+          }
+        ]
+      },
+      {
+        "id": 4502,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Один из самых красивых 964 turbo 3.6 в мире доступен к заказу. <br><br>Ранее принадлежал Полу Аллену, сооснователю Microsoft. Пробег 23 400 км.<br><br>Цвет кузова – Paint to Sample Silver Rose.<br>Салон – Leather to Sample, кожа Magenta.<br><br>Оригинальный заводской телефон Porsche.<br><br>Цена – по запросу.<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\">@tsymbalov_manager</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49 (Цымбалов Классика)</div>",
+        "date": "2026-10-30T12:21:28+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/PdYnT_0JdFiYhEIE0Zb7O9QjDI4mqV52PIQXk1NZzOHJ89PeOH6Bd5V9rUsRup3ZDcfVTz22Incm2M4n-yvcIW_wXeQvOHWpWPCRYWdjrZhdTTI2FDEnW-PqU7PFC0hUhLWdcl3tJe-KkMzXdumn45JO8BrWcsf41J_5eQ6qFXJmW3EOJV7QTlq1V6nGHSUdTupVd91P25DafNxJS7Ighlac3Oq_HKTPOo89oqvukpXSnhe6w2F9HuONB8xFiotzXzBOB1DgIi5jWynQRRq_vysyQpkeWRC5Vs1LYtvZSFIPMWVlz-lM8ceEF9QBnKTPVVWC1oUNjCe4BBPKRSuFxw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4502?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/oHxFJlFLhJsnKgU5SSzRSceejXiLiDbAKhX4l5N9qTPpi3JR6Z-hYneKDp8KvP4YkSgAgMWQwS5Px1NOl7kNz6b61MkHXXXCHTqB79VAaNykZE_MHD6Frk2JjvdX-Ve1LtYY6Tzhulb7_hwrNuEIK_OVhcRAcdU5ar_a8UUTVEvgG8cJn3Z_9bDf6igZkBphdm1uJo5r4pfyy1tzBHOQsjBrnUrACqeDOzc3mwH4KGa2wLqc2ZjdBcL1KVuCm4l35IQjzDxn_in_tgVqQrg6iWK75gBJjpjv9k7RIS0PJ6vKRot5W_gNu_TPi1l8vibjjpmb4FQ8FSWBBjp4SzrjNQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4503?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Wb_qewhWz6_jh-c_0gfvJ7GNYLJOzvEq-t90yHawkAXiamJGFzpuFiA37d5WE8mVzFP1Rp6t_OfSDGbYAbSvUek_J1ayr4_PA-_OlNdPOChdYu4XmDn24Yw3Fjg9-35EHQ53uo-psF3uREBkp55n6l65AZje0BUzoX5CYo85zOl2MtbreuFB1WAJ7YEbhue3v-EWVKEca8GnEteu2JINoGYJBtCyv_PwJBGYbxPgWUri-mSHRJIZNxD9K3aiRsLkAVBbTnS6pEP2n4Va_y_7VYLNTF5K23EpBb-7bO19oKGXKbrU8urh1Gxz_ij-r6a5XiuPLr8JE5oCDXf_DmROXQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4504?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/aH1dLyI-vcPI69sUPOaA9Fyk73vc-H4eltG8O_PsA9LjxNqk7dsSfxGOgKkBoeBEOZvNfxOY2qEsh4REGHBVrkBbz6lNuBHoSBe-qlQy1r00XYjuZSouAPhjZDqof1wmmMlmV5tJ3j50PR8lDbvCmrDOZT2JownNjGCBNLvzAu5EUiMJM-REgolnzJeqKDBv5wi2ZcardqeR4Fb9IQMGwDbiJ8SRb0gZybReWgNiiGH7F4uarx1wYQLZK5dowegrk2BZyDhsbeXn-82leT0By79WlzXYzZHeVr0-u8tluXYtY8-GG_BYCg9YDciUoK2zjoLBVNMqu336h0SFTXBJIw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4505?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Sj2qP1GBT4D8coWveIPQ7YINgFs0bQvTgECFmKrmTazUHWT1K_14rJsafdq5RpJSDixM7s5Ip5doFU_h3Kz5gK2yGqqQehYrMqEndkmHm49Jctj7N6cOg4l7geCxkZKqfhLnfuTtpw8vQsgC_qFJW13cfBcLDtnt5UnePYw1l5llaUd6QBOqxox-dBCl76qVvB15J60NMvrfssVfqFpQimxm0-fNMRN5xyuCk7Z8zsjVslE9wPOMy5M8c3aNQJzsXgodpIqkmbKSf5Oj7mRNhv_p3IFlL3kESr4wSmocoEEivRamUvGKDPOtTLfhlWylYFSdnlqZsd9Xt0QKXFM2Rw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4506?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/E62IVfiEkd0KqIIQtgL_D1unxVZ3FPDZnEjykmrAWI-j8us-DdECoRp1SdbWE-Pz98KWun-N0KSbs0_bXZcCtJkhczeXKmLnNHUGFrlT8SNxTMPf7YHi9TfqZVirEHEZQV3lSIK6E5nlse7OacjTUtq6UKdl1AnSUs08-PAvz7rNOuHBzxveVzkuAtSgJOn5nNF3oADpj5l9T30ahUqqOvLUv1swwabzWiXye_ipPh-gh7_uaKRkcSInO6D1OvqlJ-QFRhIdCX78xaZqCjjVIYE7cde_zi6eHmqzCzbYQ5A7SINssj2XmcQhauOtl6dmJUwzn9DsyViLu_g2gcUqbA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4507?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/XwuqrJhaOlQrZ-UZh0dx5QiP1aEQsdFxlDjhEkZvUshBZw27mpq-EMUKM3kDgmoUpxYjgNmd-UW2eY77p-vdXZiLJTfXIiZ_z2oVFEwcfkfR2W-gpldg1ejcaVkAJ5-Enb_93S5aOqK-OuAlQ7X_MFEepPQBPS_FoAk_taGwuNjNwZBm5u4ilV5amM25opDuZXyQ4ywDe8Z8G_bAFSVSiHUOUoPBoKPiktXi5Zkf1S9RnfWnA64eA0Q9GB80yQZJW6ppbNFQIu7mVBMfkqnw0pp0m7bfbgZlJ48fb3IGU0oa2sjjEm1nPUZ_5j-kOn9q0kmIUWueIGIcTwg8Iw3rBg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4508?single"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4502,
+    "messages": [
+      {
+        "id": 4492,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Доступны к заказу в формате офф-маркет предложений: <br><br>360 Challenge Stradale <br><s>F12 TDF</s>  - ПРОДАНО<br><br>Цены ниже мирового рынка.<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\">@tsymbalov_manager</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49 (Цымбалов Классика)</div>",
+        "date": "2026-10-30T11:19:48+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/NXr_-CJE2QdkDKPEHxkQeimO51783FNB4-8rzNTUB_ykeTAT0Vhu7hASYfVRUamO5Qma8K2T4_quvplvsc_pxo2f-n3UWc1mU3lXiTzKFZPcvwZXq0hUiPkPinyO6BWK7j66zgfuFdrLfzo8NJFEMLEEXd6m5yoIMTeTYrkHobdu9wP5XHytMUfHJCBhbtVN1NZHefGRk8WmDrOHeVrAzlLaShZt0gTbVZMteQ5hoBbE9O77CWa4EB40H9hNdPKflasU6xFaQUm_s4r28_XZrjXd1j4aZ5oenSIqCtpQBftNhTzzb1tqQGCutqyAmokDJ64u3L_zTrRhkm2kqrgXCQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4492?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/KXItBoYXbcRknSjKmY8PodoR-IdwH_dMP7TUM3eiwnWISCTkuHOCEVbNklWeiptNUfZW_6HhW5MrBeKkiXzH9HALE0CCb6N5fh63ddNpjXiJoERh42QUD87Y5X1yQMUpAHQ8qO-f0iI9rVFBPSiSqBUwyQTaegfG7WcqbxAz3lT-cYvWylSdPqhgw0svSYoP-TrU27lgrRfreesSQTozz93iLIlhghlnyFPoNKRD7k-bPefQG36XsddbODTB6l3Nbd0bS7HCIv88C_o3cTMoQtzgvD0yUefaz92T6E-78jVmIcLF4shDEJXcxc21iUp_-1swMdxbP0Yo3GTrmBVcqg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4493?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/N29q09IWrS_8pQvQj_ROnEAToRsutFzk2b2Gr3UMHHrg8_mg2qRXwnirdIU37YjqUt2opY_wqk7HTBJPmXz7ZQJh4YxA1lh93R93DZxng9HZH_2_GGqfZVmX0Lz9d_X5WZTTdHOOQR2y_2yZAGXjzfkbGzFEShXL-6KNgKTtBlb678DMjaedVwJyshyRWC70CP4Dsv0Zcwqs4IDAGIO3d7w8TlWr4s8wZGFQbLOMtqEcPwB8cezqB56UqSCsDXCFfmmZaASU94egJYp6mRoV7kLkUcoVXUck2L_VjqYZIL6Vbu_dlB7MVZrU9RaJqCEh6WKKcrDER-k5oyK5FEieGA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4494?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/b1-82N4oNh9zmJY7IcG5PUHXIJt-C2lnMfTqbU-yO-TTToqv8tUimvWMPhN2HunbkYnXlspC1VaD6X7SCDcXGAykuI5JHLqTYcz1-8T4MTS7nuC5kFG9HdMPwQknRT-znaUVLnAN5MOnd1OITK4M6In6agv_id0T47TaSr-4BFZgfM0DcLft60OFqDHVtPX_Fq0vWxaatlJvZrYMjNgqp8FBvYJvxTkmN3oTMrBKX7Ipzwuw8HjyNSNc5tdHL0o8ebJPTbjgp13eS0lnLigu3stFQaNHfxJZvzaQv0u63mK_SrAHm4jVRdlKg9hqg-MPjh03DjCw71mhFMV-Ic57Nw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4495?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/briFeH6LYhcxF77B6si3C4Sp89n9eIk47TLmC6v3LUuN4ADsA0AzN0Rf0_a7DtQMxdoojdoxqZNrtMsXqP4L4rwRHZxmFtPRBm2k4A2cK6CPEMXaCPaiDOdHtDJaXfDcmXcN772XJLDcHU2Jy1YECT0dcfphOOKO8uvOxbZrGpe4eywfry-LQmSKsfh1MjG_-SRARa_yczM6jH7sJniivwrP9n4MMcEKdr2DJssLlI75kavAPSgyXN_CIi2IXI46UwrEcGN8SMk2wliLZr89HuiFSN2jxoFuRz5VBDOV74AtIcGrOgnnufDMRyMEEe8zCKbaT11UHNbpMoWV7ww5kA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4496?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Zew_t1FFuAgMvz-VF8XzvVBC2w0hieMyvScYltrAdGmvHaLFc8xXTEd27Fxa6xRYSeT3uj4U8AvQnx7Sc0S3m0YNnG6_CHeXf4h58tWCFc5wimzS7E604T4Dkr0y9Lfv_M8N1RBldg1NZLysfCTMWAz52W9M0oT4gmtCzJLM_LiH-JBWk9RI2Lxmuo5dmgN7vxA_jegc8oc-3vL0sUfvJs7lvLP8gGNRfPN66SFtGbFgNzsgYuii_WeTcakgFpx39gzr57XncJurJPooJxELnScaKvdEECceyvnavnTiLZ3DGhdiJ6QvoR1Oqx0EiUm5S23ZURpJUdSe64Fybg3eFg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4497?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/pTfN1iEpjg4rIaBBQliqptnvw7BzISy-dfHeIloFN6nh1jccvtVqXVQ0klbQAk4de22XUeH8mAsPN47PVPbhz2YdPfXVcDzI7hhoE5IXrc7HRVSIDKCXvtdhloXHPB-SQLMqpxddR0T8kco7bo5xHaRIhXVHYmzw0XgQpPWLvWIjgwvd5eQNkfvoBFtoWaNiIN0brXlzG3c2SthKekEAbFZjkJHmh8b8j6aVAUlqS5h1RvK9qzDQYPvWAGv0hJTW_S3nHihQ9vkvT3pq9Qzvn-k6UYVZmll7cqYAA7R6NHw1ZefahxmRQS3jK8zsSEhfiW44NP6RdelgHrqW9znk_w.jpg",
+            "post": "https://t.me/tsymbalovmarket/4498?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/BVYVHBYSiGqxFjHz1Cjc4Rk-76TVJvXtp1OiX7JoaIlH9uAjn1tFMUhL4Qixel3Gnpy-mYi4dTVz_UODDCAhRQUnkR_F0CAbF68FLfsfjzhlqtusMw25sVA5VOZe5LqyuzZmHzvgEFooju17GBVgEGmlmcQS3BBr7YQAPtbihagK5QEDQc7th1v5NIGlPdoWE92__fZpnf1sIEGEveFrxOJMEka7G72GdaH6HL1QQkjNklYon_6UzS2eJbhTBRM7puVGNTXTKTJplpO2SKfXdBW-6PlDrlDW3UZLu0CY0j8LVwVeaIEZl_2nWdaawxoWzatV3rChaqHdzXQRhk9bwA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4499?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/CYft0oUIbv6hf0PLswlBKtVoa1rkgaM-eQ6LrCvBhnbRxYXRgP5u5n5bxCQcp5qIdoR0iQ98Nvgg-ureeMjMh8TjXR-h_rjcDbauzMYGVm57m38--yoQ7r0pP3cK5HeKGBr4vHafF7UQGFWqs9i8JoQ1lyCXNYpbrJKH7w60I_bmk46dGZbrXqtfOzxVxki07Gprg2mkThL4lB0uCTUrpcgFWGFSQn2IXPak3e5H8ch2lBzkYEReiYBUjGhzgpwKqSBMC57ZKyLl7B_-G1DPVfT8Ojw-w4hSm97muRQc5BFccRGmw9s23BVt0kg7IiFln_D_RvoVIEV7PcdNZyhw5g.jpg",
+            "post": "https://t.me/tsymbalovmarket/4500?single"
+          }
+        ]
+      },
+      {
+        "id": 4501,
+        "text": "<s>11 750 000</s> 11 550 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3706\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> с полным НДС снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-10-30T11:41:33+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/UOnrtQ8cb56bB5r1MZYEhcDY_5AOsJkdJkjsxpzAJN2HFPR2rPhkNGJsEYG-ShzzxYHcOkq2I7a1gN1mwVD5H1OTozZbgvOYLBGqRlgR5FcROihpiPWqf_Wf28yAeOGI2_cuUMA4Yp7TM5iLid5yl6ehwYo-OE8XClQ302poX-5zW_PvlpyWZJrf7uJ7aIEoSu30I1CmEF49XkvIRhfRbBlbUHy4igoFh8g97Gl7McEfhganQ3yWcNyq-FdDeaW5jBLqWYvft5MtSFEUwiVyx5g4HF0MlZliBd7SUW-HjWcTby0nE9LmR9Th8iLaFhV1FaL0Gq_yeRV9PLK0SERBdg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4501"
+          }
+        ]
+      },
+      {
+        "id": 4502,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Один из самых красивых 964 turbo 3.6 в мире доступен к заказу. <br><br>Ранее принадлежал Полу Аллену, сооснователю Microsoft. Пробег 23 400 км.<br><br>Цвет кузова – Paint to Sample Silver Rose.<br>Салон – Leather to Sample, кожа Magenta.<br><br>Оригинальный заводской телефон Porsche.<br><br>Цена – по запросу.<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\">@tsymbalov_manager</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49 (Цымбалов Классика)</div>",
+        "date": "2026-10-30T12:21:28+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/PdYnT_0JdFiYhEIE0Zb7O9QjDI4mqV52PIQXk1NZzOHJ89PeOH6Bd5V9rUsRup3ZDcfVTz22Incm2M4n-yvcIW_wXeQvOHWpWPCRYWdjrZhdTTI2FDEnW-PqU7PFC0hUhLWdcl3tJe-KkMzXdumn45JO8BrWcsf41J_5eQ6qFXJmW3EOJV7QTlq1V6nGHSUdTupVd91P25DafNxJS7Ighlac3Oq_HKTPOo89oqvukpXSnhe6w2F9HuONB8xFiotzXzBOB1DgIi5jWynQRRq_vysyQpkeWRC5Vs1LYtvZSFIPMWVlz-lM8ceEF9QBnKTPVVWC1oUNjCe4BBPKRSuFxw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4502?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/oHxFJlFLhJsnKgU5SSzRSceejXiLiDbAKhX4l5N9qTPpi3JR6Z-hYneKDp8KvP4YkSgAgMWQwS5Px1NOl7kNz6b61MkHXXXCHTqB79VAaNykZE_MHD6Frk2JjvdX-Ve1LtYY6Tzhulb7_hwrNuEIK_OVhcRAcdU5ar_a8UUTVEvgG8cJn3Z_9bDf6igZkBphdm1uJo5r4pfyy1tzBHOQsjBrnUrACqeDOzc3mwH4KGa2wLqc2ZjdBcL1KVuCm4l35IQjzDxn_in_tgVqQrg6iWK75gBJjpjv9k7RIS0PJ6vKRot5W_gNu_TPi1l8vibjjpmb4FQ8FSWBBjp4SzrjNQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4503?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Wb_qewhWz6_jh-c_0gfvJ7GNYLJOzvEq-t90yHawkAXiamJGFzpuFiA37d5WE8mVzFP1Rp6t_OfSDGbYAbSvUek_J1ayr4_PA-_OlNdPOChdYu4XmDn24Yw3Fjg9-35EHQ53uo-psF3uREBkp55n6l65AZje0BUzoX5CYo85zOl2MtbreuFB1WAJ7YEbhue3v-EWVKEca8GnEteu2JINoGYJBtCyv_PwJBGYbxPgWUri-mSHRJIZNxD9K3aiRsLkAVBbTnS6pEP2n4Va_y_7VYLNTF5K23EpBb-7bO19oKGXKbrU8urh1Gxz_ij-r6a5XiuPLr8JE5oCDXf_DmROXQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4504?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/aH1dLyI-vcPI69sUPOaA9Fyk73vc-H4eltG8O_PsA9LjxNqk7dsSfxGOgKkBoeBEOZvNfxOY2qEsh4REGHBVrkBbz6lNuBHoSBe-qlQy1r00XYjuZSouAPhjZDqof1wmmMlmV5tJ3j50PR8lDbvCmrDOZT2JownNjGCBNLvzAu5EUiMJM-REgolnzJeqKDBv5wi2ZcardqeR4Fb9IQMGwDbiJ8SRb0gZybReWgNiiGH7F4uarx1wYQLZK5dowegrk2BZyDhsbeXn-82leT0By79WlzXYzZHeVr0-u8tluXYtY8-GG_BYCg9YDciUoK2zjoLBVNMqu336h0SFTXBJIw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4505?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Sj2qP1GBT4D8coWveIPQ7YINgFs0bQvTgECFmKrmTazUHWT1K_14rJsafdq5RpJSDixM7s5Ip5doFU_h3Kz5gK2yGqqQehYrMqEndkmHm49Jctj7N6cOg4l7geCxkZKqfhLnfuTtpw8vQsgC_qFJW13cfBcLDtnt5UnePYw1l5llaUd6QBOqxox-dBCl76qVvB15J60NMvrfssVfqFpQimxm0-fNMRN5xyuCk7Z8zsjVslE9wPOMy5M8c3aNQJzsXgodpIqkmbKSf5Oj7mRNhv_p3IFlL3kESr4wSmocoEEivRamUvGKDPOtTLfhlWylYFSdnlqZsd9Xt0QKXFM2Rw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4506?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/E62IVfiEkd0KqIIQtgL_D1unxVZ3FPDZnEjykmrAWI-j8us-DdECoRp1SdbWE-Pz98KWun-N0KSbs0_bXZcCtJkhczeXKmLnNHUGFrlT8SNxTMPf7YHi9TfqZVirEHEZQV3lSIK6E5nlse7OacjTUtq6UKdl1AnSUs08-PAvz7rNOuHBzxveVzkuAtSgJOn5nNF3oADpj5l9T30ahUqqOvLUv1swwabzWiXye_ipPh-gh7_uaKRkcSInO6D1OvqlJ-QFRhIdCX78xaZqCjjVIYE7cde_zi6eHmqzCzbYQ5A7SINssj2XmcQhauOtl6dmJUwzn9DsyViLu_g2gcUqbA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4507?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/XwuqrJhaOlQrZ-UZh0dx5QiP1aEQsdFxlDjhEkZvUshBZw27mpq-EMUKM3kDgmoUpxYjgNmd-UW2eY77p-vdXZiLJTfXIiZ_z2oVFEwcfkfR2W-gpldg1ejcaVkAJ5-Enb_93S5aOqK-OuAlQ7X_MFEepPQBPS_FoAk_taGwuNjNwZBm5u4ilV5amM25opDuZXyQ4ywDe8Z8G_bAFSVSiHUOUoPBoKPiktXi5Zkf1S9RnfWnA64eA0Q9GB80yQZJW6ppbNFQIu7mVBMfkqnw0pp0m7bfbgZlJ48fb3IGU0oa2sjjEm1nPUZ_5j-kOn9q0kmIUWueIGIcTwg8Iw3rBg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4508?single"
+          }
+        ]
+      },
+      {
+        "id": 4509,
+        "text": "Продаю свою М5 Е60!",
+        "date": "",
+        "photos": []
+      },
+      {
+        "id": 4510,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AAA.png')\"><b>⚪️</b></i> «Цымбалов Классика»<br><br>BMW F10 M5 2012<br><br>Практически новый автомобиль. Оригинальный пробег 3 307 км. Был приобретен у официального дилера, полностью оклеен в защитную пленку и не использовался.<br><br>Не имеет следов эксплуатации, сохранил запах и ощущение нового автомобиля. Полностью в родной краске, включая бамперы и колесные диски. Безупречная история без ДТП и страховых записей.<br><br>Модификация с бензиновым двигателем S63B44T0 объемом 4.4 литра, мощностью 560 л.с. и семиступенчатой коробкой передач M DCT. Исполнение в фирменном цвете кузова Monte Carlo Blau Metallic в сочетании с салоном из черной кожи Merino, потолком из алькантары и декоративными вставками из натурального орехового дерева – BMW Individual Edelholzausführung Satin-Nussbaum Honigbraun.<br><br>Основные опции:<br><br>1CD Brake Energy Regeneration<br>223 Адаптивная ходовая часть<br>245 Рулевая колонка с электроприводом<br>2MK M КПП с двухдиск.сцепл.с Drivelogic<br>2NZ Л/c диск BMW M со сдвоен.спицами 343<br>302 Система сигнализации<br>3AG Видеокамера заднего хода<br>430 Внутр./нар.зерк.с затемнением<br>431 Внутр.зеркало с автоматич.затемнением<br>441 Комплект для курящих<br>453 Сиденья Пд с вентиляцией<br>488 Поясничная опора водителя и перед.пасс.<br>494 Система обогр.сиден.водителя/перед.пасс.<br>4MA Многофункциональное сиденье в M-стиле<br>4NB Автом.сист.кондиц.с 4-зонным регулир.<br>4UR Сопровождающее освещение салона<br>502 Система омывателей фар<br>508 Сигнализация авар.сближен.при парк.(PDC)<br>522 Ксеноновая фара<br>548 Спидометр<br>609 Система навигации Professional<br>610 Дисплей на лобовом стекле<br>677 Система HiFi Professional с DSP<br>6VA Включение в комплектацию CIC<br>754 задний спойлер M<br>760 Shadow-Line с зеркальным блеском<br>761 Индивидуальное солнцезащитное остекление<br>776 M Потолок Alcantara антрацитового цвета<br>7ME БАГАЖНИК ВОДИТЕЛЯ В СТИЛЕ M<br>XE6 Отд.из ц.п.д.Indi сатин-орех honigbraun<br><br>Стоимость: 10 500 000 рублей.<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\">@tsymbalov_manager</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49 (Цымбалов Классика)</div>",
+        "date": "2026-11-01T11:48:37+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/HdptldcOPgPl-PC2MM67WMGSnUinaTeL6xcXW7TfTY6GsPziB7PamCuxNN6sDczl7_MqSSRsEmQ7LBIKPr_muY5o9ESge5UAx_X5fiQMLIJQd9xn8EnX3Oz-sGDOJFZN-z_T349nIHQJWfHqKlt-4kzA4zv80cpe5E536r0Uv_uU3CKKRB7_7YWUS_75vTkn4e8HbahmVuWoXwUweU5WGDMzJJ6Hv_ngW592ddirZqgPlLV4VkPSHwzM5PJfdfHEV3rNY6lMBZQxrBUwu6DLGWWlBFU52WZolNxPnw26sj-bRY2k5hlLjaDx_0QYmEUvwt9b6gAo8Psoo5Q8zRhX5A.jpg",
+            "post": "https://t.me/tsymbalovmarket/4510?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/cIlvNm9Rkj-GJknjpCzhUj2TD7dzIGTN0PlK3F-kHK2mm3EdOvkh7F0u0iG1LYeTwiPKiaR8NDjvdWCo3Ds7xnSPh0WOhviKmz-OuU848k65RGjW8vbeTgEr6Yrwzfc7T75gNsk8gcPtXvaXEM-zXzYlcgD26v27WrYU1fYvI_-fp149LMN7ojfC8OFcI0GsIO5nWIjB746titCb6zKPc7fA2s5viLH7t5x0XReSeqrph0b2XvVh_QR-hL8ox0RQyXSziG0K8V60dF6Oub5iT0aHct5r62y3aFZeP3voPpNpe3aJrYg_WCqKpABHQwRuEYoJpjvs58D5Mp0raUHWGw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4511?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/oExZXGJlE6AfTEyy5Lj-wa_1CSOch_CcdzW0G3mTNHyFNucdlATc43qOZfytmm-iiAU8EoQrHuOMGQD32QtYO_MXR75R36RfUJqVALO2YlTC_Khb7G3dT-uhIByFV79DFu85MPaTOMISAeM8runWOD5dZEaGDkkzOTWwHV0RPgD5LH6JfQooKLRZDgWWSHQwLbLfN-gUn1sN3syPumrW89lMETGrT0WlhtdHGNvanJFLrFwCgEXj9XffaebSBtYAKKCHyEUpbQpT0mqJSqhu1kJLhwkkLXYam887_Zosdt3flnx8PodVHLtsfYc2_updZOYiWuoYHgLH2-I61nOc3Q.jpg",
+            "post": "https://t.me/tsymbalovmarket/4512?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/l-aXKkAW0by1sEVK4d_37ZeZaP86gD_r8LCoaa5ZVkh8RzPgovJK32-csf05NGAEWrON4d42AQTNjaGnE_uAdfx0jeaJGwpBDgcULMBMIoXK0XYLVBLCePgtOzwbpmuClptVU7_s9DCpFlpsUokkAipOkTL59mu4LYm3fl1uF5PwWVm9c-wL5SUvDmSbikncrjNM6F4X2a4QWDJsLtLIM-HJ9y9MgjDCgTel4kf2smAmjvt2SpQpHn1Dc2lGYQsQzV4gkWmuWD8dhPAVewvTLfN01BA3hWQAft6Xqz_E_G9cZ-uXoBTx21_SeCzSYmyCq58iAeOOzYWhviOJwJ8Bdg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4513?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/FwYNIPK8ji8S7YaZVnwPrJMqj0cl9UbKvTKI71RaZi43a_m709GAoNik25NJ-VJ-l7eu7hqDe8-Y3SBW8NS3ZtSsnRpDHb_0y37Mq-wsOWrK7BrNV-lJZ5afYzYijHvVSsmJVblnMXM9ImxHvYgo2F66fVOiRrq9Yhq4Lm95KgmlAxRST1siXRqiut1g6S-_sO7fR0ofo_paeumxCxfcFlouvwOwYCh1jtaxVE3NtS1ym1ctSLdIGnf5KpTra4i34J_K5Pax3_P8vpHMfJ0HNzAeMWNKoKltWGwOdL-dFK6mxwbb8fTxAaVDUwImyKcRdFNCoqVouDQW6cwQ2qBx0w.jpg",
+            "post": "https://t.me/tsymbalovmarket/4514?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/LMPutPWi1yVUP82W6dX9KvNtow_-KtQhaQwbOJe9-nENBX6MDLsJdSv9Q4OEzXvdlprJ0zYLsyjB2fuOQRlcJV0Fc4z_kgXYxe-Q4eSQd5S5Zq3CIedEE9SCOP_uiS1PGoxzKG03DFMaS8Vb_h2PLMq9VFlj4f0tG_03OH_XUFe_pNa6e0mOcKbFVpyup0yOGdQdg845OmYxCsZpPHVRi-vSNZRxmm_5HWdnDfQe472sW3j_z7HWwa8VzJ5NfyjUs_YfGWdjmNqw-Z87DibAt3Bt8tjL_GT8ATKxrlwV0mdlc0LPeu5pHEFInfPCiHNFMEs_Ar1LIq59Gp_iv0AfWA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4515?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Xs96x3y16KpqVrtGa2pNjOZ84tf0zTm4WtbVYpQ8cnwvDAYuQ0iNuLtNNMe1mwlsPjAuBuTuvv5Ccj_NCXEoqqYHPcH2kY-ea1hY9IKd1DQYS5BE4M-KXVw0YY9V8g-DtmCSoKjiqxMZ3TQlrgSh2zBjLsaDWpH2LOIl2MhaQCMhHwPjGZv9PHzgCbMwS0_GtJbwECapoPvbCe7Qpxj_MCcfx_Tx6_TWEd_hqDflFgOt_gc_udQuKwBeb8UMGPCzFQUdvESjSZyid5kKTWOLGgfXlYzJLzZQI-gEznCOqNAV6dzM4JmXsEIf1u80rPreM_yHFGyRoKRpkWyvX7UpkA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4516?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/ou2osEtHjt6Qrs1YI5z3kDnlC_f-njqtL-u-bR34AaKTVcdWRsZEHq2TyZhn_8esIWwcEhYbQQ-m7ya9nkbBEnyls391agLQ09bZU--j7kVrgsEyCVwdxMNu1K60FU58RyYt0LX4QUCWYSXLTjp9S8ejpJkPxUyaETdXZ2hkshOIAx_mTXBTBC840khiWl66GMGIwPz0J2VmfNriM0vIPatUXzIDQgX6u9Ipj4lzB_xadj02ENVHt3Zyb1cgzP1hOMGop9_j8Zr_zEnY3xeFo1FZUvMGO5JWr5aED8U1qvm54mm780_61ajqwDFmrls8puAdqh7DqOSIcuLN6VllbQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4517?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/D5T_zW2_-vms_YjnG5EBxshbNjzIambrZqk2CsDQH9lRErlQA68USdtZkv8l6MeY0vWs2OXbzbLgxeA6lBixdb6opD-X8e__MQ8W-aWa4qzC8N_6E5VIbwv103MLbD0jm6ZXPduNS650T0I0C43Yh6qNvaSQs-DbTwvIX_PeH2jLVEGavqPY7EXkAZAPnMCNErKL7mfPdiz07qfl7iezVFt9ruCDib0rU0wA_KR-QZZYnqTgiC4i2UqUQbWyuTNt_89Pur56zPStzQA58z20MFXt_vdVsetOmBHtWXu27yfuHvBwMaoylKyfPfP9PUDZzb37aCaYypSu9NsaUr34Kg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4518?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/CGfKDJ9-TeO8MRstZHCtzV15M6qDXpLUqF0XZaZa-vzNL3nMVl70m9e6usVXK18yVgyNSMa80itQkKTjgjKGDzLAa7cD_y35xQFMIJR-kux_yzX-grFNlGDXol2iDu1pa6A6snIaKPBZ-S-qFoMypsupQx-L_MzTccE0ib8dTE6qwANCaLDDC73F87jxfHvD5v-IC63_H_0kbn4iqwwqzW-6cxn3m6wvnUFDIose2-dr2JOdMEMquXaHLGAas7dbWMgOCcpZeO-I0nUMJBt7xWiAk4UDTjFKUUH4CwhBC_FXriegRZRbKbSpH_34liAze0IpqxYVxbO916dnSvmblA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4519?single"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4480,
+    "messages": [
+      {
+        "id": 4470,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Некоторые истории прошедших дней, если вам интересен такой формат в этом канале – ставьте <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i></div>",
+        "date": "",
+        "photos": []
+      },
+      {
+        "id": 4473,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">M5 F10 – 3 286 км.<br>Скоро в продаже.</div>",
+        "date": "2026-10-26T21:21:48+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/HNjg1Bg0yclRqtBhpRFYmMjmEAkOJv48znXpsbn9Vzu_5ttPvmpd3ObeeVBPzRD6OqO_uRQh2OUpUj8yCNW3N0CEqUBQxy1-Qln6T9Wbf5-NwObY21ogx6ayobqLTk3ajdhpj79E6Fk5xbkbgMZtBGCfWhAWK9o2ekiSX42ntQeeF1sS-PGIYJQwEMWlGVATYMStZa9My6yqwZiK11IdiGGVzMzjUEYa7fALPu7bdTgRQMhcvsuZD3ef64JIn3fX6FEvHr853lhMxtkWeX5Ts02e6YFfY1LKFJ-qQ8bybKLvs7bng22FCnhWSdIPtDRZ36b2GLcNsdP39S2kuYbJIQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4473?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/CrVf667THZIA9TGIlVnZ4VXHoK4Cfl5mlIhFsaAWa7pIQs6im4LVujrFJodymJhHs-kANhLIKDiXd6-pNPk5N6ey0kJbhiCGoGUn-TUzX04zPDDasuddGsUlqksbbNzp0uj7KVS6RlQ254C5wD6gjvOsa0pv5acR1NhKpCDhYirF2N1tkmAtkRY3c4lV2BcfOItjigu_kgQkZdWz8SeaeClOd_6vDC__rq8KmuAmA6D-dIu6poLzAtGiLwVSJa5Z2yufRK8lLcGv326VKWNlnY1lfuAkzIo9y-YY4wfUwZ77gQNCPfyxEB0B7huG6i3QtAFd9LOPU_6i67MN0wynjw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4474?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/UT0U01upzhX37HfmxL_byH2DqjyQBDutkz9_BD05wmizFP0fPASULwPGa8soa8rLY2ld4idNgkZehyvh-Mp7mCYlVwpzZSIdTpI6UDfjLB1I4322t4LS7-wOuMcSVFSRkCGOryhVEdNdMDG-Fd0itIBrRS2lBGSTzTExHYeoQIIwJ6gOpMUCUTdNWGLJi98-WW-lnBjRs_J1e9iFOtfOdaIyu5_DL8SuqkE44wN3jp6QZ__GhPvQMeuFCc1kNDC62eka2lARMLsuP06bQKyfgzM3vMyHkspbW1j2kbWl_mMYRYaxB7n5rFuyrq486EyCkYVe6NPuqnCK3tZW-P38HQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4475?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/RUP3o-5oEx5dZYlLvv8TDGQ2xZFDvqSls_kssmCuROj8BpcK9PEYAYen1dN3940hdf5FzwBXckcofdCCJFNeP5xeAGzSnBiT8qFyeG_BBtrTw8yy2j8kePBS-cBVhKcCWS0BTRQw20sr827-P9wmmgaZoLh66p1Y0hzg6UEhOSdLtlVpcj9Ckr9iE8ihpbGNPAi-wkupJRjKDzH26P6dgy_X8CMMscMBqKRvv_R4CpPBFnkrkIu2gzp6IPXL7HpkpBi59GNns9-fxsw5wpXgYGVqP1EYAg_MRL0NwYGMK0Ku7mpjxj7VZHpy52yR2CPNgcpgAwoB7S8G3pPN5eDRLA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4476?single"
+          }
+        ]
+      },
+      {
+        "id": 4477,
+        "text": "<s>4 680 000</s> 4 580 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/4445\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-10-27T10:56:41+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/Ef4DxpsHLwacZo2U_T4TZWYG_Ms764KVKKV8ZXYNTKMN7AhT1FM8CaCW_AsphfOh3H-BoNbVrIlx08lYmdMh5Vy_z_BQ5MtJhUrnA-darUXT4g2YzMH-ylHn0_ES-HKySE-peLHgKgelGhaKhAulY57luR9XLyyr4fTqWzD5D9nAlxqv34wRSAOPrqK13bp3Y6NV8yObjn18cN1omLTNmBE3H9fCcndK7zhdyV6EF2L6mqUTO_cYOsI18z12lefHNx9-z8euZ6lo3wsIOxheX5HCtngKXAwOWO6ldTluvp800hrfgjC_LbqKRnFXgJ9ZAtN3qlJJUcPL-c13gyLjFw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4477"
+          }
+        ]
+      },
+      {
+        "id": 4478,
+        "text": "<s>5 800 000</s> 5 699 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3774\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-10-27T10:58:17+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/Ci9Yl3zrSuXTJZ6tEHKL4IFSjdbCLStIlZOPwyTtVNEuC4xZ_-O925aCM5x2dd_XZAR-0RtCa6-0mbsewxQjIXr9JVrqhTZsJzxjiZX8opw2L4Uo7rQiD0p7SUh7yxOz13U2w_iBQKARC8GtvNYlppwi-nhMr0L7o4cHY-Wy2PzecrU1Dj6sG4dv_Vds8t5j5U8zWw3NoYlvy7PCL5Fhn6Sp1YoRC3MHG7pdHEuCsfGUNYYMAwbU29yZB0k7DVxw1ukqMvKgkLvLcNBumlL4dlTsmOtwfJeLPy_u7CrMpJD4oblxe_upkFNgOVIYhpzDrEeK5XGq6ZfBxp7PYPiwkw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4478"
+          }
+        ]
+      },
+      {
+        "id": 4479,
+        "text": "<a href=\"https://t.me/tsymbalovmarket/3968\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">RS Q8</a> в наличии – под зиму то, что надо! <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29D84.png')\"><b>❄️</b></i>",
+        "date": "",
+        "photos": []
+      },
+      {
+        "id": 4480,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9FA2.png')\"><b>🟢</b></i> «Цымбалов Импорт<b>»</b><br><br><b>Доступен к заказу из Японии</b>!<br><br>Ferrari 296 GTS, 2024<br>1 600 км<br><br>31 560 000 под ключ в Москве<br><br>Срок доставки в Москву до 2,5 месяца<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><u>@tsymbalov_manager</u></a><br><a href=\"https://t.me/tsymbalovauto\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><u>@tsymbalovauto</u></a><br>+7 (929) 928-89-92<br>+7 (926) 787-05-49</div>",
+        "date": "2026-10-27T14:54:46+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/LCuXxaYKk8Yy10FJBC7jw4bURYbPfcjwZsxUQNrcpiHFwNoxG66BxrX2pukLbSwIac6F76ViKyN3m0x3EcYyzbPR2gKyxb4bDP_QXYcTkFhb-8dXUt6zk6YIS_7Tia-XQsDBfp8HmUYLpwy4eGC9E6EQIWAvmeDysoMka4qeyOECI9BmD6V6O6xfY3leJrE1sBzxNvQKK1c-Y1EnhZjfqgqGGoTHNdQ6lrVlqxEIjPqhQ_bqGBuzO6t4v0iRFNksF3CuaFZQrYUin6N1yPqlb_GiJ4lASg8K4CnGXM2I1_O6JU_thvlEXwsk7Um4P-P9a8IayICMO_AOuP-0k3OSdQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4480?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/LSftBnVwtru-Ccz8SROMlpIl4xp_4BXiCCqnAXXumee5Y8xz37N_YBlHJXM59oTuYDkzqGrrId_mVto6GPIjgUKBsTQ3sEPRKlHP9GZUl4U49yiqknvORLYjgxrqHrx2Kx6DphQZvBzbwQf1G2bFcAXySvXLxcN9Js-o4AlbbwqxkJwHUeN7FvIeWxysoH96Nj3liWCTMrG6OXAxI1z0a-WegtWksBGf8p5h_teXibVVdGuwXSbQteeSJZ48xxa6R00Uw8F1_mnVM8Jz1eX5vrBkZhdR-ElmBu_Guh29-niMJM21lEEww6NDeM6u3_SL766hR6HNM9wgVjcQr_nARw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4481?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/mtvoLQ26_eKI56ByyyVz_TXpE6XbDizV-R42VD1uERJLqMRWdD1vT6-HZA_a6VsUa5aXcUFlMwyEPTmHRzeaxiswzM4EHHJqQhkbMK-Ms_CVBGs6bpT1vEziMWJE_IapTH7YUP1F7uKCcW9W9dBAxHHCCDuzPs530Q5nYn4ERJKfUYUSxBznVXJp2xc1P9iLgAb3tnvn8S-MXbHN2pBZIC2Y-4tTBNI-OC0FRJnbuQe8HD5y5fGAoJ-rntEz_E0l9V9MThtNMsZx2scjklRl67qFv71KGAmAvg7dUjaifUXtqW0HEOAMBRWIFqPjFheGR5hnO9Ta-aoQQQd2QFQ43g.jpg",
+            "post": "https://t.me/tsymbalovmarket/4482?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/DzML2bZAnupZuGFCGH0GIgzZ--ek3Z93nrziqBACGDTvvvzLdKd9o0a9Q7d9d70qh7nvdlhhqVpY2sqlRLhIEs0R9jE6Pyk4UdETlvNCvE48HGym79coBY6SDss0MSdttvMeD4SwTxd4XEds19RiKiXKbW6iO8SS4sWCL18m8zBq3R_hMWqXNjfg6toHERZHdFSplANoHJUovhd4aIYiWWgjKoWi9bec4bVaWAh-wlEzoAP79lzZotGhQ9hl_QvUglFBG6enruK0ZZwCSV4BYsypxoMRyHVoL7pTkzZ-2ec8shXSIAGSe-8YfpFufeZdsAY4JpD8-1Bn9ikjTwbOWQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4483?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/XFkSGRGhRfQd_nDkcegmyQUd0h0ufO6YtGkW_LYG1G_G7K5rBPRyJIzDriTfepKxNhcRsiPlaKJX8zrDK6m-r7tTiWTt06rmItTzfC7tPL9DFAw4C7OzV31fEKq1aoYqwixY0a31Il1ARr5gCALZbP5tVWUAH_Pv0A_14pQvuGCjk5g2gZKDEf6brlROZ8hU4tU3Nj1w-Gp6ZgyezCsLh35ZmFpyWCKUijIxZeebcqlRufdDCFXNWNU7L3n9M_jHtXwcdTiMrfV1a7W43sq4tlBv6hKVtm2kslLpJHgAn0xH4w43EXmSCVKF_Hs7KcBQBQTWgUV58M_rF-3D-PIMwQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4484?single"
+          }
+        ]
+      },
+      {
+        "id": 4485,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Два бюджетных предложения из направления «Цымбалов Цена». <br><br>1) MB CLA200 2017<br>Три владельца, пробег 106 000 км, без окрасов, сухая под капотом, свежая резина и тормоза. AMG пакет. <br><br>1 605 000 рублей. <br><br>2) <a href=\"https://t.me/tsymbalovmarket/4002\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">NISSAN X-TRAIL 2017</a><br>Один владелец, пробег 103 000 км, два комплекта резины, не ржавый. Комплектация SE+. <br><br>1 690 000 рублей. <br><br>Автомобили доступны к проверке и бронированию. <br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\">@tsymbalov_manager</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49 (Цымбалов Классика)</div>",
+        "date": "",
+        "photos": []
+      },
+      {
+        "id": 4487,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">RS4 B7 – 60 000 км.<br>Впечатления от тест-драйва скоро на основном <a href=\"https://t.me/tsymbalov_auto\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">канале</a> ЦА.</div>",
+        "date": "2026-10-29T11:56:42+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/BOYi9dabhNVwXdGByjpb2Vg6G9DZHWWb054pyTazaTVh72P7mGu4AWijrW759oDtLZ3i4A7RbnoEdKVD3srh2rOCyRLdJndwN_yxwnZIniOhiISS_I8pbqMBToCA9SV3cC6PTbBw6YF2bVecMSd40Gxem1UAtoRtgZYoCTfNcp7W2XjuU0SIDKbGFdwsMxjM3RhAjxJyBhvZlMqbhL_xHQ2_Wg8dSCld0ZgznC3MVSkGg1mh4_RE_ANThQrEK_YdWkseiH3A6wxq1r3q-tHWRYVR9e9jnJX7eBwu3CmP48z7ya8-KSkUYX_VMx9FVw_gcxVO3LaqaixxYXoEqnnRNQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4487?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/H-egCMO4qHBJZ0RX7m_0hI1_qJ622LdE-oLX8CLbsMf1UhMsrLsA6kjAxRuiUDCIiEHstwMUyJWWGDXCZPU5g6rTskYFekjol20YuVxXNXHL30QABcliUW5bUC3NilzQMhn9F9Ic-pYe-SGphsELghHglDOolJK9sAv7gZRbijed6RomqMuoyZf4DCCpR15GGHtBl5lbDPUmO00taIq5cZGQWLif3vfjFQ23pV-teLQ39R_V8hChJA_78lZkOMFV-lBeIwblMHkyFsx9CIpAjn7VesUJ4Ll6V_yV7kogHh7hhX6IrUmgcvdmDTemhgJOFMbpk0qcY2RD0kd3aMdQKA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4488?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/qCM8kvcZK3HRlF9Ayxyv7hMEzBJM-Nw5xIk2AqxTBzlG5KbhEv0a_SUDEE3BvjKChV6zcBsxL0VM2htgbOEU3lzA1YXGrG-GPTr06bKDQ8LfaMXAGk5ZjYaMZYgrgpGNZnPsXoNBBwU-fi-LvnBSqP8bprUPY4IGey5sLXH9946X8wblgQ8LSBOUaA3-Tw21LIARxnwXIvdcRKZDpyF3XmExvslFOJZKTVG6tt0yMsac5FARBfWqH7s3Wgf5QXX1PM_ThYHOMI9gaSr7RzKen4vIqB4ZBg2yYCmqETleCkjW9sbKIXgvzp1MCsu13LxC6f9go_IvBXQlk0lr8FIicg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4489?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/hBayeh0w_v7RSh49UmpU_1prJeHc8uZhCgW3cbaIyuxpz5Z8bOxUo_OGT6d6BAr7fG4ksnYYL3Zo5_GLtHm2o-lnHp6qQmjfJTtuAs3KHc4n2q4udjxINtUEsijz6seUgz4ZtUbyBWphdKgpcdWCcRDcHQD-GTms5u_EBMZKmTvw_SXd1mOjHWRaFB4UY2PLM_YfVzOXhpJIuY_jxzN9Hsou39X4sldYh_K3fU7wc4CyX6gaTpnmooZKhUtGfK6fG5LV0p1Nj1hIRCiAi4dfwMSrGI-rpiYRH3i3t6XJdXlx8T7OoiFc_EP1-RwADzQxUQwSooRL-L9Sa2yaiwYkpA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4490?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/YN1_5tewq_8TFoa-XBMYpDayoXsui37rmy9KNAy8neXq93ps2mck1x2ft39iAXAddCxanZaNiFuQXGPIjdcuUc4VYeF2VMK2Er76H0B30tIvkxEWUSHFLgkBPWtGd-TLAU7qdaY-u8nP969wJLlptsr9F5C-OIsaSJiriW-2tOlTTp0oKQPMq8gne6-H7jz__5W7KSvBsWoRof4Ut6EAnpmsGaFX784R3y3MP_tVY-xFKecJf2GvrTxat_WqQ5JPFP3kkbdI8CIjVdomvfDHbxAE1OBi-r3TBcyCTNfD0b-ktKIBcGLMOydW94bfdS-IhdUuNPB--11CahHZsRCixw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4491?single"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4223,
+    "messages": [
+      {
+        "id": 4213,
+        "text": "",
+        "date": "2026-09-26T14:29:56+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/bnEUUf3FMP1g_-dY-_DXKJEQydkogbD6fMVa842h_KBh5cEQ9JMXxFmWKFsWxWg9KUPRvG60izou2acQ36qaaCnoqUcNxSGfYOj7R9TkbQwE0Ocw1bXJXQ88LeyIqeRqhB1xW6Cv3acvRVHg89s2AQe6BCmfkDbbpTQTXsm-9OWfq0Ve2MUl7B6tOUMj8YUYv_UU_SuerUW9Tv8Rvt8pbFtbjhW6cnnXNyaOtTs5ELLHL0Pb34-rtl8Cd0mrLmE3XBflOoIJklz7aocRu6Ykou7zLiVv1C_NMBgN9IQIrX-BoQUvDbt3o_biS_RbEyg7UJVdZCxd-kS_THlSKSFIzQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4213?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/QBF23QxEF3aH8DkTRY3nOBQ1IkI2qyOhTsHxFre-k4hHJlhXIcqxqbD4TI9d-ARLTWomQdqBW-5iu-iIAHe1CdKMNzoxUQVOKXru8twI2B0x2jhwt0Zf_E30a9Ac_f7kKLxPOzeiZPAV2Y14X64AxO3Lotnz8dLJQjgIqS3SOl9f3BvFtZjcSJLvItCaMKEYa_hn8MYqsWOvmdYXSCnqfSIKk_U4A--YM6IndSQZjFYvX-bcNkxK9-R4Xb8WtNAbPNPCj-P0uFnmrmWXV9-BChQ3EzQiua_cG8wmlacPY4S3DjMd0dJWB7cn0TImu1WQIUOV5VuJNkRMbJhclwQ6FA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4214?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/JTprjcHTIYmPqwZysPR3QXKIOm2LE_Lhwhkzk0_1f90kK-iXyZev0XF-BBqiLtQ19f9_fzv7IZoG5cihnGtr6P-4lRkQ4YHc3uH38iffGtTbOhRONN-PDZju9sdRaljo2yXYWBHDFhOXsEhYsjcXwg2h6vJ5L_kBQ8JyuOsk56c0nDltUSaQE3-WzBnHa2R5Aj38_cxVNz0vC_bMoUOeoCXFuVWhZZqANhTriXpeJZitVevPLok3BoUr6atd3smxXy6NYCe2Q921dZPRPizKsSTQQ3c4nA7L8Xzv-LVwaUJ5H-FuDOMo7qcCKQZ9x1I2F30zdXiFnc2Bi1nEUK_Xhg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4215?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/fgciBz8olXi6s5h7vUseZ6188Fug1Net8TrKYdlChK7FFLCu-TvD2wn3tdt5td-kSJY5tLFFwUWCvV0UdRUm9MZqQxId1P-tExryB7Vs6jO5ZCtr6XgFKfGfCDrktEnS9npqOtROyGHUa3-3mnY3ZWNU_qlU1DsGfPxVN_5qTOwtEnTAtGCKybDWls1_GDIdzo0o0RPOU6lG2FINbFu7t6ZKkdaaSrY0DPvpv5P0mm_GuXTCKE5oyt9UvNOuEkGJwUNzDkkLFNLWOe4cmZQdPRH_VSXtDg2BVJ3p0BeYigQ9-zDQjQkhg_OODuGTcu-nZSvIbukKpVbiXrgjKu9r4Q.jpg",
+            "post": "https://t.me/tsymbalovmarket/4216?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/la_vRrMT_h4DrcQDA8jyPAofrY4GbJvsxdtJGt46nxl0lPGuBkbv4ZiYAfA82-TlR1T6fGFJx5DYAP_ywG8YD5_2nPo5eWyVYJt3Occs5iSNHshz_BUwnCx4euZGtNsKdCKUV-B18BTckUyaolydCi1Tl0CtithOgGm-b5rKs61T9wmfWXnO41NxMMxTmhGkwbU_YdrPivnSFBfP-CdKr55oS1vhzpUKQc9ctgd2mitIzy6WSIJ78rPa1mbnpNprhQ9LWrqsjUefBkZcTaykdRxYkD7N5SnscT_jdHW0-mY1m2knVmTcNmqkZAbE-CqRzB8FvkG8Ja0ehbpx3rxwAw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4217?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/PoWtdD8gZhMKTNNezZfvwlEPDGs73MV0KTGFbC6BN9TffEyzA2oycUdL0sRPPoejVJwhzIehN_NTLMFJHhSpZbdApEXqKx6IrV2EFIs1oyZvqFCBhWuQy8ELADvQwWNcQgZ5VeKcrZmCnfF_xPRWM51A3jO3bjtlX7puRJoC7tHiTEB3bdAXoVCPwUZOeo0IJL1paXIiub8Xqu1Bm2bgaAHRSMKwYiEZGLQOTNGAuHiFaE4p0ABwxyEiKLX2dDMgZ8l2i6AhPxUwXM3hl-DDf0901ed-P2a3UP_GOqs6Qi5Ju0yYfwIE_xYzKCkxpsHXUohDiHZkuBdAuBBPurUhug.jpg",
+            "post": "https://t.me/tsymbalovmarket/4218?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/XdMY14701cVmHhV0_dGD5s5MvxYnuJ8szHBCBmlEZ5w333IitNmNnCjtFmPmpLIvDPRg6XihJPtZWa4n-kFOWv-HCSkYnD6_v6qg4EuzIujELCSVKYCNjPSzdTvCctOpFUeb7gOhjwEjcXVAEbmNJlzXmfTW76crduWbCfWkBStCNH-LxQ6Zr1x1YMjR1cZhP4TwDrjyh6RmwguDCbBUfa7VxNEheSYGETdBeZ6SWKLvULg-t5o_e-OhiLwa-SrP5g_vZmz8asJ7S9qDHMt2VtM03q6Kb3dlBHPZ1-3FjESl6CxoXfyT3_2j3qFkhtZivM_SuxPi1gMDeC45v-VgQA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4219?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/H8reCac-dSg4C1yq_qiNt9ynzS6PFC6B51aS5j9GxKBpenYGYt0vw0oN4nBv9Sg1G8fYTIfsyqMseKNQm8zWs73zzFsOdUMDhkzIs3ioACyN07Vm4RYB4zK_3pY7X296lTUFAYRL82Sm9n0wkFgq77U3OnimBBS1CnNnsE4lGMMMapLXzh2-jk--jTuIOBxUM0KkMl8NEdznPW7Ae9OWT-Nfc4ikWwDEkR5f2sddsbjWUNsAwnvPS6UBEHkLOt429vrhAjeTo3aB-WPK5eRx92apwKXuvi4xuazsAFb4LFAf5dE0bwIcr1dSJwofszs03kTYp5c4a8AXduD1_Sacng.jpg",
+            "post": "https://t.me/tsymbalovmarket/4220?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/E2vdCUZCROyFmHw5uQrV9KuTIMXtcFeDj3NGy7rHZnMeL6yFM5HaPjQdVZfPn6a89WRb6vwpgWGssPCs2j0SbPB3f55XScQcbi9FEDqhx4YIi6_fdPJrAnrmvn9kWdDCzQSxGmqkZ4j68pF4TC8Ep83xPNtzCxdf4cUFu49SvwBmGj1plAbReUaasl2U1Y-oWHruow1nfOTjCNQlt2I8R4mZy0RDWQ-6RnYH7OhNTM9cQ8NLSnNeyaNMmFChUCWRFWU2sHumcHIBm-KEL04DIXo0XTImCkjJGAp2xy7M5nl2YFLMiN0qTiNeK_Hz_WK8ap5Eq6mnf23bJgTOHN5S7A.jpg",
+            "post": "https://t.me/tsymbalovmarket/4221?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/q-g3xpRNWWdvYjkP8aBO6xoqA6YEMAmtiAt1Mwc_dx87khqV4hVCc8FSpvxkMm-vYpQcbFmQoecp-N7XTlAR5dxdbDpR8tdHp61Z79bvfuqkM56U35f7BGPBuSFo6rrnebz3EOnhJFvaOviU3Z_60l48oNU0knZi61CzDot8O3HACApynDIlWe11CjGa121xQs6t9AZs052SU4iJuDHtagEoxQbu-SFCp-KkQaoiIbVOrz3UsWQorBvxGIWNd68YmW8zrUe_Q52D-ckggQikLdG55NYOECeGHx7qynLgpvflbjbMdZajeTyLxO-W49uhOv3KeFd-yDglaxqd55BwBA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4222?single"
+          }
+        ]
+      },
+      {
+        "id": 4223,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9FA2.png')\"><b>🟢</b></i> «Цымбалов Импорт<b>»<br><br>Доступен к заказу из Японии</b>!<br><br><b>Mercedes-Benz G 450d MANUFAKTUR</b>, Год: 2025<br>Пробег: 7 200 км<br>Оценка аукциона: 5А<br><br>Торги 29.09.2026, Йокогама.<br>Старт цены: 18 500 000<b> </b>¥<br>Прогноз выигрышной ставки: 19 500 000 ¥<br>Прогноз в Москве под ключ: 19 100 000 ₽<br><br>Срок доставки в Москву до 2,5 месяца<br><br>Контакты менеджера для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">@tsymbalov_manager</a> <br>+7 (929) 928-89-92</div>",
+        "date": "2026-09-28T13:07:33+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/LAVbeE7433OUpy7Va6fCcZnZBFD8UDdeBzsjEIiG67too38z-KBLDnJzlIynnT3I6Sjpiif0blhL166SEA4DJiZQzup8nCRz-ccqgtYMIa65zwRAVBcOM1t22R-VgVcGQdtEA-o4cGSEZVG8pLB0WH9Pf8YJnjN-1oRita1h2buH6K80s9tWIxRnDpyLmLO1EpqHe7n3Q29sJWPXFbY3DJxFwQRqldCwwsqkOUVTMpvwFyg2f7KV5p09pE0HysjmgRJhCAeuXScp3328Wp2fgdQ7JE6KpYQra3lYfAS6A6R3UPyPqpOQK-FKr0iya3OoCz3U2C8-bcs5vrEMHMPw5g.jpg",
+            "post": "https://t.me/tsymbalovmarket/4223?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/fybUVSldloc_7R-s250y9Y92_U_m2hFjveQBHluEu7r0lwHCsrQUrEVrNuUzrOXMPU4BD1UbvGTEH4DBur8aD0OIds310KBXC6vDjIXDP7sAQzL6lzyahQbKRSD-qVVHUZxulXrM0TfJtbpVapAFQdfaY0w8vSI-w7XHiVdwEf6xttZfHJINm3ewfuUS7EFLL9YYSfTK0bq9wu-t6rUN_vB4JdSwjGKzBakkR636uhHSKEL5TN0tw04mmemfqZUGPaXpGJUt5Bw_LK8hHcGpjToV-PiOoxJqtWuR7aG2ZF7gjWLW_GWFl9_MTQW-D8hJ1K0rAEIPm44VkTbsQLxn6A.jpg",
+            "post": "https://t.me/tsymbalovmarket/4224?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/EAAnD6GqMgrm8BK1VlyXoiHOya0QIp0AHHmBCMHkCAlT_3rTH7Pi2rDLg6z1u38bOTKSYrekUHve29AibXPkg50FwG0kgnnstxCL57XqeaBy4ffM2WC_zWYxmP7fO66tsxIAJQH3BxnRc4sWE9NhlQ8X7fWFHZR1RSEDHp9yWOrA3mgSVbkZ2twsoR3twE4GKdHQIuDbj3QfE6z9x6gvVdd6nkqj4rLPo_EzmuPapklxjNKgdTz4XPHEJRcVbgdQF8ctariNrqZKaKAbpTlMgcG3kD3LodrIgfiRiU_04fUvklUUrVllj99-6YmdvE34cEwc8n91sKBonZ5P2ouZlw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4225?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/iDvtC8WzUFFWGB53sIsFNKwDuwY7UY7JEMBu3L7DOe8ZiRPuX9XOlJX3H8Hfm5o1C7CQVdhE3jHp-6S2bUUxAoF9XwGRqU2ML3SHE10fFFC0OC8Lb9cYLcPddSVC3Z37NFOnh9K8wV7Br7AyROm3J72QysJ8MR5wOlUmLmqleqQCFNkYunH12fE4ulJ4FRw_r5M9te1tajpM3RHunR7Y1YGZqYv4ukJOgrXK8alfO19pNTNWZo0Z21pMj_6jp_y3W02vcr232v9gdl0oYuJpDK3cte4cZ0S6COWBTTwgODDtrfM0SpG8qZEj_VI4ftcXW1knKFUfpXutg5dZEQDxyg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4226?single"
+          }
+        ]
+      },
+      {
+        "id": 4227,
+        "text": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AAB.png')\"><b>⚫️</b></i> «Цымбалов Премиум»<br><br>HYUNDAI (LX2) PALISADE 2.2 CRDI 4WD 2022 <br><br>Дилерский автомобиль, один владелец. Оригинальный пробег 75 858 км. Без окрасов, расчетов и ДТП. Кузов полностью оклеен в прозрачную защитную пленку. Полная история тщательного обслуживания. Два комплекта резины.<br><br>Модификация с полным приводом, дизельным двигателем D4HB объемом 2.2 литра, мощностью 200 л.с. и АКПП A8LF2. Максимальная комплектация «Cosmos 7 мест» с цветом кузова Graphite Gray Metallic в сочетании с салоном из кожи Nappa цвета Burgundy и потолком из замши.<br><br>Основные опции:<br><br>Легкосплавные диски 20 дюймов<br>Полноразмерное легкосплавное запасное колесо<br>Система контроля давления в шинах<br>Адаптивный круиз контроль с Stop and Go<br>Система удержания в полосе<br>Система контроля слепых зон<br>Система предотвращения столкновения при выезде задним ходом<br>Система кругового обзора<br>Светодиодные фары<br>Бесключевой доступ<br>Электропривод двери багажника<br>Бесконтактное открытие багажника<br>Электрорегулировка сидений<br>Подогрев и вентиляция сидений<br>Проекционный дисплей<br>Беспроводная зарядка<br>Инвертор 220 В<br>Аудиосистема Harman Kardon<br>Четырехзонный климат-контроль<br>Дополнительный отопитель<br>Акустические атермальные стекла<br>Отделка центральной консоли искусственной кожей<br>Декоративные вставки Hydro Graphics<br><br>Стоимость: 5 100 000 рублей.<br><br><tg-emoji emoji-id=\"5411225014148014586\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji> ПРОДАН <br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">@tsymbalov_manager</a><br><a href=\"https://t.me/tsymbalovauto\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">@tsymbalovauto</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49",
+        "date": "2026-09-29T17:49:36+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/r_hH4XoEJz2lQ_eeCdVxsGicF5JG0V3--tdJC6hYsHQ5y4rzl4j2lIexf1QZ3ROVfE3wCEE0fl-X_gBNdf5G5ulgZb_xsJj5OCFJppu23tcStweZzaZ8E4amkOFRcS85FteFLgaPRUo6H7zjoZkpnwVWSm5rCR6PpLszyln1ZJXQ6DRlv2mq6l41S3IfGAltIhCj6DytJlFGg2BAYAvheFI5oI5_g4QWKWb_xoIkyn_0dBbxgSkIg9Wf4KD4B-GnfyzY9XxTRtFKR7j3ijKjtUvuw4x9X7IFA1k4DLyE5ZKkjsWYjYWVwlzE90woJbmKJWGVn3BjTPPl5Dj6_C-0iQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4227?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/dwgtb94gYuoOC2pTtwKgMSMRtCuRF8Ff4y6pgOFL-x4mDzmReXugGAs4oWqn7KgnOFFXke_YivdMMz5pIUWXBdoyVLUqLxd65VRKXsKoYt2X1CmX3TO5DNOSnlrmu50SqMXlWdax-WiARfqTE7ncYge8gS4ub2iYT0Y3EQJ7O4kzmVNeSqysACuTcv8fqR8Ek_jGICBE6JldNxtRmHIMOolOm2FI974cBP0t1WOjhlZUUlEGgVwK6leOkZztOzevM9dN7ZIhdg8l2LrAo4bhM-W3oLQEDTTfr0iuii6JwI96VLUylTYV4UrbB79moJnt24SqChmyuhKrYjiqyO9d9Q.jpg",
+            "post": "https://t.me/tsymbalovmarket/4228?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/MQD6wOWlGNAJ_W0RFxg3Vl48YCI6r9uY7ndyKfIkvJR7KJYv9Uy-EAZIwC9940KSpq8gsMdvprhWSPVmRRw5tgLX4txoQSih0AA13Lq-n-kvA1EboCTDLZUrw6TlmKKxRJsKEkuZU_xquSQo1kxd5v5Ri_wSkKj1VlXAbK6qMKrWW37IvBuwu9ZsEMe20--Km20IoW9Wpt0HFnoitlYyA-qTWQfvkcdE2cakNLfntD47sFNTqtQIwKgRQoOIpfM5qCzxDfMlLOoeQPPPLKtR-rvJZCm7d-mDR2w38Y1C6gi_6oapYG-KTtKg6c9x1eyGFNZLLC5KtQhWU1Y6WA-Mgw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4229?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/fXY_RYRlH7Ci3SuPd9D5A7TMfYIV-T-rWkQj5ZfKEhWVPZbaA2DiZClvEkprx4MT9QLb4KIYssnAzOeAQ6L7NfGtDyM7bWP3QmloAqma6iVaSjEnjlWXNOS1rhBaXthtgRIOdyOdfvRDVx-IMMIh5qvsn8EXjW0UI64vOC0b0G6Azy08oAjqyqtKpfEQE6syGYIESQ8a8JPXkBXZOGTfd3TLVVQYZfiJF60RVcKlzw4BGIlIrURCZRdF2r9oXFjqOS5Eq1qY8jGBGesqDzs7LiV1o_m_iUCSf9O5g0T3LGXinZQX73Ipi5w1utLGtioQgybDyLhVrPViwk-ZJvHDgQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4230?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/hJFemv5mBO6xDHe5w12bD1_dYhsyGDfDv6_8tbz4o01bkENjBAd3v6YhDx5dF5vdoGwrW3NOlPmkNAZPfKBT9WasNxGBBYS0ionKAs9EZgaNUb820HU3I4hFuYwRmRLodHJLN_u9i47Wx8LNVY2s9ZGNP4BPLft-QklC7Rt9pJ1Dg_87IKL9qUlMJdSqo6t9pZ1ukgzaG0yYd1ESGC-269p2GPLDyCHIQE3nBzWh2wSXny98ctItl7Vn8ZrFE6cz0tMUafu0EdKgDgy5F3QJMqpPIYlXeMWsqAzLPW9bDbCgDSNeDA4sTprCWFaTerg32OFccmc16Hap8hEa_vjLeQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4231?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/JxSjPHrbPZvycZFtnfNRNNC_3f7XxM7SXFyABMSO2PYBrDboh61Ohq64I61Mp2EWr706C_NAd0VYDgi4jhd-L-uZOihy1napnx7F4TLr7Df9CpUZp8rmpFRH1bfaFWQRTlI8GmfygTRKsK55TwS2MK0MWYszhWZZhNAEb_L0GAsjMlW-uc1tiT2m46x1EaUAjslqtYQvIKTnqzGvcGrTknwSHOmRej3x-7f7c9xvNWmZamFEPQVuk-CK16bZ8cghm_ene4sy_Ti056-KKHGhaRnK7np-8VgQAPLaVaXKIO9f8wBEEIOFf53nd532yMTmvZUMUGT8iQ6gLljhCzJJXw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4232?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/dTcmRh_IL1p4kq2-CRswdzWDVFPz3OrnjCSNuiUb5lovPbhZLQw2Dhb9jCF_H1A65U95Yz7Ggv7jHekn93Jc_oRAJkTxMC0IX0GRo-fs4hlNraJimxxIXlzQO2-zrhxJhlUM448wewkxuyWR1AI5FKP7mrMcgJZwFDhekcJ-XkUwwohwTue0nhIMvFzP8IFC3k727zj37cBg2JdtroZFmXeqVF8-kU5l7eSDjiqDIce4C_b4J5fxAWygixmUIpurMSOlo7SLNEAUNmsI27VdJ50h7eeaD0gphTsH7Eu7Vu-2G4xTkbccD-VcZRjwz0XLuwsAU-75UvbWK1WtZjk51Q.jpg",
+            "post": "https://t.me/tsymbalovmarket/4233?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/grutLh3C1p4wXZABBsprK71Zwhc6MTPU95kcWV_HAJd3KPXYv8_hMD4Y_SdMjfB-h0tTxqIH5ctito24wBoujSRLoc0JQeXmCLFNVvkxeS3esaFgRYdmTB6mMchpDDZAS-_7FvOs361V3b_XDm-BI-lsgCKiBxGaKFRHwFlM3Zs9cJYps1k2zJa3Op4VefEHcRw8ZMwObdWPv4IZPsfLIZnrFfPQ1TDyEEug6HUPaS8pfWIJhGdH3AOIu_0HuCa6i3MV4NHnLTfPSnnkDOUhC5TAMtfyDTfBO4cEYpFwO-k0M3fZ6ZDseiPygzIH8f2kxe0rtJT_E8TcHHbscVydjw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4234?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Zq9vmjto8ixobySecAChfADgLv6uYjgVXM6DZxVio_qitw6GiH4P_pUq8HEB-SlZndHX5oUMEs83Ar1IFb1Sv_idlZL_WkF2bhMPP6p27ICZm8L_DqufCutfhtk-mswFckOQVzfl372Fdqbspu3XlyL4YJfdFbxlvy-y5csG0f-LLiDrPJpL2BxeKPl8QbbVn3i0qM_49L5GTbI9StiO7oxsUBGJxsJHBrsBVtGy-R1hqevJyUDu-PBUxEMYLX3qOdmBS4q1VJfNz0t4KxJ0kfkz_HINgSLgi_X1FqlnE3OwlLzRC8OyAwAOT24Qcv7R9jwaEqmbX8f9dmHjGhuwmg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4235?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/R5Sy8gjbIB9FRHBba8CHPdPF21m0nzmzGwJI8TMiIUvaD0Lk8628dr-XnVx_umDf6KJp6uANupWpHdSxBIZPpQbDVOddXPS98FAKT3S0MFLFbCyCiet0FOid8Zqbm_5oTXNwNRs7_D50qQmvMI0vsoUMkFIoSu8rEd5jJrahxqnkO3W4RwshPSHRWsu8nSwL2uvumVs9ZpMTW2OABz3h7DsrZLlAXThDy3X76GhEwbw52dEa94OxC6qHrvjL4ih98fHC7iAtYMxkHlFbEKj_KJDeUhbG3ID4dRW-kFFvjGj3ZQNBAh6N7gO-iFPPGkd620egeBuFM5Rl8Q7Kxgwsqg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4236?single"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3991,
+    "messages": [
+      {
+        "id": 3978,
+        "text": "",
+        "date": "2026-08-26T13:46:33+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/UVqqVSRTymqpLipX55OoeT4-YsWApUAc78Pwmb0LSBZUZmFaZ_fSdXSgQYIH7hgOT5qMzxkhpItCAYZjZEtGMgZPe3GhSyUnPSgelLd9afLkz8nEIsR5dQKajU3FW2wr3sSrWpo1CcqJP5OxqvqYc2-PMclKQNTLLC7DT5xfRJS5IVQOuEvhbhEmqodtax79jg8x7TcMSBg3dE5r0lzH90VBZVIsY5tGKVVobUwc9Vpltdh4QuPzIwe_29HJvPl0cF90QQYAJpu1Dii5fZD_rM5Q7Y44EJy_lmdPOh1LwvL8rMwHJqSbaktvon3X4C6kZctRYQk-ylUyFHJ-x82y4Q.jpg",
+            "post": "https://t.me/tsymbalovmarket/3978?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/qRzsXNZ3MoKJkBMRL9yHKL8Ist4k4VJTg6o3wbAvAV5o5jfNt0JxHPyeZeYtoNT1Ues_9fCB8G4-xtjPZ7qcaDa1B2QDLe-Z0vjVBQVgL-_h8hep_FkDcBPLbSmMnit11ISLqaaLtAa4I1KH3Sa72wL8JJRxaZsMCnxf8SG-M2ou9JFV4Ju3f5g5vpdQWw3nHRDNE5U9YzlTRUwvlgZHVvJxvO_0mMYSfdcoCepVJjCRdP1USgPPhX5dBF2wb7eO2ieuuEFqUq8LUz4zoy8WVcNBxbqta4XXqbnhZMiRSs7X55gfAatbLxKtoc8dxzsUkKcwdUU1Vduvz64NMR-U7g.jpg",
+            "post": "https://t.me/tsymbalovmarket/3979?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/DtG4RoZ-oMLa-sx1ByL29vIKrxlaLu2l0LY7gGpllWMPqpFOw0w1E_EME47noZbLKTl0PXtNlT8OvpXO4XI1HU_V0PzmuU-GA-a_slg7_yEa8k-33nTHf8t6O0r-i7Edm83nF2LVwRfGrGpjPQegwwb5tUisFA5PWqS6OBnKy91-nkwmdzCQtnni9wm_1kDnzyJ_PqVAkSBVShhds8CJ2Uoyr2Xpu351fSV-4pOBb5HVN7NUrTI0JmU6cDtH0goKd5IABN1uSFzcZegGnvCHaoKnhr2aKe9PHfk4GEL0X4cbG8XcC0pK2C3yAZ9nFlxEVRboY8xh50Qb5_SwQgohyA.jpg",
+            "post": "https://t.me/tsymbalovmarket/3980?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/APOzw9WPj8odsRlQHea4q8ghvI95esIEGundFqSbRKpekkyzEVYAfI3YfOpUMlLz392LIIlb-KbTTmXXT1MpwsMlXvMaEpHQQ2SqBkN72FUl33wpnshpn2mkWI_Zd8mo0AV_IGo4NorMSJVHtJw6XHLAFScO_iDNjLRD0KoH9EucHFQRjxftV80qXOYwQG3_Yg9ksg7nvXCDqyNcpg4f6Pc9yRCwDqlcxi490Y6zJdYgYqLQEZhrezG9hxK9AKb_q35gNiXeCf8_hFWTqpG_KeN3M6LTyBMyBHcqO-kAmDR_AaeOEKqo645zkw2rxWQ0U7M7JMaiEFyh9J9Ts1XWbg.jpg",
+            "post": "https://t.me/tsymbalovmarket/3981?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/NvXGHGJ5XVweModGm9B4NObSJWSrwP0J0yNJtv_k33SIB98jajoId2qzxt2K0R7mPJilxE4tamgwo-ygmTw89JD36b6f0jRfFEaIFRIn67WieT25h0sHOWAaTuOOUiVvt1c1nDceqqs_Tu3Ve2HnC_Ko4OXr6axiUGoA7q7Z_PvcnGz5aj396Fm0kAMnUxMbx3O57tyYNNiQXPrMUiTRJ2nbOo_qJbmlTMWEkFZ0K-O6iXU1rSmN43HbXtylz1pRayRBb8ZUqJC8Wl3M1YldsfDYscMES5apa_FxzVWRvK5br7jv0iJNelIOM0Ul_oc12Q3lXJ4drpDKGqyITc14RQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/3982?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/gTPLdb7O45yMsxW36twmt3MaVSmftGhq9niW6qI88akGoRMrgT7jSQ5difyROfV0K1P30SNcXCTjvZq_RwVyBURzNAlzFv-Y7zWd8yEbjZbC1Xrsvv1cVauNMgHWI63-V31A_J1OO49GyoidnCZ72HvuYKN6X7umCOCwC2Sz7E2T_aLl4NPrlgVwR3mfixNdQXn0g-TuRGQZTTcWbx4hhJI-qOXvDzwBW-gFjnuLFGFUCxJaqbNuXfUPhvolXEh6a2IvCTK8b6hswVQlEOTxXTOpTo9NS1BF8HASWrKsjDMm5HPZszna2axKGaQrVUn2jwlr-wLEDcd1yntSGFOFNA.jpg",
+            "post": "https://t.me/tsymbalovmarket/3983?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/L-i7J5vBq0sCuu6En9O7UAWuwOXc7I0EAj2voXtEY7qr-LS5yKTjRZ3tjPAuKedAR037PSOWpgick_kG3KJvErG0xC2IiDIQcCsVpuWMCShJRLOyRqLI6jEAbGnZbNmKdAQEb-87NFmAPOBSr4Q6jgXK36I-l__Y_HYC0JA1LbxcSwBxMwR8Wzh7Jq82gK2ZG3oAjqEtkUCYZA7W_UJnjeFW01EAOBr0Yjo01242JN-kIPbCAYO4uMOsZLdTvdbNq_lOalgAjCmu6WBL8yzTBJyjRTaJeBGSKDn9knHlcgecuUAAtThSu2sTa1fvvISk2RHEwRJBFL-Fu5L4VRVSHA.jpg",
+            "post": "https://t.me/tsymbalovmarket/3984?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/BA1lhZESUow5KVXM_6WOhz5EMkGepaZnP4x5ghAv2SyhY40nc-O6Ed34tlRtNlfy0lkAxCiL2B4bPbaOet2y6yheKemns75bY200rH8UQ0pBw803uBpxxKNTx3Xi-lzNmJ49inc7kVrJYecWHgkvmt4LwS6LKLw7MfyIVdn1ZJjPfQyphqA9e0g9A3tfxw7A3bYRvTMP57w--FRq0wvVcWJYuAEk-bmSH4K1mB5ePAAfv6fzDoYEHhwvsFprcXGEUbvdIt-9jZg9TjUzLk4BRYoi-tgxhGU38XkY32hduCwQsWS85YfGmfXvsh22zy9plI5pz_D1NNwC9HN0fs0TfA.jpg",
+            "post": "https://t.me/tsymbalovmarket/3985?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/kTthZIILtbi2pWPAY0NsTqbfIa5FPcd9TNe-LzIOVcoFZ3P124I5s8puP8AEtw6quJLFnjLG8zVEbLy8WCXrKZKtvpbNG4Bpaz7vpHaPmISmSYE51XUOimOPbrJF_X14uJp9abZJbJMVXF9gHTJZVfY3uw0vL8WqxqSqrD-07h-qE7DbDJij3wXNBvRbYPcgjx2b0eqtEmUZZYYa0_rwjWz7jbJrxph0lJLZkY42qHAPyGsACPEe8Nf22Zdc5Pd-2oJCpWI9l0KLqSWis9_AcVXyAiSeaWa59ZA4x9fD8sBHnpENL9wqeHgpKLcNA8Tt3eGJuZqtyVRnFPR5MeHphw.jpg",
+            "post": "https://t.me/tsymbalovmarket/3986?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/LjYnZhvEj_4KYU-bD-x-iZ3aGYzjZkBq3CK2jvz4hVxgxPIFoTWnniQCNk3b6H4Imjt0whLHtam3Gclqb2W1EMz_czIPWnDTE-Vp51FL7J-kpRb7KLkqPYOAknuhKY61urg_PCnqFtJ3CICWPajLS8xspYD1dC2I8F8kVN767Jg16XItcTSDWxw4SkjBVtiLyaPfgcfkcadYBZsKAnSC-2iOsCYwvPS7uUeevRGr2tfwSzOa8is97tUdR-as5KjBHHRxoyW0fUaPu7sQxKcetc9ZhnQsWOUc2bl5L9Ab9Q4AGVUluo0WIrGi0fkRvIgR5N3jADwQtWVPnisvhCseOw.jpg",
+            "post": "https://t.me/tsymbalovmarket/3987?single"
+          }
+        ]
+      },
+      {
+        "id": 3988,
+        "text": "<s>8 500 000</s> 7 900 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3152\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-08-26T13:54:18+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/Xvid6lwNhnKdQuSLMx4_IDonDVFBaGEInNlLQCpvkDGpON9JTO_1CLOh9sgE9z_6rsoNBPEDWhg-lEjU7UQC5Aps-uXt3ev2krN0ua26Qpahq3Kbqdm2zwXjfx-9XL6gnzvwr4fPISa-RjOeXeEoPTOfMC-9TzRwdAbBqDVq_3MpOkAy891zb4GeLFgrmxO_CRDHpOi5E-1nB_JsgzPZ1QeOEg0GumvbeoyCoApW6C7XKpVHD-yBdj5qnYKet9WOSEbIICgeiKMOt9EsC1_WIYhbgvVTdsYZReryddEyOZNUmSYc_NQKy8y_tO97ZXqVrJ1hrMtDsdxXfrEqwWHakQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/3988"
+          }
+        ]
+      },
+      {
+        "id": 3989,
+        "text": "<s>7 600 000</s> 7 170 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3496\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-08-26T13:55:36+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/Ro7J7MpArXsxiMuJbzjT0LrU5rJR_nhbB5Ig9RNZfXvUcgr4ZtHe8a0x_T0tlQzvLgpQkUQC1q3oRkt0QNMCa2QmI4vp7X7F-Ti_pqLlQ_Atc2QJUDz-1UczW5xmoev95-g-fXSDU44F_XoU_NOmftpgdFzspJoBhf1EM6WevMz5buzGJx1TakSiAsrXICeg4VU_DPqpEm0pYSMR52UvsDPiKYoY1ukvYbPmg4cr4-tcqMsrqH6rSQUsLl5nT-p4z84tWVXQ9soeFsako8h_D79rlkY8qvbUtmIP3SAKwXxIv1y0k7lCluh8T9sDGWJv13dv28ewbMnMzPQkx6ub2A.jpg",
+            "post": "https://t.me/tsymbalovmarket/3989"
+          }
+        ]
+      },
+      {
+        "id": 3990,
+        "text": "<s>8 500 000</s> 7 800 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/2990\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-08-26T13:56:55+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/N8rpJHPWd0MCRmZ4y7zTAXQHFNijKXwwZyjv4ZiPm0Labgzt21KBUSfZIi3USP8j_h8l7x3t_H4iKITcaA_Zrxpdky29BmYikpgo30D_qn8rHCoa-Q4DDVrWy_-LblWw4oUqbEhjmPkxYXI3lHC9S8k9PgLBYp4lwk8j_ZHo7pPVEgRBBTFd4X-x25iHC5jGceJsICUw22zoyXGFIjBmQYEPOcHfGJ-a5PhX4cPsI1WeuzedPaYFBWlrG4KC89yS4fwjbqbXjl1FhIzsiWSQY2PwsFgWxrhR1h7QdnbPO1dswZBhcLfYJaGhrj7Pm6PXyyBPdK7ZsntRkVArfTQqvQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/3990"
+          }
+        ]
+      },
+      {
+        "id": 3991,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9FA2.png')\"><b>🟢</b></i> «Цымбалов Импорт<b>»<br><br>Доступен к заказу из Европы</b>!<br><br><b>BMW 318i (G21 LCI)</b>, Год: 2023<br>Пробег: 33 400 км<br>Стоимость: <b>4 540 000 рублей</b> под ключ в Москве, тариф «Базовый».<br><br>Срок доставки в Москву до 1,5 месяца<br><br>BMW Individual Tansanitblau<br><br>Основные опции:<br><br>2VL Спорт.рулевое упр.с изменяемым коэффициц.<br>337 Спортивный комплект стиль M<br>420 Солнце защитное остекление<br>481 Спортивное сиденье<br>491 Регулировка ширины спинки сиденья водит.<br>4LN ДЕК. ПЛАНКА ALU. RHOMBICLE АНТРАЦИТ<br>676 Система динамиков HiFi<br>6U2 BMW Live кокпит Plus<br>6WC Широкоформатный дисплей<br>704 Спортивная ходовая часть M<br>715 Аэродинамический комплект M Technic<br>760 Shadow-Line с зеркальным блеском<br>775 Потолок антрацит<br><br><br>Контакты менеджера для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">@tsymbalov_manager</a> <br>+7 (929) 928-89-92</div>",
+        "date": "2026-08-27T10:55:51+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/TIuejkttQzKUS1HOiE5kQQgyavJV1z0dTIR3F7V7w79eNtMgpq79KCTdvlJAc-_k85MLa_jB7ZpFkXYqo460CG_QMa_aC6Lyk_J2OxZlyCgBPES7lNFZSe8bZsWnyNMQck_YSw5D4TzmqWHudSoIQE5AkO_s89uibiohUmzU9CkfivjYzSzxIIcdQyNuoP3oPj9ZtP-jCDNU2ee1Tq2R19zycPW0AnVAdtQ7aOV_eChU2rGJ5Ux-pXOpz3Cgeb4rfj04Z3l9Qy36TS-I-gv0dtMXcLzp-23I4Im9vl0UUBecwS1us-p4hbHoLresDu5vFBPTVxHU1jVzF-TKOfN2cQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/3991?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/a1JWINGZWkF4Ba5zY3sz6GnR5wzHL-QtaaSmFFgcAb4OyQilrQBzezyhKlyq7IPCEFR4ZwvrOKITtBe3zfYggPIaSjlazdMgNHoCROqjrZdhZ97RouBPtnZ6llG85WjDbP8DcauiHNV1SVL-c0oKkWTFKgKXRFTNKTt3SxEEC0YYYfY9qgq9xYXIafPmHB75K2pSTXNkkSZcDjiyJptVbXVD2l0cXSdKzKzOmCkaZ5Q92HUgOgWoF6UF1qsoGNkaYRQE1gYYgZwFWnHbgZxT-fdnxvl39SIjnxtNsstIJ-UcunxIMM3A18YQxhoQBanpNMUmHAo-rEerqvRio2B6pQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/3992?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/t57wVMGCqeGlpkAuTKXkSvbDURQj8ciI8n5ShJ99Wbcei2oWuT-FBVAG17gP6HuvAfzdMW3Br45o0alOWiK-N_p5nvZU_a9J3obZjqcJF1CtwwRyuIHbOHvaI83bRDlX7NE2jycVmhsvt3V9SU_G_sU5hQWhtyyZLEVIh2vELxouWFknXzS1drWGMLXJwF2CuuHpxm9O5zp96RvKtmcT4cEf7ZSTS1po9MMX9sbJYgV27M8yTeLgthAqTQPGPSJH4OdbJey3G9bKqqKlwodnfb5qluhJyfauTwgyBNq89hJ1ES50FUnOkA9TL0PlxswrUsHtuyWkhtiB5-ALkFXgQQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/3993?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/WUhEtdbXutEgq56iEc6WnXXQjPngYZcuuYgeXKOPBEoqepZKWUKsS0G5WLFxLs3yNdf7qndAO6Q4TuhYtJ01L9sjP2dX9qeQAroz6emC6tmgnZ-xFCtCq0zrUukMHbOakuZI73J6oL1cWniigIaWbmJk-APmMs3mpnnYCEjN1qv-m0kj3UIn4NZbz_hF2UIhypGlINLGmOHbYM689ggfA3xCPIhPoy1KClxyRIOaCu1kOg6mbMFDuvnieKI7fd2PS7h9ovcucEZ0UBJOIGkMaw8wQlivDd10OHoQSqOUoYVeNLKkEBk_kJkKPIgq8o8G5vZugn6YKpG046jQhJxBFw.jpg",
+            "post": "https://t.me/tsymbalovmarket/3994?single"
+          }
+        ]
+      },
+      {
+        "id": 3996,
+        "text": "<a href=\"https://t.me/tsymbalovmarket/3947\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">Автомобиль</a> из наличия продан. <br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-08-29T20:33:35+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/uqh64N9GLqKFD4Cug7fJVSt7zj5l5WQwNRxcY2YExJrvt2s8W5MEAo9VOmVzU6mGrphyxEluoH6McmIY99_K8rVbTWi9_yuMs-K5k12gY1TKnKzxFHqo4SvnWlj38YJ8G2_kPNDqI01ch5vI80C4ZA2DgVjoqoDEx0QweHCR8cYrvDE3xTHX5AxPBFnDBY6-h8zP-B9LEWAcFK3mACfCb0cpkwe26vjzKqD_lXB0t_Ve4hQxv0HBwsNgnOU7RCdbrQF7mH2SXSB6_YzakiMn6q5hhmfVBmYd0pHjQFPz9Fjfd1yCSoCcCOglUH7x7OMKjfEjmdEdHzivFblnTWA9OA.jpg",
+            "post": "https://t.me/tsymbalovmarket/3996"
+          }
+        ]
+      },
+      {
+        "id": 3997,
+        "text": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AAA.png')\"><b>⚪️</b></i> «Цымбалов Классика»<br><br>29 631 км<br>003 Clubsport Package<br>640 Chrono Package Plus",
+        "date": "",
+        "photos": []
+      },
+      {
+        "id": 3998,
+        "text": "<s>7 170 000</s> 6 990 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3496\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-09-01T11:58:32+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/hFROOLQ9I--_syt23EHlwzvrjSNyc5TxjEHE4kU0u0aiDEO8WQUY5Na8RQEe8atI6DwXkX5M5HCCNZjjiNHwvr4up_2aiMNvynWuxp7s4wvf96fge-bETB5o_T253UYTY7_HvipB7UemPzTPWyTCUlTgH4S5-szTXmfnyytan-Dy-7WdQhjmBBKI2kQkAygXpM5i13SDyNr7lFybUFUuxkJkCQB-jr-oXFdPNpmcox_Y8TKpTnZ7v3QQ2dv1a6xEV224q3COA4VfskUtN7Yy-F5lMMTsjxHmDqkN_GqK0HXoyX1a5ITiWwqjcrYriZl0D9LyFU_KFtI4I-juXt1gDA.jpg",
+            "post": "https://t.me/tsymbalovmarket/3998"
+          }
+        ]
+      },
+      {
+        "id": 3999,
+        "text": "<s>13 350 000</s> 12 990 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3828\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-09-02T11:08:33+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/fFKVDYB_1cQRhV0iMhr0tIobb5Um--iIbe3rcLmXoLTZqEewowa2eZYU66eNPRjEEvS9yVSynsFRRkuZHlbC_qIUZNMB2jkbi722Sa8xgG2aGvnrqhhOWdU0aclHDNrrH-4n4YHmeSwyrmKo8h4dtDMW62KoiQJdFU3ta76W-aoK1lzWyVQq_LB5I5BqsZxZGi4AlsV_yC6Xv-5PILxRW4eRFK64-xOBbkgBKTj4ypGtMOVt7Gw7o_gFwM5OCH8B2vkamKhtdiSp_LnX4QK7VyVZ8bX9niAn4phRFW6-k6sfna6ZUO-wcSzJtrJspqKEydQSOUP1WGY756fXRaZgGA.jpg",
+            "post": "https://t.me/tsymbalovmarket/3999"
+          }
+        ]
+      },
+      {
+        "id": 4000,
+        "text": "<a href=\"https://t.me/tsymbalovmarket/3346\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">Автомобиль</a> из наличия продан. <br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-09-07T08:57:13+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/PTc4bBKDBiA-O_fEakQDu7pswGT6y5LxQPye_Pz3-Yp_XqVh7uziuUntJ78E1Mh2-nGAhi44ywmX5UgwKEkuQ2z3VX9zB2PC1EBvAFVmZxG0Fcq8Q0rzBPowlwtTF_TOEAZ8Rnvv5rh4sWk87nY-h10AHR6Je48h9uK1T6MnM8gz-Fhhhu6TU35SL-zGN9ObUpni6nq_LUb42adh4XePucEUKmz0hDUEdYBreXttKfNY8oou-FBZkNlZY9fz5QkzQuc2JcGB8D03fG4wHgNRqdwgE3oQ-hWfx02Kcj-8iLDwb-rC-Q1QmC8QVHeoAmhxbE5hoS0Wd3uYbEVf4PinRw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4000"
+          }
+        ]
+      },
+      {
+        "id": 4001,
+        "text": "<s>3 900 000</s> 3 745 000 рублей.<br>Цена на <a href=\"https://t.me/tsymbalovmarket/3875\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">автомобиль</a> снижена!<br><br>Полный список лучших автомобилей в продаже <a href=\"https://t.me/tsymbalovmarket/1144\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">по ссылке</a>.",
+        "date": "2026-09-07T09:04:34+00:00",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/PE6avZQVCyMSNrJJxeETbvZ0LTfWQ6wly-KeJSNdEqPZOadVeM55uf8SQ89YfMwgCiIs9yDjeDnKAq791jOY_OCBHWs-4wtP0SFfS3qj8yRIto6SVALTO5D_1WJHruaDQrgAaYJGwMfRKuqsz35zOk3oaSjmZAsv6dAEv7S1Eir-Zxi2osoGMhjjRzIdADwikBGW4m6gD7FHYbsHwtdib5t0WLr0ohrNVVgwaQwGfhBWEt-H0IYvYc9XRMdgl8ZPRS94w_Nh1jyKl7sz0due5HEIdr60JQ91CkkBZeqHj-ChPSNjFHQ0MW9Awgno8mFOxWzuU4AQsq3TGHqLFCbcvQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4001"
+          }
+        ]
+      },
+      {
+        "id": 4002,
+        "text": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i> «Цымбалов Цена»<br><br>NISSAN X-TRAIL 2017 AT<br><br>Дилерский автомобиль. Один владелец, оригинальный пробег 103 958 км. Бензиновый двигатель 2 литра 144 л.с.<br><br>9 лет в одних руках. Максимальная комплектация для переднего привода - SE+. Камеры 360, зимний пакет, двухзонный климат, электропривод двери багажника, круиз-контроль, бесключевой доступ и так далее.<br><br>Стоимость: 1 690 000 рублей + торг.<br><br>Контакты менеджеров для связи: <br><a href=\"https://t.me/tsymbalov_manager\" target=\"_blank\">@tsymbalov_manager</a><br>+7 (929) 928-89-92<br>+7 (929) 928-81-11<br>+7 (926) 787-05-49 (Цымбалов Классика)</div>",
+        "date": "",
+        "photos": [
+          {
+            "url": "https://cdn4.telesco.pe/file/FFZ4oYHCBTBLMN0EjvfECzMalf6I7zCwDAjH8ZXfGiLWDk0dkQxwFQHHU1QvzNQeD8UYZgjSk4AHDkJy-9LxTxQZz9Jo5FsjJbYJAgN9-b5WhIjX7__WtCyf_Alts6DrPnqK9IMDV9d5me-f8jv6FXhzxol2T-87-R3a6JP19x_SniCHAUub3zD1PwRzzwf_Hw3A6LGFDG6lsWoXXFaysp6HYZRrKNQ1WtRAx3_pRNxVDnZZ5VcLsyC79ucLIhsje5AX4K3jzpqPlD3KQ2pLIs5BNivD9hcYsR8jHLxPuhy3Ois75V_SHWNtdUsn_qHoA5SBdg1UUcVgavMr1BqE3A.jpg",
+            "post": "https://t.me/tsymbalovmarket/4002?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/tEpDXeteugzDx1YbIzwe3eU0sEe0kB-rZOEk35j7AET4vWAqxMD7HUZr44E9JuI1ZFyVx0d7raeWxusImw8kLZ8zab37PlJBKTRQYMHslTzNxOmvSPF3Ev2eWVEJMyndIhQKOESbYjzQgmQppFDYdQx6BgFNeP16upLPAdCYLoAFZqaPHd0Mo_gK9XhRMfbcTXQUbTJMjB6FvAk4mrO098SR1uFvnRzwEj3Km1r4zOJsUvzcj4ChgtLWR1ZUqKSTrofOhFl_lqGXGOyri0MysLOs4tbiWSZB0SWGmmmHCmZxQeAzQhfGjNEgnTDz-GRCMsWm4wWe4EpuectNu6Vfsg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4003?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/eJfs0HI7ZVBFQF7Ylmg7RS3IHnQ_A6z1FXEEUGxcKWi0RtGw0OKEvp7VhhKYh5P93xyQes-5n8w31BrOPrglFAlFakVI-eT3hpVcbgAqBSNjrlkkHAuepwVokfbX8mzzrd4dCrPTerMvQUpdqXmTK8JwWVdXBG9-dxtxCWMx0VjJMuhxEG34rQFRqQ_rsmDTA_8BXy-QYdg7ahvm2zIemv76MkI_Vb5VpkuJ3szDpX1KZm-qWdCLmHoR9eE9_SnAWlz-JOs5UzOkfWdSXHi2qYd2FYCZyvShl0HULAVphL4rhG6kaSAtHwh80WCrFpJg__lofaRgoR_dwWUiNj8goQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4004?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Kr0B4_Lsf86-2qsjFJGWH_qM3lYBXaTSPQhLi6RJ8jPwCbJTtv1rWMvPbZIC8_LHXyYsOpmQYMJw9cGz_STIdIktZgtwvRpqwkAVjYRXcr0AE-_AZijBF_KS-dh3QVMOJ7wY0srP2b-1SpXEIQXQE3gP9NykFonEwuMJzMWL4siSO9IVV9t5x5vDT3IotiHHRID6Sh3Av4HLesDVpTzkgJvlqZcCOFTbGiAzXtZPol65CuHPUn_BIBPgjJzw6Nj9AhR3RdHM38LPKxSuzZ0n-W760NjQmuce_6zbxfx3iXld4RSgxWOuowcH4tOSOFJSencqkdJcfwY8q5ojedww_A.jpg",
+            "post": "https://t.me/tsymbalovmarket/4005?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Wub_cw_U_DFDPpVlu6zYygozN0SrCYPxFhHhArto0VtSz3iFB0MXxM70k7vVh8NZRAhHYsfF9hpBFfapcNGs9cAoy3_VqL9IvPYwlEPTcErWKVf1fm9x3k2s0pHmKvvTig_TabGbeXd61ZfVPEsAPzdUHwozW52lqEmzIRSvbCx5tACjB9P-I8schOFRms4cC5MEUitpRURfN46-9vvAHhXMS1MSiGWKm7P79rrvxOaPVMio2zvb-uv5GlAL92oX50ZTR69Ixjd701pGPAgunDDFd0mo8JsAuRmUFpjxjzxKIfzskM0NO3vfqy8HHGwfc_8zHH46vhtm2V-_6FMWiQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4006?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/b_PrRYbMqQiJ_XvTgHcaJ-a_W3hFqezeT_tQ7x_AyJp8fq67UqrZBCqUjiu5OgKYkH7yZWzu-JpPF2I5EIHl108Lnsv2n_0CZqFVyACQIdwWY7YEDvZP6ukHNM33fQRNlPi4ykfauJctIW8EC7atn3KrWrfXpMLU40Gm2nGNThwq8so_LLv8R-0Mf-eVfxkORMdzbt0vpx40lsWoIc8x4whqqqOUJxT724ylePBZw2TQNB732IeIQaqUsHEQ86xyCwCRaBoOKJ4HRIvkBvU2wFd3t97SYLqkIJlzuHIJBDN3Z9A4N4NvUJsY_Jf-VQAdPoptjV73rnG6b3_w0hrOwQ.jpg",
+            "post": "https://t.me/tsymbalovmarket/4007?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/grt-Jvx_4p6DVYFbM4IiyBmB1NlzEDwk-r2hGPVRdUm2p52cOhLxk9XS0U9JVDRK6Wo29IYjscqtTED_AdQXXQEpivVTgHgH8xr6qU2yTCO-LgrPuaUZMJG1b54pnDxbSrh6FzcEiBbWLjK-eHvELlynEu4_YONY2iTBCt1Yc8MGVGQjXH-er3FpSsZw8gOZKPw83ByKO-XIa88UcEeSxk7O356W_o93noX6YYsLSunrI5sZwIAYMdGb9P3WvlMWchcsC2_inNsL5C79zeIb3TMD6bKcUauiogW9woGGpY-uo8L7w1jRbPJbu3wjkpOLH1IuaAa1rnumUTh3giTsYw.jpg",
+            "post": "https://t.me/tsymbalovmarket/4008?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/Ng3d6qEUx_r4FgKCCJ54mpztGwoTIp0K280aOPm5brOBV1zpcFgdPB22W7VKQUEl-ozwsboIDfaI9tH03HqmpQ9tJJ52gOLdUXuZFYdIYkD1nylVNtJf87pUwlb0zlo0FqT8hAelyU0MQdGTKkykBUZwltMeOJWJ0EWRlCl8-wezqTo_SHPjuY_IUotLmeHg9W8P6vcgZC3zPdha12ElO0EtgDsMQvZt1T0LG5p08ZJqFLeHM_R_0YiqSR7__jF5wgO4tnQ7BFRN8bn2LbLD4XglWOfD_3IXen3ANj06Y9NozCOFqycY3ed6RBpxF4Ep1fKqW3fRL8ftnWWI3-n3pA.jpg",
+            "post": "https://t.me/tsymbalovmarket/4009?single"
+          },
+          {
+            "url": "https://cdn4.telesco.pe/file/VcizAnzH86YZkeotrc-ymRty_FiVA5alzuJtBrSfdtBF6L-yMcAYU6qk_jrbu9k8ougwSBKv6hcbw-RmUafaZErR04C1hWBRnYH4gTvI0BIcY2GYv_DsoqxvvN2KWZFlBdI62CPHqzUUlQIPjWrw4pttIVK_0DTDryITl5dz69tDjir9gj79EobHWct16lWS62uvia1rVcumfl91YKjXfSrf8vHgTgcek20PtGA8MMEIA7elWyWSWPfcL1LOXJlZWKOAy_wB1rmBuMcHvUMP2fq6dUXLD4j0aLev3hAPeeHcATn3X69fBW6gH5d5HcmjhyrEuPLXZoZBmRB0dNatIg.jpg",
+            "post": "https://t.me/tsymbalovmarket/4010?single"
+          }
+        ]
+      }
+    ]
+  }
+]

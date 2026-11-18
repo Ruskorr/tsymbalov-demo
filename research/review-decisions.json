@@ -1,0 +1,165 @@
+[
+  {
+    "id": "tsymbalovmarket-3042",
+    "decision": "исключено",
+    "reason": "В закрепе, но в объявлении ПРОДАНО",
+    "sources": [
+      "https://t.me/tsymbalovmarket/3042"
+    ]
+  },
+  {
+    "id": "tsymbalovmarket-4032",
+    "decision": "исключено",
+    "reason": "В закрепе, но СНЯТ С ПРОДАЖИ",
+    "sources": [
+      "https://t.me/tsymbalovmarket/4032"
+    ]
+  },
+  {
+    "id": "tsymbalovmarket-4176",
+    "decision": "требует проверки",
+    "reason": "В закрепе наличия, но производство запланировано на январь 2027; изображения конфигуратора не доказывают внешний вид готовой машины",
+    "sources": [
+      "https://t.me/tsymbalovmarket/4176"
+    ]
+  },
+  {
+    "id": "tsymbalovmarket-3726",
+    "decision": "в наличии",
+    "reason": "Старый статус в пути обновлён сообщением 4404: ссылка именно на этот экземпляр и текст приехал в Москву",
+    "sources": [
+      "https://t.me/tsymbalovmarket/3726"
+    ]
+  },
+  {
+    "id": "tsymbalovmarket-4404",
+    "decision": "требует проверки",
+    "reason": "В закрепе наличия, но В ПУТИ; три разных Porsche нельзя объединять",
+    "sources": [
+      "https://t.me/tsymbalovmarket/4404"
+    ]
+  },
+  {
+    "id": "tsymbalovmarket-4378",
+    "decision": "требует проверки",
+    "reason": "Предложен только обмен, не обычная продажа",
+    "sources": [
+      "https://t.me/tsymbalovmarket/4378"
+    ]
+  },
+  {
+    "id": "tsymbalovmarket-1690",
+    "decision": "в наличии",
+    "reason": "Год не установлен: 1990 в объявлении, 1994 в закрепе; прибытие подтверждено",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1690"
+    ]
+  },
+  {
+    "id": "tsymbalovmarket-4203",
+    "decision": "требует проверки",
+    "reason": "4397 подтверждает начало пути; текущий закреп называет наличием, отдельное прибытие не подтверждено",
+    "sources": [
+      "https://t.me/tsymbalovmarket/4203",
+      "https://t.me/tsymbalovmarket/4397",
+      "https://t.me/tsymbalovmarket/1144"
+    ]
+  },
+  {
+    "id": "tsymbalovmarket-3184",
+    "decision": "требует проверки",
+    "reason": "Групповое предложение более 10 машин: нельзя представить одним экземпляром",
+    "sources": [
+      "https://t.me/tsymbalovmarket/3184"
+    ]
+  },
+  {
+    "id": "unlinked-9",
+    "decision": "требует проверки",
+    "reason": "В закрепе нет ссылки на карточку; список ближайших поступлений 4565 противоречит заголовку наличия",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1144",
+      "https://t.me/tsymbalovmarket/4565"
+    ]
+  },
+  {
+    "id": "unlinked-10",
+    "decision": "требует проверки",
+    "reason": "Строка В ПРОЦЕССЕ не задаёт статус продажи; отдельная карточка не найдена",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1144",
+      "https://t.me/tsymbalovmarket/4565"
+    ]
+  },
+  {
+    "id": "unlinked-11",
+    "decision": "требует проверки",
+    "reason": "Строка В ПРОЦЕССЕ не задаёт статус продажи; отдельная карточка не найдена",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1144",
+      "https://t.me/tsymbalovmarket/4565"
+    ]
+  },
+  {
+    "id": "unlinked-12",
+    "decision": "требует проверки",
+    "reason": "Строка В ПРОЦЕССЕ не задаёт статус продажи; отдельная карточка не найдена",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1144",
+      "https://t.me/tsymbalovmarket/4565"
+    ]
+  },
+  {
+    "id": "unlinked-13",
+    "decision": "требует проверки",
+    "reason": "Строка В ПРОЦЕССЕ не задаёт статус продажи; отдельная карточка не найдена",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1144",
+      "https://t.me/tsymbalovmarket/4565"
+    ]
+  },
+  {
+    "id": "unlinked-14",
+    "decision": "требует проверки",
+    "reason": "Строка В ПРОЦЕССЕ не задаёт статус продажи; отдельная карточка не найдена",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1144",
+      "https://t.me/tsymbalovmarket/4565"
+    ]
+  },
+  {
+    "id": "unlinked-15",
+    "decision": "требует проверки",
+    "reason": "Строка В ПРОЦЕССЕ не задаёт статус продажи; отдельная карточка не найдена",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1144",
+      "https://t.me/tsymbalovmarket/4565"
+    ]
+  },
+  {
+    "id": "unlinked-16",
+    "decision": "требует проверки",
+    "reason": "Строка В ПРОЦЕССЕ не задаёт статус продажи; отдельная карточка не найдена",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1144",
+      "https://t.me/tsymbalovmarket/4565"
+    ]
+  },
+  {
+    "id": "unlinked-17",
+    "decision": "требует проверки",
+    "reason": "В закрепе нет ссылки на карточку; список ближайших поступлений 4565 противоречит заголовку наличия",
+    "sources": [
+      "https://t.me/tsymbalovmarket/1144",
+      "https://t.me/tsymbalovmarket/4565"
+    ]
+  },
+  {
+    "id": "tsymbalovmarket-4596",
+    "decision": "требует проверки",
+    "reason": "Торги 19.11.2026: результат и сохранение предложения после торгов не опубликованы в проверенных источниках",
+    "sources": [
+      "https://t.me/tsymbalovmarket/4596"
+    ]
+  }
+]
