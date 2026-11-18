@@ -17,3 +17,5 @@
 Каналы: https://t.me/tsymbalov_auto и https://t.me/tsymbalovmarket
 Instagram (не проверен): https://www.instagram.com/tsymbalov_auto/
 Логотип, точные цвета и визуальные примеры не получены; не реконструировались по догадке.
+
+Обновление: логотип получен с сайта в исходном PNG 1920×933 (logo.png, URL в logo-source.txt). Наблюдаемая палитра сайта: белый #FFFFFF, чёрный #000000, серый #575757. Это цвета интерфейса сайта, не утверждённый брендбук. В фотографиях шоурума характерны тёмный фон и красная подсветка. Примеры оформления: research/website-desktop.jpg, channel-list.jpg, instagram-profile.jpg. Instagram доступен в ограниченном публичном представлении.

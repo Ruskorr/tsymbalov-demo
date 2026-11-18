@@ -7,3 +7,4 @@ node_modules/
 .auth/
 *cookie*
 *session*
+research/tmp/
