@@ -1,0 +1,9 @@
+originals/
+*.tmp
+.env
+.env.*
+node_modules/
+.cache/
+.auth/
+*cookie*
+*session*

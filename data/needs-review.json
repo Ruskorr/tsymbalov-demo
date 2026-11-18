@@ -1,0 +1,17 @@
+[
+  {
+    "id": "tsymbalovmarket-4510",
+    "make": "BMW",
+    "model": "M5 F10",
+    "mileage_km": 3000,
+    "status": null,
+    "price": null,
+    "published_at": null,
+    "collected_at": "2026-11-18",
+    "source_url": "https://t.me/tsymbalovmarket/4510",
+    "evidence_url": "https://t.me/s/tsymbalov_auto",
+    "status_source": null,
+    "photos": [],
+    "missing_or_conflicting": ["Исходное объявление недоступно; данные взяты из пересылки основного канала", "Статус, дата и связь с текущим закрепом не подтверждены", "Цена, год, характеристики и фотографии не получены"]
+  }
+]
