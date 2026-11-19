@@ -1,0 +1,137 @@
+[
+  {
+    "id": "selection",
+    "name": "Подбор и диагностика",
+    "description": "Помогаем найти и проверить автомобиль.",
+    "items": [
+      "Подбор под ключ",
+      "Выездная диагностика",
+      "Сопровождение сделки"
+    ],
+    "contact": "tsymbalov_manager",
+    "phone": "+79299288992",
+    "sources": [
+      "https://t.me/tsymbalov_auto/2098",
+      "https://t.me/tsymbalovmarket/2990"
+    ],
+    "photos": [
+      "assets/cars/2990/01.webp",
+      "assets/cars/2990/02.webp",
+      "assets/cars/2990/03.webp",
+      "assets/cars/2990/04.webp"
+    ],
+    "image_note": "Автомобили и детали из публикаций компании. Иллюстрации, не отдельные выполненные заказы."
+  },
+  {
+    "id": "import",
+    "name": "Цымбалов Импорт",
+    "description": "Автомобили под заказ. Обсудите с менеджером желаемую модель и условия доставки.",
+    "items": [
+      "Поиск автомобиля",
+      "Импорт автомобилей"
+    ],
+    "contact": "tsymbalov_manager",
+    "phone": "+79299288992",
+    "sources": [
+      "https://t.me/tsymbalov_auto/2098",
+      "https://t.me/tsymbalov_auto/1815",
+      "https://t.me/tsymbalovmarket/4530"
+    ],
+    "photos": [
+      "assets/cars/4530/01.webp",
+      "assets/cars/4530/02.webp",
+      "assets/cars/4530/03.webp",
+      "assets/cars/4530/04.webp"
+    ],
+    "image_note": "Автомобили и детали из публикаций компании. Иллюстрации, не отдельные выполненные заказы."
+  },
+  {
+    "id": "sale",
+    "name": "Комиссионная продажа",
+    "description": "Поможем с продажей вашего автомобиля.",
+    "items": [
+      "Комиссионная продажа"
+    ],
+    "contact": "tsymbalov_manager",
+    "phone": "+79299288992",
+    "sources": [
+      "https://t.me/tsymbalov_auto/2098",
+      "https://t.me/tsymbalovmarket/2990"
+    ],
+    "photos": [
+      "assets/cars/2990/01.webp",
+      "assets/cars/2990/02.webp",
+      "assets/cars/2990/03.webp",
+      "assets/cars/2990/04.webp"
+    ],
+    "image_note": "Автомобили и детали из публикаций компании. Иллюстрации, не отдельные выполненные заказы."
+  },
+  {
+    "id": "classic",
+    "name": "Цымбалов Классика",
+    "description": "Редкие автомобили в уникальном состоянии.",
+    "items": [
+      "Коллекционные автомобили",
+      "Хранение коллекционных автомобилей"
+    ],
+    "contact": "tsymbalovauto",
+    "phone": "+79267870549",
+    "sources": [
+      "https://t.me/tsymbalov_auto/2098",
+      "https://t.me/tsymbalovmarket/1294"
+    ],
+    "photos": [
+      "assets/cars/1294/01.webp",
+      "assets/cars/1294/02.webp",
+      "assets/cars/1294/03.webp",
+      "assets/cars/1294/04.webp"
+    ],
+    "image_note": "Автомобили и детали из публикаций компании. Иллюстрации, не отдельные выполненные заказы."
+  },
+  {
+    "id": "detailing",
+    "name": "Ц Детейлинг",
+    "description": "Уход за автомобилем и внимание к деталям.",
+    "items": [
+      "Полная и частичная оклейка",
+      "Полировка",
+      "Уход за кожей",
+      "Керамическое покрытие"
+    ],
+    "contact": "tsymbalovauto",
+    "phone": "+79299288992",
+    "sources": [
+      "https://t.me/tsymbalov_auto/2490",
+      "https://t.me/tsymbalov_auto/2227"
+    ],
+    "photos": [
+      "assets/services/detail-0.webp",
+      "assets/services/detail-1.webp",
+      "assets/services/detail-2.webp",
+      "assets/services/detail-3.webp",
+      "assets/services/detail-4.webp",
+      "assets/services/detail-5.webp"
+    ]
+  },
+  {
+    "id": "parts",
+    "name": "Ц Запчасти",
+    "description": "Обратитесь к менеджеру по вопросу запчастей.",
+    "items": [
+      "Запчасти и покрышки из Германии"
+    ],
+    "contact": "tsymbalov_manager",
+    "phone": "+79299288992",
+    "sources": [
+      "https://t.me/tsymbalov_auto/2098",
+      "https://t.me/tsymbalovmarket/2990"
+    ],
+    "photos": [
+      "assets/cars/2990/01.webp",
+      "assets/cars/2990/02.webp",
+      "assets/cars/2990/03.webp",
+      "assets/cars/2990/04.webp"
+    ],
+    "image_note": "Автомобили и детали из публикаций компании. Иллюстрации, не отдельные выполненные заказы."
+  }
+]

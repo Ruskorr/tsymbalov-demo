@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import {readFile,access} from 'node:fs/promises';
+const c=JSON.parse(await readFile('data/ui-catalog.json','utf8'));assert.equal(c.length,25);assert.equal(new Set(c.map(x=>x.id)).size,25);assert.equal(c.filter(x=>x.status==='в наличии').length,20);for(const car of c){assert(car.photos.length);for(const p of car.photos)await access(p.path);assert(!car.description.includes('F12 TDF'));}console.log('25 cards, images, status counts and mixed-post cleanup passed');
