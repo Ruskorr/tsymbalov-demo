@@ -1,0 +1,19 @@
+{
+  "before_bytes": 129642995,
+  "after_bytes_precommit": 153700186,
+  "assets_bytes": 50233378,
+  "build_bytes": 43719342,
+  "folders": {
+    ".git": 46051283,
+    ".runtime": 149,
+    "app": 0,
+    "assets": 50233378,
+    "data": 467957,
+    "dist": 43719342,
+    "research": 13116598,
+    "scripts": 58481,
+    "src": 35020
+  },
+  "removed_files_bytes": 2175154,
+  "archived_new_originals_bytes": 4268859
+}

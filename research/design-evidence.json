@@ -1,0 +1,107 @@
+{
+  "contract": "design-contract.md",
+  "targetViewports": [
+    "360x900",
+    "390x900",
+    "430x900",
+    "1280x900",
+    "1440x900",
+    "1920x900"
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Native buttons, labels, checkbox multi-select, summary sort; Tab focus checked on mobile filter; gallery arrows and Escape checked; reduced-motion animation none. Light text and focus rings on graphite."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "132 route/viewport combinations without horizontal overflow; filters expanded at 360 also fit; two cards mobile; screenshots reviewed at narrow and wide widths."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "pass",
+      "evidence": "450ms delayed image requests and rapid thumbnail selection leave current frame until next loads."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "Empty favorites differs from saved cars with no matching filters; reset verified."
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "Aborted ui-catalog request displays retry view; after restoring request reload succeeds."
+    },
+    "partial": {
+      "status": "pass",
+      "evidence": "Alpina unknown year omitted; no-price Ferrari cards show price on request and sort after priced cards."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "Favorite state persisted after reload; request form deliberately cannot submit."
+    },
+    "permission": {
+      "status": "not-applicable",
+      "reason": "No registration or permission-gated UI; user chose disabled lead sending."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "360x900",
+      "artifact": "screenshots/site-360.png",
+      "observation": "site at 360px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "390x900",
+      "artifact": "screenshots/site-390.png",
+      "observation": "site at 390px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "430x900",
+      "artifact": "screenshots/site-430.png",
+      "observation": "site at 430px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "1280x900",
+      "artifact": "screenshots/site-1280.png",
+      "observation": "site at 1280px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "1440x900",
+      "artifact": "screenshots/site-1440.png",
+      "observation": "site at 1440px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "1920x900",
+      "artifact": "screenshots/site-1920.png",
+      "observation": "site at 1920px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "360x900",
+      "artifact": "screenshots/app-360.png",
+      "observation": "app at 360px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "390x900",
+      "artifact": "screenshots/app-390.png",
+      "observation": "app at 390px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "430x900",
+      "artifact": "screenshots/app-430.png",
+      "observation": "app at 430px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "1280x900",
+      "artifact": "screenshots/app-1280.png",
+      "observation": "app at 1280px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "1440x900",
+      "artifact": "screenshots/app-1440.png",
+      "observation": "app at 1440px, no horizontal overflow; mobile grid two columns."
+    },
+    {
+      "viewport": "1920x900",
+      "artifact": "screenshots/app-1920.png",
+      "observation": "app at 1920px, no horizontal overflow; mobile grid two columns."
+    }
+  ]
+}

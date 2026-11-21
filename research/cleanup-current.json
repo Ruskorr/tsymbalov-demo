@@ -1,0 +1,106 @@
+{
+  "removed": [
+    {
+      "path": "assets\\services\\company-4.webp",
+      "bytes": 163220
+    },
+    {
+      "path": "assets\\services\\company-6.webp",
+      "bytes": 89180
+    },
+    {
+      "path": "assets\\services\\company-7.webp",
+      "bytes": 88662
+    },
+    {
+      "path": "assets\\services\\company-8.webp",
+      "bytes": 370322
+    },
+    {
+      "path": "assets\\services\\company-11.webp",
+      "bytes": 127008
+    },
+    {
+      "path": "assets\\services\\company-12.webp",
+      "bytes": 108632
+    },
+    {
+      "path": "scripts\\redesign.py",
+      "bytes": 16538
+    },
+    {
+      "path": "scripts\\content-refresh.py",
+      "bytes": 4967
+    },
+    {
+      "path": "scripts\\add-confirmed-offers.py",
+      "bytes": 2722
+    },
+    {
+      "path": "scripts\\research-refresh.py",
+      "bytes": 1027
+    },
+    {
+      "path": "scripts\\photo-sheet.py",
+      "bytes": 461
+    },
+    {
+      "path": "scripts\\storage-refresh.py",
+      "bytes": 1422
+    },
+    {
+      "path": "scripts\\verify-current.py",
+      "bytes": 2342
+    },
+    {
+      "path": "research\\visual-check.jpg",
+      "bytes": 65088
+    },
+    {
+      "path": "research\\company-contact-sheet.jpg",
+      "bytes": 75512
+    },
+    {
+      "path": "research\\covers-contact-sheet.jpg",
+      "bytes": 162883
+    },
+    {
+      "path": "research\\screenshots\\redesign-app-390.png",
+      "bytes": 204639
+    },
+    {
+      "path": "research\\screenshots\\redesign-home-1440.png",
+      "bytes": 690529
+    },
+    {
+      "path": "scripts/finalize-records.py",
+      "bytes": 5171
+    },
+    {
+      "path": "scripts/write-evidence.py",
+      "bytes": 2814
+    },
+    {
+      "path": "research/official-site.html",
+      "bytes": 178077
+    },
+    {
+      "path": "research/market-current.html",
+      "bytes": 61201
+    },
+    {
+      "path": "research/market-new.html",
+      "bytes": 60665
+    },
+    {
+      "path": "research/market-new-2.html",
+      "bytes": 49693
+    },
+    {
+      "path": "research/taplink-current.html",
+      "bytes": 7762
+    }
+  ],
+  "bytes": 2540537,
+  "reason": "New unused derivatives have verified original archives; one-off mutation scripts and superseded review sheets are reproducible."
+}

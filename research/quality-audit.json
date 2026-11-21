@@ -1,0 +1,63 @@
+{
+  "samples": [
+    {
+      "id": "2990",
+      "downloaded": {
+        "path": "D:\\project archives\\tsymbalov-demo\\originals\\2990\\01.jpg",
+        "dimensions": [
+          800,
+          799
+        ],
+        "bytes": 117613
+      },
+      "displayed": {
+        "path": "assets\\cars\\2990\\01.webp",
+        "dimensions": [
+          800,
+          799
+        ],
+        "bytes": 82430
+      }
+    },
+    {
+      "id": "4002",
+      "downloaded": {
+        "path": "D:\\project archives\\tsymbalov-demo\\originals\\4002\\01.jpg",
+        "dimensions": [
+          800,
+          640
+        ],
+        "bytes": 128680
+      },
+      "displayed": {
+        "path": "assets\\cars\\4002\\01.webp",
+        "dimensions": [
+          800,
+          640
+        ],
+        "bytes": 104304
+      }
+    },
+    {
+      "id": "4492",
+      "downloaded": {
+        "path": "D:\\project archives\\tsymbalov-demo\\originals\\4492\\01.jpg",
+        "dimensions": [
+          600,
+          800
+        ],
+        "bytes": 86236
+      },
+      "displayed": {
+        "path": "assets\\cars\\4492\\01.webp",
+        "dimensions": [
+          600,
+          800
+        ],
+        "bytes": 55966
+      }
+    }
+  ],
+  "finding": "Gallery files preserve source dimensions, mostly 800px CDN. Old HTML height=800 remained when CSS width changed, causing tall grey regions. Fixed height:auto. No upscaling or sharpening. Higher-resolution Telegram originals remain unverified.",
+  "logo": "Official PNG 1920x933, no vector found on official website."
+}

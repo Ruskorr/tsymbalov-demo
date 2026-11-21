@@ -1,0 +1,402 @@
+[
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\01.jpg",
+    "optimized": "assets/cars/4604/01.webp",
+    "source": "https://cdn4.telesco.pe/file/rzdxkGRyhwvACjSDRad7UCL3H9kdMMpy5dtHUFmUXvzKzOJJq9UmDMuTls2WsIf2EmS6jJit-cjZgCDyK_NUY6dN6d3Htnu30s7T4SXm1p03zHrtvlYkvc8U9yoAgmxF3AWDrdn0q90vlM5mUyQ6LW2an9Vv5sXMUmzuFFGIqtj2sy4e91I_v1mv31eUfKaQBFJGFsWAsorLiDUVTdCr4F6gXB3yz5v7bJ86us1fPn1HYbOw0lCH_7Bu3we94ZiUL0HWwPIZvnMChUF5DTScCQjXi3AQviXCe2fo_U9E3xYJbQMv4WX3JTWrj-ysHQxNZvQ4F-JKEciDcNstzKo6Yg.jpg",
+    "sha256": "bc58ae8eff31a516e950f9cdcca183f1c6cb87189bd0b21d4ad28656ec46bd1c",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\02.jpg",
+    "optimized": "assets/cars/4604/02.webp",
+    "source": "https://cdn4.telesco.pe/file/FtMBnL6vNpjOSBqAjnolRJNn47XbRgZF27jf8tQpI8jV0UTaHl1cA3prduqAFKChvsIiNqqMgcVXusXgLKUsY3gFizwlbf6Re7cTwtSnbb1Cdmti6qZdBHGiEWPGz5pBmhr9lbhaiS-voYxbq8U0TvdyBl9qhR5jXUaHhZW4I9IBluE1wMJDuClJKR-Vm_DDLwuw00J-z10rI8lGKnoSKoLXuunojo0Nd5vKquK6bW2KvFE5mEYXrOPuEDuvNQ71Ol4r59f2nfgRGxUG23efbFuQDF4tV-ZdN9bfvOPUM3YAyF0EGSeXcAnGfZrKZaVQTdLj4a_knNsiS_0ZgKz8RQ.jpg",
+    "sha256": "df89d0e46b97e08f9892ef0fe3e923edccd04e84de211fb1c3375c635cc18e55",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\03.jpg",
+    "optimized": "assets/cars/4604/03.webp",
+    "source": "https://cdn4.telesco.pe/file/C27KjWLGB1-YEnYJXuDPiXJYl0iERLUnnhIep8jZACxcBU8FkZlYvs4_yS6lEfu5yGQqoMemkzjg4GjYJatrlSO0utuWS28wLe4eoR-lzYincncWl8TLhTkBFnK3u8RfrC7lBwfJ-HiLcCDvPX3xe5JWMqSgNMau8JkCwaJY5d1rER5XsduIQ3lhINZX3grDB6TtLBFJjS6qLjHyNRPMX8ktqPbYZOFTHwd0qzbY3DKX1fqzSm3M2ctIQtiKr2tChtSEcV3_tsOa9_eBuUU5sWH26GuGp-Kh3ZdNqys6Ej6c_iaVUTj_DxWZQ_A2pGE7KqIY1HIvQIrOY3T3iNZ2fw.jpg",
+    "sha256": "9f72567b98596d5f3edbb157264adc0ae5f98b46c022f370acb0f01ebe3a0acd",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\04.jpg",
+    "optimized": "assets/cars/4604/04.webp",
+    "source": "https://cdn4.telesco.pe/file/BE9sLAuTzsPdCcgIzhlfamU9PiMNiQKg8lGtxYNMA0kLv13d44IJqucLIGYd78Z33rIO_7IwfKa2W5Y-K8ykyHIYchIZjuphEhagvN4PbleWiKYGrr54V40D8b7ocm5Q8hYOcGkWHGXJFzQIaOm11_dXuuRDkkVh91w8_XS4DuIwraxKoE4K8Dij0ZcKjbwrRPbnRks2ucCRsZE4fLUTQwvs7kDV5ldZvGjiWtT0qvyTnrvLcYBfvIZo5wg_eUARHh-GB2yM5OfO1bD4FUv7ClCSA3l4sBr7wp_es8dK7LsOVHgZ-cGTzQbItHqf76OmWxUh_QfPjxEmZMMwZy9HVw.jpg",
+    "sha256": "be2abf7b496250e22148570a73c21241d227b788910c4b64561282143418a480",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\05.jpg",
+    "optimized": "assets/cars/4604/05.webp",
+    "source": "https://cdn4.telesco.pe/file/X4GQFpUDqzM4JTBGZTEvfS1sim7zdXzjC3MWZ9C4sbFMMsl37LsB6zTbfbfNP_P1ZwvxV3JCbiWmDgK_ymHE740LR9Y-YpkCLDmrOXyujSx-fUtc1RJ_0qqtc0AnFnQJC8k4r8Z65_OCNc_a9SczGhm_djtWI88fk7e-6lkrSSQP1shXfpIHsyTKRmefv3KaN7ev90sHBFX9nbT1sGw-_AkpUjzHcb2k7lBGob8ULiFm2v84_1FGNECR4Z3UQAuClPKVwvy4O4b5PG-L2ag5rgmJhRZQisv75g8XFqTa_qNT3NGmk77nwGPwVXn9qFq7KTTexTSfd-7TxQw83UDhkg.jpg",
+    "sha256": "c597b8512c9c2e922f6fcf5e08afdc5b03409ddfc7648e81c3fc0c37f3a69e8a",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\06.jpg",
+    "optimized": "assets/cars/4604/06.webp",
+    "source": "https://cdn4.telesco.pe/file/VBhDxLinWmGBLkjyypDcHOsbWApid19FiPQ4RlBfyXRtWnlQbg1cDh1WdV1ONY0F5EWvbCvoXkokxBaGqWvaFbuT4N4OTnb8zDOPcGXiuV4Wn4g6ohpCN4nhjKrUGpjib4S2OkgIPWTLaF97BFo8xKVqIFk6_HSavw5i3a2xdYlho5g5cUTDl8gC4tTPELfIWO5Q8Uo2wlkwm-OKnXjOI6fkprARhK8i72enNcR5BeOAvMOaJcsZsxj3dQi60XlyxV8o3nIQO8h6w-OfqABWrN520Af8TS_hY-fVFNoibxsFTVDoxJR8n_pIYMjRSiFl8u4vWUshjjHnevqPzjerbg.jpg",
+    "sha256": "3f0da4b90a6d940bfbf4069d0af7741c31a81ef74eaf65a233cb5be58412e60e",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\07.jpg",
+    "optimized": "assets/cars/4604/07.webp",
+    "source": "https://cdn4.telesco.pe/file/rQ0ACGpRdRZu-pYIqcqmVggTy86xXaveVF7dlOL3daRd_wVM1bTyPVVUO3HuHX5PGEoV8x4mvwK-uFEt18_L0Xli8WkCDLmUAWZuw-jwuNm_Pq-b1nOtQWu-vQtqaAvKA51XY6sQYviFGDgLmWhXDawyQ696sHWSd_zn2BbYyqD-IDxiNo_i6eChl07u7wR_ew6a6wekwQE6chd9-NTLrNf6F7hJd4l4RWof3yzFNp4Ffzb3xjZwZfNHLvaFMVKRuOiQkTS1Qnse6OhwAx8NunrcHGmAXUCuOOC7jBp-qNqbg8Qo3DV1bSQl4A37bNa2IfF9ee-7TQB4dIRqaQr77Q.jpg",
+    "sha256": "5e6eff80ccc1b1e1b4844a970e614009ebff3c3883c13573759cbd8b71461d6c",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\08.jpg",
+    "optimized": "assets/cars/4604/08.webp",
+    "source": "https://cdn4.telesco.pe/file/a-RDe7A_00qoRk-syDKGk3N-nIlLZ5eR-OFwMQ4kfv1fCrb78SlmX0Vz1q90MrU3qzN-Xcx58JklxpFegbtoR9aDMKqlpBMN5qnij0C2Hvw3Cke9O8Ej6rSI0jYtBzATO-ZvOapTFBQ_Hvlc4wWTH8VH2oqSgZFf2a2TqtGdsGobVklk5KZlGTkDov9JrHmsOO4UHLiqP3QCqqdXG7k-Qabm2DTmFTCeZwtMrinvq344a9LD93moNPKIHqz11jPOxflmqRVgInXW-7p6BzWTrsp4fUel62P2ehOONNoY6qAzWQk-WjNZVodA_mVfzzuIXwQsTAai3s1MAe_GT6drBA.jpg",
+    "sha256": "b18b8b3f11198bbebf56c54a89f8b71cf96e3ae3a650cb4c175cdd366417c44d",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\09.jpg",
+    "optimized": "assets/cars/4604/09.webp",
+    "source": "https://cdn4.telesco.pe/file/FFbz0ds72BhmJ2haSZuVVFgg5aqoQ56DGkx9zDxTelXKWjoqiNNGJyjbXlsTX2xUR34GI1U9s-4EG1Ph8dN5E1x8sD0ZGSjeWitdTjn-nuG8NzI71vXc7omSI-B3v0MNR2XP3ZIAKXBpLgut_3DXQkvHVMFvS4McobpAGSUyGkMzMbuVlCQGo7cf-Ab3Ki9_9HpBOkYLYkBqBeNGTLdKxQGCNx_B_lU7au27LlmAjWkW0dAOGGDlJEm2HSl-XKt9ynkFChBMdoQ2yVmCpC4gXbvErHImr6GxJQ-BsmFmiYHsHaOMlAisyIDhRS-XrsCaFQ0r2RshFHc-SPEUsaHzLw.jpg",
+    "sha256": "eccd34f53a509ce0ae96089b0b21c95ce7a0045216023a2d470ebb660bb50250",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\10.jpg",
+    "optimized": "assets/cars/4604/10.webp",
+    "source": "https://cdn4.telesco.pe/file/LzaflPRaUX9eXXuhhuBcl8LsG7uwhMbqV0REk3CxgpZVpLGMrGOiJHqOCzPJnxDVQ5AytF2vhRuUgxRy_IeGMduZb8Cq9_FJyN4mepwSd9v394iYYZPGfh9BNF0NbnV-2aB7sFshpoOqISBi6n1p9Y2nQ1x4Ax0pAALjgv4tjuQCZPlzkGAKGesZ_7fJhOv7vo0mpKfhQSugVDObchAk4JenmItOVgkUTiBx1EudG5XrwcOIwXYaEksBLX5t2IjvJRd967a9_RrSy4eaHZCOoeV8_waHlz80QlZpcGqBkvEkV2mrla448o0R4p21WUb_nrdWS_M_FhaHPQcYX_spZw.jpg",
+    "sha256": "366deb472795299925ef227c20986e3b0b7af60e2405ea96ddad7e6c8dfe41e7",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\11.jpg",
+    "optimized": "assets/cars/4604/11.webp",
+    "source": "https://cdn4.telesco.pe/file/qm1jlLsopw0fQTCcht_d6XoXf0crrOcbRgFDu4c4J5d_nHQHvvzvI7IDvhy8PKfpVtsFa4bK6gu6U7YCVjDAEhhh2S84OAMFpIzfdQ648eoULajwhp4XEeG9Rsf5TUI5uykfY5cj3XOok90EBZeZGJsyXUy2wtkyDM_TfKIccU6eXEY1MsVkFv3c3nlENuRVyRyV16ydhQGjIivhffSy9WUUBJVt8N-9tY5PzVS2BQdRDkTRi0WW_aeepCKLexgELn25gycFmT5SQkxM_wIx0gZy75QDt4VWNFZk87ylRQecozR_gIBR2Paasn84qv7VgkCFum4gCXk9gEvPVXlOWg.jpg",
+    "sha256": "4f864cc0ad26b56fde088ae989bf762d7ee2d3aad65b05f58979e0c08e5d1c3d",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\12.jpg",
+    "optimized": "assets/cars/4604/12.webp",
+    "source": "https://cdn4.telesco.pe/file/WCfR1ivUP7vi-Kwp_Fce77YX-oGjK_O901yxEDWLlG2wquamovHET86Rnpp4U_t8iL4yWg8rxaarzrfcVYKBqtLGVkxQsWAaHO-M6MsKTg1CJH1TWVD8hD9m0iGKDOQOCyKj0X2Iib15fH1iw_TdFYcJap3GUVUOKOzDoKhp6ywH8EcTxfJmbI14F11fzFla37WADYukc-UVhsvV7dI7oB98w4hBh7myXzEiLnEiJtfa3_o8lx2t4eZ6K-9jFCzo6Wvw7pwwyFke1Epn9qJNrRKTWn3oJW_yMrCwtLxFgR8FmNKRNbiqWr0AlHMETjss88KUxlTT5vZfYP952dGZqQ.jpg",
+    "sha256": "063dd8f90a9cc91538c1eb19a15bdd57427bf2db3108172b56899d0cdcfa9010",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\13.jpg",
+    "optimized": "assets/cars/4604/13.webp",
+    "source": "https://cdn4.telesco.pe/file/dDpPMn22rsvwJ6gJsJG14DNSbvXlcBKGo8YgaWpob8BukmlCXkKXzYSUUtffZvQeYdIsREDvhev84ILH0m37rZzNzZXj0cec0YccNbPMUBBcJhqVK13My9fLS9Rrwqp7oXN9zgQJTXx8kUMVkId0kPgXWO-4l1YP44EtF6d-ohaQdcGdj08ie53VYugyK4cE-7J_cG2YtWvhYdfYRwtM15PLxiXZWNIWJmYbdWyAHrkU8KeU56_ixE6T_8PiYk5syie8QN_QkUFRK_pTSxewqXHfj_-vl4PSP3di3BtSqjhql8UXmbM68VT5ftVmeGtJQpZ720tEuPRe-pL2frOQ6A.jpg",
+    "sha256": "7a44ea406ee234749bd6168679e4d1e3a9ce10d86be953c5e3694be4cfca1365",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\14.jpg",
+    "optimized": "assets/cars/4604/14.webp",
+    "source": "https://cdn4.telesco.pe/file/hMLOWBtbRIgoxJoSkAry542tCuXJJrQBFAh9VrS2IsKDJ5J14cEpbKxJC53mX4XHDbxbwNKC0bhaayelVSlEAN8xvqeUKIgkILO5rYNrOUGtf8ZfGOd9-nkR5X4V-Kfx4X0HdOt2AzOEsRurofp1bQXUF8mMMW_ymIJAJ7WgyT2Sz3vUdc1fUAa30NEZj3h_ESkI-uG7wK-C_egVYgefxVCA-s-zEQh6DGnBHlB5-izmJrUF90-a46_8ZPCjvn3fDPktskykWxNjDoaI3b5RKfe4UrS6P63CNV5qSume7FiBHTQwFZODa69m0xw2nW3a3e97colH_OFvPjkevhF91w.jpg",
+    "sha256": "e5878838d2f00a581a5db06adb9675393c91213305c0d2dbde282e99c2208467",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\15.jpg",
+    "optimized": "assets/cars/4604/15.webp",
+    "source": "https://cdn4.telesco.pe/file/AkrPmqDkXaeWGvmzXeMIxIhIVs8u7axJ8yZBuqigm-EEPZ9LpdUbY2v8og4ozLmjOCCqWUUymQ1LfMKsxlWhnusWgB4MtdprFTmQC_42QdFD5wJJYq6zxaORGuL8A7gTfkblor_20z3oRDtel49rngetuHfIFaTj-Mx3fSI6uNcJe2nLGWqV9ssteelUZszia7Xet7umuzBQGoX8hTtToUZQsiOn8YRUUKexfjjY9A-pUzlrnN_cYwNoeTjo-9ZsQtSwmn7Md3Jx6ScTIuMQq0ovPU3ww1rYvBrNzc-EU4nSRlHqz69pxXYMORX2ZcyIQLV1XgGZSkrfkFkLZgmKjg.jpg",
+    "sha256": "7001c026be8f80de6ed2c6ec1af5279759963332bb3dbd38117a35e6039c23b3",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\16.jpg",
+    "optimized": "assets/cars/4604/16.webp",
+    "source": "https://cdn4.telesco.pe/file/AbPCJ-zQ8IjdSL-A_IAdGKkUxAwiVVGwFAeCB63mpg-uVG-oZNezzOlg2YNsGkbUNchelRkALYMxs70keaF7BcG29oN9XKkRQnifyMO4cMf9yJuJjjFMXNpyF9xUIRQiJ1gYLOw2qU-eWuACMxzEbECg3dnyS5h3a2fXA63guPYUc8syQH6AzbQxZmHbg5aSrqtaYbtNUos3RSnINFF97_CF8n1bgFUcsxbVT56fcxMrYdwgaO_JEcPr9ArDvbNxgeYjGkU557vploMwimA4xHts4YHNgas8rr16XJbTeVqQpSU5xnKfwxHf_m1SzQW65POqyOdg-oH-Ml7__X-SAA.jpg",
+    "sha256": "5a5b241884683e2cb1696e57e4f89242ef8ef90f2df4e528f752926e8e8ad7bd",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\17.jpg",
+    "optimized": "assets/cars/4604/17.webp",
+    "source": "https://cdn4.telesco.pe/file/vUrBiJczulxPng_mP3SImZ6FHbnYTMoSq28v01aYelwXoDrmPwNxkFkjL9qdVJEeL8yCcoZL2JECIYHdM5bj3fXQ7UZFG7XHvYO0Q0eAS-n8wvcOYpjBHB8_PLVV3fOEF2rqf_8BxJQ0CHqhffz6I2M7MlMylOszX6YB8xbc98uoLl1lSXdBFuQI8AGQxd4NFQQzr3q1vabYP-Zsfgv3C6tIU-cif_F8ptUVkunUuB_hg7NUF1vwaMuBASWpZQojHaxpnP2jh_jFU9v9wPRkS2UognxVLXuJiNX8bvH9vxJIOPy7o4G_rpTml6Y_4MG9plXFmLnlItDUY3VzpcQMhQ.jpg",
+    "sha256": "6da8b52d46160cf6fbd22b2dcc90d01855da1a21a60e6a7db5226494000400bd",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\18.jpg",
+    "optimized": "assets/cars/4604/18.webp",
+    "source": "https://cdn4.telesco.pe/file/gGy6WJpTaxuZH6g7fxGRHJOul7kdEl3csyQnKumGjmbYfwl2iHSq7_wiadY9EpriKSMa6fYJi4-C3e3-7DYYWW2pOdV_Q1itbl36239obrAC1GgJc_FKOgQvrN7ofKp4_okn6Rfd_E9jP8nk2LnpQYM11AJvOWa5vv409LUaeSvzuptO3NGGOf8yFSw0zEGBzLCY3OqxaFb0Qrc1EvjKY8mbaVA41zSs-_-hL2EOMws8hNqZT28A5sdD6LPzqT4WzOS73yZzoBGYa9UpC7_h6j4PlOKT7f6jhMzmTAccLkVdrEDQ6gR-61n2616rS9ffIs_8PYQTgxNgP_7M-sOHeA.jpg",
+    "sha256": "942bd2a9dc783604797b9c4943bbb6f6e0bf754d203de743df5310a7926c62a6",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\19.jpg",
+    "optimized": "assets/cars/4604/19.webp",
+    "source": "https://cdn4.telesco.pe/file/q6oq2vLXm3uul82CRTS_dJtA4ortzkPqU2yGSgnBHWGdbg66bYmQHl6QVG7z9WXx98WCuJTT8A4RCKn9-ceeYfnlxXB0wkMtxzS6AE-FvkuSNOT80pcjfiUdLOLtPwxF1Mg0sD5RGuQLJJwLAiEk7yXi4GrQRwAG3eV3UwkL6FULmoxld3kLOTUoPlXUSAICWYn3RoYFajF0DLVpDvDkLORaGfYXzrPvzAjMyrUj1F4yOprqlvPG1CytUtNt7HTObFiCkw072k7LP_xV68XWN3Pqp9jdrq3M0cSi8i_PjojBlaBIUeDglkRoVLI49dnNSD-_Dx3t2FY7Waf2ImPtSw.jpg",
+    "sha256": "11cf22e3aa8be8366ff4d2c8b668be2910334d58792c1fc4855f8ac7797529c9",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4604\\20.jpg",
+    "optimized": "assets/cars/4604/20.webp",
+    "source": "https://cdn4.telesco.pe/file/iCVj4pnhluz98tO1dcUVmOXUhsmt2nSunBR6nnlXyIEIfOcx36m53I2e3SdD6Mfb2dFUyjFzDxgsa7ZMHPqb3GSyehPau7WV2MGArF92lTexJmUBnCKT564Cd_9TO6_L7fRUr2jLy6RiNpysCXQVMMS6jk7nX4NfMDNBAEbPqdqdoRmlAjfZYsmRmR7MkPAXAfgb1EhdJ2T3Yd7VgDrXuzFVlVk3LfwWCmBANlU8mjyTQFcrZUmvLQF0zWuzPYNhG0FAub-u06iHwUfbr0rv4Rr3NcDxo6UW7SDlsCSRFHnOB7tGvGong4-h5u4C8aVm3yk4W9R2eGv56W0S7qHa6g.jpg",
+    "sha256": "a69e109b6123bbbbba616e32a973674f20d8f50344a93f61d29cbf976d921f12",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\01.jpg",
+    "optimized": "assets/cars/4624/01.webp",
+    "source": "https://cdn4.telesco.pe/file/kweXtFZB_1X8GDnGAFoQxmDQa--V_sTOor1SzobDO00duweiH97u3NRviraWBmwZ7OFjH_jdtRk_G8iLIYrDsWeZk_nngG7gF4vE-dTB0l3CXLLeLfd2cmmRBOJiTOteWWXIsavrjGHArfOrYH4AE4J4QcpD3mAoFlubz9oPYWbq2_8ow0w_u7mDx4OegA7PWSsypOaZJJaaYCut5Drsba6e-J2r49B8pCI3VaYsj2RgIZkARPL48iRhz76dukR4JdMRSURjOJddSCkiCjpJkX1L_3Q4BUUSAlru9ZNLpGRniSNZUz2KBKzKp5DvrjnIS_mgMAMjHmBEoTnhxrZ0WQ.jpg",
+    "sha256": "a628e6200575499deaa42bf913d8171757d33bb298e3f1590913d9d4b10d5ac3",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\02.jpg",
+    "optimized": "assets/cars/4624/02.webp",
+    "source": "https://cdn4.telesco.pe/file/BZyq8cY3_tiO0nzsj-RX8E7-rabWakhrNWjpmQgTm0at_hxSZhJfhZkQK2KobCP2kO7YmklSiZ70qTbT96yBieBGcsqdb3nJz1o2O19mjrehe0rJtQ6j7yHGTnTYwngy2AIKxHvQ529eARBQ9-qxB2QiOlENxJ7M3JVUTaDXeiPIwr2-Oi5A9vg57SaWS2_y5EzHaVUUNeBF5jrOiO1foItxPH9Ik8JyaM9Jywwa8SQP9qni9vj0gPamnatmec-xr239y9TdAQ_48kneI1vOppXrxq-4V_L2L9wBxQbE-Cj4QKwvkgy44J8GCSwzzsOtb9h-ObJ_1Y9IXzfoBNkigA.jpg",
+    "sha256": "12236ad4242c99c8037e115b068b78e31e1828267fdd249cd75d310f49629f8e",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\03.jpg",
+    "optimized": "assets/cars/4624/03.webp",
+    "source": "https://cdn4.telesco.pe/file/RQwH5LDMhv8IkdaeMAi6H07km3ojqOGMYy-w0IRpv0JVis18Z-Qg1wFi4C0WnCtfaHkfTU8gyrHY8vgb8fUzI7_q6eHOVH2HOIjTU07PpSxjKesyhFpz5W_ORq1qcMCXMEbJ0AFrSyVPo-fN4sPbXU8KhxlaTqokd5nn3tsvkLiQoSAcmkuo-CZgcF6TZVISNXL2vCh5AwCg28rWMp-23DBqQ2wYf1rnTVgL-V1BDQ2o0qeo9C5WfK0URNdkucbuQrpDeeR_rDy3f6GQq-CKbyfJTsEXAE2n1RHlGqyLheP2W4e1SSl-OnojqnhmFE6nqHa65gVtQuiR9QC42u-RJw.jpg",
+    "sha256": "a4e31122b84fdd368efd9dd099a57a7e6389ee4e46fd649ae48e90de1dae2693",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\04.jpg",
+    "optimized": "assets/cars/4624/04.webp",
+    "source": "https://cdn4.telesco.pe/file/pW4dp56eVzQKmVFnsi_CQ7AvPeAc-logwKrEo1Vguow8FRJGfmlXXRmJ7BK4WbBuLofSCYfTBxeaUA7n8VF4qrvqNbSZZ2Oj9RWQGMoLI2kJA_5vCCl_vrmqbgqNZPy6PQ5fzH4eMjjr8khzhSuaAWlbKbAJH8GZIWAgw8ew4F4-jAbA7JNpqKOWGUK4Ai9hzeyMgsdMi9776glgSDDFvAmlT7UgdJYyVJGfq7XZsxti35i1_Q77lpFHp4OAETHKHOFiORYSXWOvdyOdZ6BS9lObq_qefBjDmjEVIbbQtvHnRqaPkbUQmXheUhHobbqexI6gZfWp4ybdp_tazps2WQ.jpg",
+    "sha256": "a70b4656d91de09c6410b40f87fbb531abb5bc630b75a888faaa33e1dccec982",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\05.jpg",
+    "optimized": "assets/cars/4624/05.webp",
+    "source": "https://cdn4.telesco.pe/file/od8qIDyrPixfD49IIOGEDptGD2XSY6VZXhxNQecD171OUGT0sCoxXgLUBge4RlwaTGCvS6QA_vV1qtU2HPmXsYABgaNanPYz96QFFx-YF_96DNgj9fwOm41DFr6rYLtre-ycYxDb8_hYfoauoKh4FV1pug5gSmE8-Nr4noeY1Ci9pDbtXIh3EcRAvtoKLMfYipnZpygAC-g3KUYMZIx12N9vWwcNSduW31xcRByz4tDLIJlyts6HoRVzYnPGbDp5kOQ5OTiHvtQRwpG-iU7Yb559V91BoGcHh3wihRV3YqEVlkG0kgngaFb1BNoEcnbSUAP6OF3D-bDOyXnXOCRPbQ.jpg",
+    "sha256": "a243a1d09da005596d34f4d0e52265c9b20f3e563b9d3d75710d161d9245e44a",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\06.jpg",
+    "optimized": "assets/cars/4624/06.webp",
+    "source": "https://cdn4.telesco.pe/file/EYO0NwrYp8iIgOsKYB2yJ0BqgQPRrRoy6ZePwHgWpPxH7xaWfiJRjPeu3l8yIJgsmJGUUhUlVnZ5Jt43i_CdWcmCGXjpjkQUhxeBvos5lh9j2DGH3xbysrscAFSal9vEw0Ag1NGBy0XOZOXjR_TpOFH8wQiOiasm8Ds4oigwYEtipzxPsq24MZ9iEdgrY_DYnxO2UwPWyYLaq_TlEJUH0uogXmep4OY2yg51tKDppCug9lzVXUiLOJNS1-NAWYFFWs9PbeoMrpQXkauvIBN-VDuy1WvCwsfVRAHHvbLgeFzAUSt_gAcXHJMvkU8PyPo6EChI17PEWFvQQK4nroOUzw.jpg",
+    "sha256": "7ec83ecf4c48f26b9383eb51094685f9559842f1429d07c4d03ea8ca9ef9b430",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\07.jpg",
+    "optimized": "assets/cars/4624/07.webp",
+    "source": "https://cdn4.telesco.pe/file/XodfuXmpmQLrPjXMD4KnCY_rDp-51tfvt4P13BwZYDohrt3n4t9K6ZgIXiU4YoW_Xq84-Eqm1OlZD2Q2LWXoN9pMCHtfz5PVgVA14nBzkLwMXK676e1H22edX5P27dbwp4_cIGcaak8HFC7nA76twQzV9yhlIO738Jq62RqE3HQ1CnNgZ2MxneXHwN_ThLTOYDJHZyegNmYLJOFP9IIpS2r_Q6lR-qe6vmHmAbNxfMEpmn-SSpHh5InMzEfrDuypbD91UsArjmwJ1n1kl_m7lS08oSOHxisogZ0bZdZi75x_gM9oTQqr-7fbHkRSdVn8C9GzKF_VX72dIQux7xBCeg.jpg",
+    "sha256": "061f2044ba264c0c1ef89dcf595a249a4746b61a1cc8f56e98736db77e65dd43",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\08.jpg",
+    "optimized": "assets/cars/4624/08.webp",
+    "source": "https://cdn4.telesco.pe/file/R_cD2dgXSWNXQkv7GR-CablHQLYyWv27so07b4N5u9n6pbKGajzQCxcxYcM2pqpeodE54RWZwdZhTZBNxvdhKKtkbZuI_o3YaOUVpno0KWDLtaBpm9ME5760C_mdeLvjZVFa07BkZt89Yoo4zxp70uHeJoPvBuJAe7o1Ve1nlGXWlgbmfKIFPNRMZiTgDFv4gny0b24X9LYjnWW61ATtWVTkAd63EjJHa21OvOoz7cck3_BQCUPky9CW-7NOpqzUTzNd1RAfZmU_-HWQKefLoMXyd4PqlZyAyl1SEevOXURxGTqQp2GcBo6yvx9UnPY-64qt6lMTz4eJLHE9iqSAow.jpg",
+    "sha256": "2670f5da50acc7b166991d81069d37c301ec5110cb4b6d4f909bb195d69d2982",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\09.jpg",
+    "optimized": "assets/cars/4624/09.webp",
+    "source": "https://cdn4.telesco.pe/file/Cd7Bz4ugsQE_iOoo7IY2yBb-FPuQFigy1bRIxgachBjiDeqqeSf40LDeJpGKYVF0xQQGq4Cqscm7LVR2ckhgDzZfKmtRfTwF3TtqEoQNMoXWl1XTru7H7GcPSvm2YG172q48NBBF9mK8nCgsEMkkegguuWucy9DsKQltLWXkpi1Cs7OEWj78wGnKDsggZVjCpmBrBt2xMJHSpLBLlD6vjaBNGU4nO9kO0QXodHYKO5tGCHgaqhnybpRhHCSW1Rc9FTdi_FycI_Zg0KqBNpIOw3Dxf_tf_s2Rw3LUZJpfpRaIxe9E2kKth453Bf1cdg7CrndewOIwgpiaFUpit5rfRw.jpg",
+    "sha256": "d62aa126b2a26cfc566f13ccdce0632e18510c0378c81c4a4ae02e584a74827d",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\10.jpg",
+    "optimized": "assets/cars/4624/10.webp",
+    "source": "https://cdn4.telesco.pe/file/I2f8fBBQX37fFuUPSXpXIb-gffY84gt5lqPluFXlLt_jC_gDYO2GfYb0LaW7zdoPFf3VkRW_drT36uEVUCDSmgEZKpV2DvW80r620fE6oCyh0kkiJfZmiEoIJ3DYZfRpnEPv23bWXjMO4RMpNjRx10i8wEAqHiFFJhYvVJF1_H-5VvAtkUUMuE9mqnlSWZHHHYg-ynC6Lgkbg7RuRiqqbmyU0kYlq1fk40YIQiFvd5TADCAPMYcgALd8p9EU7jtLQQ-OOqCT1EsNM78hr_mLEeZeYgkM6uy5KnMJsGW1bogVWs41le81QPs0xVUruc3uTqDxsZCKVGe6iCfcdX7taw.jpg",
+    "sha256": "b881063c6de60ad0ef614333499df284f6dc5de2b7ded09760f1d77ca1450dc3",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\11.jpg",
+    "optimized": "assets/cars/4624/11.webp",
+    "source": "https://cdn4.telesco.pe/file/nXS186NAunxgYAZFpTmZgQgEX5OfXomfyTf8_xPT7dsnVjNEgjcwZPd5jGeCfOa4AFagOManTrdrIZJ19EOl_VGJ8YINimRa0RfGVpeHSTZvSfWdBYejIcIKlRpTieJ3tfvL8jQ6AkSbd9PKme-hyX7jXfWJ-ykBoOa6w6dLB_xyns_m9jYlmyROtywNuTTTCMGOi6oR8rnHiu0mF6dXvnOUs_fGJQFM10GzxD5dUekZ-w6mjrRc7DoFU4zuIdR585kYvvQj92dYv7lsxdcfbu6WRREJBW8Y7R4nIKCbWtf66Dlrllx4eLetotf1CjBIbIo-EHVELv3nTpDFPqIuyw.jpg",
+    "sha256": "eaba8b81d11375eb90b4b8343c628de90388fe8a996ab99c0542f462125f41f2",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\12.jpg",
+    "optimized": "assets/cars/4624/12.webp",
+    "source": "https://cdn4.telesco.pe/file/DP6shsR2Z0hKQFMTLTkWVGZuNgzVwapN6DBAaiwvdKbyWEn3hKg94_i9KHxT-mH3Kc-IHTYwRWKzppwITtXkI1mod3f42Wel3PEFx8V56esSlosZFzCFDuSk_SJ3ehmaOPCUp7H3bgWhFikSHktljTsFSDidoshpcC8VIemtjTP5ytoivNK6NwnDpEIA_uZasAvV4qMMQuojoAuddENwG_RedzgMmyqqyr-jpHFdqEOagm5nwGI1TnCAAmrJxHBK_bHk0LKpAlzPIpVIGQYwaHKadYdM8ovSjI2366xLEC51Eh0Vi1G4U3tHUaU8bRJU-9WjyyuL6OWYpIPhSe66Aw.jpg",
+    "sha256": "afaa4f418362e5ef7bb458d8223a21edbc05ddf23db8c290d8623db00d51811c",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\13.jpg",
+    "optimized": "assets/cars/4624/13.webp",
+    "source": "https://cdn4.telesco.pe/file/S749stiv_ccu0iemB9_DteXaf7UfayQzK_-IexJ3OivJ99KBCjgfl6HlXwLHWw1yGJ911zqnIcI2HOjOYiHg6VVINA9G9LfQYu1xiH7u3OFUGirFYAhFIyjSy7jQvm8jjJ70XwnzvRAEg7tZu6QhyE1oSJf8P9Yx-vUisp4v8ccbT0l7Bq1qIMZKbF-erYuPl33ZGMAHl3N4udTuBiqfHSRwv5hJzqqu18WoT2zabVu_BwQvPwLqbtoO6CCr9Ln6VB_X4u4DGAy9lbtTwg5jJZwoS2ckvPdoSywUqEqH0_6ctxP3bV36eYy7qkxRuEffd0sJ454cQiSPRbBnuWhySg.jpg",
+    "sha256": "32c71e6bb7e44c638cbb87ee19d45744960615cdc46fdabb7bc4b4495b6e2c4c",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\14.jpg",
+    "optimized": "assets/cars/4624/14.webp",
+    "source": "https://cdn4.telesco.pe/file/L0vDvm0Qzv6tr0S02j4-56oy7eZ9QTaatLUoRT-_NschOP3GqfPdUQC0zRIr1NdPo-blapjyQBVFs6kY5_X7SgYExNuDJjx-faO3Qacu8lvcUtIeogGfHmz9oDHBrFz7sYhtvKm1fHLO80dPoZGnyL7-ULeFMPTwCJp15YSf8cYg02AVBqoy5GgVYcfLBVsyq6R53RwPNQ5NCQUagHrl8khBmQ8KW6zj_kTBXRdj6XhuhdyRUNEfBGWmdKiyNA5Sl0JfyMvhz3Q06IxvHl7PtUZRkyUcugGeCmJFddBP-xI8zR9aCKmb_bYoSZ9dlHY7cmi-QKL-tbRbMQpPiC41oA.jpg",
+    "sha256": "abec91bdbd86b9fab1c6ed170f2823cc2bcd870577dd4b0eaf556dcbe36eaf97",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\15.jpg",
+    "optimized": "assets/cars/4624/15.webp",
+    "source": "https://cdn4.telesco.pe/file/FYSNw79J_Y13Y2HtbBiZkuOOFF1WzCxJhtHzq02LZSVxD6JbEoyVwuWDVfSsuz241Za_x0vYZSM-Loj18Xo2DiFgL6vdntbMlWJdjzGNeTgZTS0k1EVurYbCZIEivBktaY_mnSIDjJjiEchFOh4Tnz0t-AHXLRoZrDfbx5cv_iAKk6GP4fo3oaETcufsy3TPxL1uVy3ceaFbUeWPIPwG7ofhi0eJFN35AVHVQANK67FxUqDnIorsD-dr6y6gKTYjT6G2G3TgnCv-VXh7fTmWbThCyPKtY4MYpzTaQNqhY0H6tu_oqLpCbsSJJyWThfBxSNQocmfVP-QAp0dPBIfrcw.jpg",
+    "sha256": "d0eb0432116dbce72080dfaf5110a0f29dec939659b5b1716153d528aef4c569",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\16.jpg",
+    "optimized": "assets/cars/4624/16.webp",
+    "source": "https://cdn4.telesco.pe/file/JSG2RXpSMMmMpsWeVaMiXeGvyaFsljQgyqTNUlNKgLHOYovK_xT-OpsZXIOYHwTHIp5uNQ3a7JNmTdUFVtLgre9POy31uVNBRQmii8C5ew0LFd5AclJkLXAUg4Or23ZgHhivMyve4l5dt3oIdkGTv6TghqtYs3Wpej9YXyS1inHf3LJI-W3zfllrRJ_DJ8OijFuby2aFlKhfbc9SM-irOa4vt7gfPnRaMPQi-5O1OMo2hqHUvxeWHdcjDJcrIQSg__4qHPxICj9ffPSJXmtcRfugn_zQxZojf9L1wWIPSWFpFuSXqVkatwUiFJ4Lr1faCm6sUGzVPVIX-ZtzGKTOpA.jpg",
+    "sha256": "f9c5ff2807e3e85a44d9d10389d64a5e05d74565a23dba5512aa5666c2cf5943",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\17.jpg",
+    "optimized": "assets/cars/4624/17.webp",
+    "source": "https://cdn4.telesco.pe/file/JqJyYd2_zjmtTT7DM6QvsEvYU0P7_5i9QLOPtZoIXAMwQwfW6mUjxN-p1foYm4WUgzXTc4MCjnHGUkuy3Aw3AEYZzmyycIZh4C1MVQaEycAND0u6403jmpEMpwOIl3zybk5HPZltLU3AeaZm8w9MjptYHBsoNKIOI1yPQFsFZzsxAeaE_cw3gxm4OQr0QoYFjJpiBEjjB9lFKTr0xDeBGbrg7yLWtJH3KgIo4jZA99YiBleLUQ2tbQLVgCzMFx5_souNehwG_W0x97wnjKyZ_cjoRQ85vRC2dt8zBlEBbvzrAMJyYr1g8p2wCoD0HFM82WLpO-xv9aYh-8klhazLoQ.jpg",
+    "sha256": "837779887c74bf7cfa2d11b1a9f095d7dd015756d3ae011d85b73e3af03b9316",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\18.jpg",
+    "optimized": "assets/cars/4624/18.webp",
+    "source": "https://cdn4.telesco.pe/file/TQD2bHKktqegx5klXd3JjYMvlmDp_mQCe5xhc9IxNJAC6dmwspfk78q_L71Nv4cE0zrCk5blDBb8SNyD1Zi0Zt1C9TS35LC6xg-uT18FvXVhI7ddUulY71YtyEabrKfkL1giCoD4fjQstaQKRt1k2j0v1_tgLuqJ7V0rPwuTeMzW_Kep7sSxiyzoa-chvL8ERNgcLa_lvBTTiQ5zDYEyHRZWpVzviTdRZhPSfeBM-fkZensImDNH2eXMVfch9-UqqXPROfBUgIC-NQNL0qyh5s7-FUgsgF3FKHGFoqPDVDU2rL8V204E-AVuioIBMQ_gSyG0nNN2akE7MJsk5Fc9yQ.jpg",
+    "sha256": "707951fd233f70a4bd0b2865923cad303248f566a48cb0b48f1842722899d019",
+    "dimensions": [
+      800,
+      800
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\19.jpg",
+    "optimized": "assets/cars/4624/19.webp",
+    "source": "https://cdn4.telesco.pe/file/rO_ibmi2eU1q2SoTIoDooxKISWndcs7qov8UhXPHF7EHx0B2pP-pQfANoc700_5uPr5zo4g0dHhmjoXapzbIbh36qPyXnRuPMfKo5GNN4XRYeCbP0flGuMoDB6z6U9d6Jsb7VV-043kEG3oI1rTX-1LncwXEKV9Tdkot6k18-Dx2Z68Va7DU9AJPnP6IZAbqj605oVma3jpi4z3UgEFgv6mqnqFZmQOed0AV6wpUN2aBlDZYWgFd3-Zl2kC50_d0rcNfeHZTCxfZrqUSwqm7BF1XNM3fIwUuD-VbAPMRPO-N54waxgEr6h2tJ9GsP6QXA-Zo_YBQeFRYawgrnoRDPA.jpg",
+    "sha256": "a299f1ab6464620d434fb715c7e5ff60c4efed4a70cba18e79b8a8957929f040",
+    "dimensions": [
+      800,
+      799
+    ]
+  },
+  {
+    "original": "D:\\project archives\\tsymbalov-demo\\originals\\4624\\20.jpg",
+    "optimized": "assets/cars/4624/20.webp",
+    "source": "https://cdn4.telesco.pe/file/ST5PsUR4d0y0odq7x7G1Owvmge6boJBSVCA92BMur4QAIPCMCFLim30Xvu-71JPG85lHEqutwULjYrk2yMhRM3ujWGS7Y1AVDJYqdJou4KO1jr9jZveOxhqNMU7P7ik6uJ3gUkATVUn_0RNeJ6cBEquPjzhaqxSlzwSHKJplgLQOqGOaTFJZB2lcgzPtIIny_utLITEPLA1mQtGT7QWTpifFzc6AKqRuKYuUKpGnsRvEAn63vm2OZiN9F24SPl4rzTtbJvJNCSzxkDfItHA_mwOPDrxlXKlr0XXZ47-jxQuzMq9RjpTOj3x8M4bkT3dNnn1b5YehLrnWrdaVmVXxpQ.jpg",
+    "sha256": "a7f972cfee6a390cb6afe8e66f6a94de07d93dce7a9ca1fda504c468311725a2",
+    "dimensions": [
+      800,
+      800
+    ]
+  }
+]

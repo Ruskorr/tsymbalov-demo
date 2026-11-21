@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-21",
+  "pin": {
+    "url": "https://t.me/tsymbalovmarket/1144",
+    "web_mid": "4294968440",
+    "confirmed_by": "Clicked Telegram Web pinned-message banner; mid minus 2^32 = 1144. Taplink links to same post."
+  },
+  "added": [
+    "4604",
+    "4624"
+  ],
+  "resolved_review": "unlinked-16 replaced by linked BMW M5 E60 in current pin; historical description retained in Git",
+  "kept_review_count": 16,
+  "quality": "Telegram Web media viewer for 4624 photo 1 displays 800x799. Maximum downloadable quality of all photos not established. Original source dimensions retained.",
+  "flags_interpreted": {
+    "3541": "Sold by original dealer in 2000, not current sold status",
+    "4492": "F12 sold; 360 remains offered; F12 text excluded"
+  },
+  "youtube": "Official website and Taplink both link UCln35uRK2Q6qqv3xKZH_EQg; website embeds sSLpgEH2FWo with review preview.",
+  "telegram_drafts_source": "https://core.telegram.org/api/links#public-username-links",
+  "tariffs": "Site lists 80000 selection and 15000 diagnostics but has conflicting old amounts and erroneous commission units. No current tariff promises shown."
+}

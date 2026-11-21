@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-21",
+  "environment": "Chrome via Playwright MCP, resized browser; not a physical phone and not a live Telegram Mini App",
+  "layout_routes": 132,
+  "layout_failures": [],
+  "car_details_checked": 54,
+  "functional": [
+    "Search Ferrari => 3",
+    "BMW + Porsche => 12",
+    "Budget lower bound",
+    "Price ascending => Nissan X-Trail",
+    "Favorites persist reload",
+    "Two empty states",
+    "Thumbnail 20 and fullscreen arrow 19",
+    "Dialog context and disabled send",
+    "Cached catalog DOM restored",
+    "Scroll restored",
+    "Deep-link reload",
+    "450ms image latency with 10 rapid changes",
+    "60 gallery arrow steps",
+    "360px expanded filters and brand search",
+    "Keyboard Tab and Escape",
+    "Reduced motion",
+    "Intentional data fetch failure and recovery"
+  ],
+  "startup": {
+    "stop": "success twice",
+    "start": "success twice; same PID 15824",
+    "root": 200,
+    "app": 200
+  },
+  "not_tested": [
+    "Physical iOS/Android",
+    "Inside Telegram Mini App",
+    "True low-bandwidth mobile radio",
+    "Multi-hour gallery session",
+    "Real lead delivery (disabled by request)"
+  ]
+}

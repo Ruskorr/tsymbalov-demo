@@ -848,22 +848,6 @@
     "checked_at": "2026-11-19"
   },
   {
-    "id": "unlinked-16",
-    "title": "BMW M5 V10 | В ПРОЦЕССЕ",
-    "status": null,
-    "source_url": "https://t.me/tsymbalovmarket/1144",
-    "collected_at": "2026-11-18",
-    "photos": [],
-    "missing_or_conflicting": [
-      "Строка В ПРОЦЕССЕ не задаёт статус продажи; отдельная карточка не найдена"
-    ],
-    "review_sources": [
-      "https://t.me/tsymbalovmarket/1144",
-      "https://t.me/tsymbalovmarket/4565"
-    ],
-    "checked_at": "2026-11-19"
-  },
-  {
     "id": "unlinked-17",
     "title": "MERCEDES CLA | 2017 | 106 000 км",
     "status": null,
@@ -940,5 +924,16 @@
       "Торги 29.09.2026 уже прошли; исход не указан. Прогнозы ставок и стоимости не являются точной ценой"
     ],
     "checked_at": "2026-11-19"
+  },
+  {
+    "id": "tsymbalovmarket-4644",
+    "title": "Range Rover Sport SV Edition Two 2024",
+    "status": null,
+    "source_url": "https://t.me/tsymbalovmarket/4644",
+    "checked_at": "2026-11-21",
+    "missing_or_conflicting": [
+      "Короткая видеопубликация сообщает модель и пробег, но не подтверждает статус продажи/наличия. В закрепе 1144 позиция отсутствует."
+    ],
+    "photos": []
   }
 ]
