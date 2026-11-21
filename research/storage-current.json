@@ -4,16 +4,20 @@
   "assets_bytes": 50233378,
   "build_bytes": 43719342,
   "folders": {
-    ".git": 46051283,
+    ".git": 61746698,
     ".runtime": 149,
     "app": 0,
     "assets": 50233378,
     "data": 467957,
     "dist": 43719342,
-    "research": 13116598,
-    "scripts": 58481,
+    "research": 12762504,
+    "scripts": 50496,
     "src": 35020
   },
-  "removed_files_bytes": 2175154,
-  "archived_new_originals_bytes": 4268859
+  "removed_files_bytes": 2540537,
+  "archived_new_originals_bytes": 4268859,
+  "after_commit_bytes": 169034425,
+  "photographs_bytes": 49850330,
+  "measurement_note": "After implementation commit bac30d9; final documentation commit changes .git slightly. MB decimal, MiB binary.",
+  "net_project_growth_bytes": 39391430
 }
