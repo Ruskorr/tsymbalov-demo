@@ -1,3 +1,4 @@
+from project_paths import originals_root, project_path, logical_path
 import json
 from pathlib import Path
 R=Path.cwd()
@@ -15,7 +16,7 @@ for p in tmp.iterdir():
  if p.is_file():p.unlink()
 tmp.rmdir()
 files=[p for p in R.rglob('*') if p.is_file()];size=sum(p.stat().st_size for p in files)
-a=sum(p.stat().st_size for p in (R/'originals').rglob('*.jpg'));b=sum(p.stat().st_size for p in (R/'assets/cars').rglob('*.webp'))
+a=sum(p.stat().st_size for p in (originals_root()).rglob('*.jpg'));b=sum(p.stat().st_size for p in (R/'assets/cars').rglob('*.webp'))
 text=f'''# Итог проверки материалов — 19 ноября 2026
 
 Рабочая папка: C:\\Project\\vitrinaavto\\tsymbalovautodemo. Приложение не создавалось.

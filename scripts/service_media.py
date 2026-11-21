@@ -1,10 +1,11 @@
+from project_paths import originals_root, project_path, logical_path
 import json,base64
 from pathlib import Path
 from PIL import Image
 R=Path.cwd();p=R/'research/service-download.tmp';items=json.loads(p.read_text(encoding='utf-8-sig'))
-(R/'originals/services').mkdir(exist_ok=True);(R/'assets/services').mkdir(exist_ok=True)
+(originals_root()/'services').mkdir(exist_ok=True);(R/'assets/services').mkdir(exist_ok=True)
 for x in items:
- dest=R/f"originals/services/detail-{x['i']}.jpg"
+ dest=project_path(f"originals/services/detail-{x['i']}.jpg")
  if not dest.exists():dest.write_bytes(base64.b64decode(x['data'].split(',')[1]))
  Image.open(dest).save(R/f"assets/services/detail-{x['i']}.webp",'WEBP',quality=86)
 p.unlink()

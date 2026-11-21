@@ -1,3 +1,4 @@
+from project_paths import originals_root, project_path, logical_path
 import json,re,html
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
@@ -20,7 +21,7 @@ for c in list(rev):
   if id=='4203':c['review_sources']=['https://t.me/tsymbalovmarket/4203','https://t.me/tsymbalovmarket/4397','https://t.me/tsymbalovmarket/1144'];c['missing_or_conflicting'][0]='4397 подтверждает начало пути; текущий закреп называет наличием, отдельное прибытие не подтверждено'
   if id=='4596':c['missing_or_conflicting']=['Торги 19.11.2026: результат и сохранение предложения после торгов не опубликованы в проверенных источниках']
  decisions.append({'id':c['id'],'decision':decision,'reason':c['missing_or_conflicting'][0],'sources':c.get('review_sources',[c['source_url']])})
-existing=read('research/photo-manifest.json');mapping={x['post']:x for x in existing if (R/x['path']).exists()};new=[]
+existing=read('research/photo-manifest.json');mapping={x['post']:x for x in existing if (project_path(x['path'])).exists()};new=[]
 audits=read('research/album-audit.json')+read('research/additional-albums.json')
 albums={}
 for a in audits:

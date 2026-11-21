@@ -1,3 +1,4 @@
+from project_paths import originals_root, project_path, logical_path
 import json,base64,hashlib
 from pathlib import Path
 from PIL import Image,ImageOps,ImageDraw
@@ -7,7 +8,7 @@ for batch in sorted((R/'research/tmp').glob('photos-*.json')):
     for item in json.loads(batch.read_text(encoding='utf-8-sig')):
         if 'data' not in item: result.append(item); continue
         data=base64.b64decode(item['data'].split(',',1)[1]); h=hashlib.sha256(data).hexdigest()
-        p=R/item['path'];p.parent.mkdir(parents=True,exist_ok=True)
+        p=project_path(item['path']);p.parent.mkdir(parents=True,exist_ok=True)
         if h in seen: result.append({'path':item['path'],'duplicate_of':seen[h]}); continue
         if not p.exists(): p.write_bytes(data)
         seen[h]=item['path']

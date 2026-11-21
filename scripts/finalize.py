@@ -1,3 +1,4 @@
+from project_paths import originals_root, project_path, logical_path
 import json
 from pathlib import Path
 from PIL import Image
@@ -17,7 +18,7 @@ for p in tmp.iterdir():
 tmp.rmdir()
 files=[p for p in R.rglob('*') if p.is_file()]
 size=sum(p.stat().st_size for p in files)
-originals=sum(p.stat().st_size for p in (R/'originals').rglob('*') if p.is_file())
+originals=sum(p.stat().st_size for p in (originals_root()).rglob('*') if p.is_file())
 optimized=sum(p.stat().st_size for p in (R/'assets/cars').rglob('*') if p.is_file())
 report=f'''# Отчёт о материалах «Цымбалов Авто»
 
