@@ -1,0 +1,21 @@
+import fs from 'node:fs/promises';
+import * as T from '../src/vendor/three.module.js';
+// Bake genuine model geometry and its hierarchy into compact spatial contours.
+const name=process.argv[2];const raw=await fs.readFile(process.argv[3]||`assets/scenes/${name}.glb`);
+const len=raw.readUInt32LE(12),g=JSON.parse(raw.subarray(20,20+len).toString()),bin=raw.subarray(28+len);
+const constructors={5121:Uint8Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
+function attr(id){const a=g.accessors[id],v=g.bufferViews[a.bufferView],C=constructors[a.componentType],n={SCALAR:1,VEC3:3}[a.type],out=new C(a.count*n),start=(v.byteOffset||0)+(a.byteOffset||0),stride=v.byteStride||C.BYTES_PER_ELEMENT*n;for(let i=0;i<a.count;i++)for(let k=0;k<n;k++){const off=start+i*stride+k*C.BYTES_PER_ELEMENT;out[i*n+k]=a.componentType===5126?bin.readFloatLE(off):a.componentType===5125?bin.readUInt32LE(off):a.componentType===5123?bin.readUInt16LE(off):bin[off]}return new T.BufferAttribute(out,n)}
+const output=[],surfaces=[],lights=[],engine=[],chassis=[];const box=new T.Box3();
+function walk(id,parent){const n=g.nodes[id],m=new T.Matrix4();if(n.matrix)m.fromArray(n.matrix);else m.compose(new T.Vector3(...(n.translation||[0,0,0])),new T.Quaternion(...(n.rotation||[0,0,0,1])),new T.Vector3(...(n.scale||[1,1,1])));m.premultiply(parent);if(n.mesh!==undefined)for(const p of g.meshes[n.mesh].primitives){if(p.mode!==undefined&&p.mode!==4)continue;if(name==='bmw-f90'&&/gauge_emissive/.test(n.name))continue;const geo=new T.BufferGeometry();geo.setAttribute('position',attr(p.attributes.POSITION));if(p.indices!==undefined)geo.setIndex(attr(p.indices));geo.applyMatrix4(m);geo.computeBoundingBox();box.union(geo.boundingBox);surfaces.push(geo.clone());const edges=new T.EdgesGeometry(geo,42),a=edges.attributes.position.array;for(let i=0;i<a.length;i++){output.push(a[i]);if(/headlights/i.test(n.name))lights.push(a[i]);if(/engine/i.test(n.name))engine.push(a[i]);if(/chassis|brake|suspension/i.test(n.name))chassis.push(a[i])}edges.dispose();geo.dispose()}for(const c of n.children||[])walk(c,m)}
+for(const id of g.scenes[g.scene||0].nodes)walk(id,new T.Matrix4());
+const center=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3()),scale=4.5/Math.max(size.x,size.y,size.z);const compact=new Int16Array(output.length);
+for(let i=0;i<output.length;i++)compact[i]=Math.round((output[i]-[center.x,box.min.y,center.z][i%3])*scale*5000);
+await fs.writeFile(`assets/scenes/${name}.bin`,Buffer.from(compact.buffer));await fs.writeFile(`assets/scenes/${name}.json`,JSON.stringify({scale:1/5000,vertices:output.length/3,size:size.toArray().map(x=>x*scale)}));console.log(name,{bytes:compact.byteLength,size:size.toArray(),lines:output.length/6});
+
+const verts=[],indices=[],lookup=new Map();for(const geo of surfaces){const pos=geo.attributes.position;const map=[];for(let i=0;i<pos.count;i++){const xyz=[pos.getX(i),pos.getY(i),pos.getZ(i)].map((v,k)=>Math.round((v-[center.x,box.min.y,center.z][k])*scale*5000)),key=xyz.join(',');if(!lookup.has(key)){lookup.set(key,verts.length/3);verts.push(...xyz)}map.push(lookup.get(key))}const idx=geo.index;for(let i=0;i<(idx?idx.count:pos.count);i++)indices.push(map[idx?idx.getX(i):i]);geo.dispose()}
+const v=new Int16Array(verts),ix=new Uint32Array(indices),header=new Uint32Array([verts.length,indices.length]);const pad=Buffer.alloc((4-v.byteLength%4)%4);await fs.writeFile(`assets/scenes/${name}-surface.bin`,Buffer.concat([Buffer.from(header.buffer),Buffer.from(v.buffer),pad,Buffer.from(ix.buffer)]));
+
+if(lights.length){const l=Int16Array.from(lights,(v,i)=>Math.round((v-[center.x,box.min.y,center.z][i%3])*scale*5000));await fs.writeFile(`assets/scenes/${name}-lights.bin`,Buffer.from(l.buffer))}
+
+for(const [key,arr] of Object.entries({engine,chassis})){if(arr.length){const a=Int16Array.from(arr,(v,i)=>Math.round((v-[center.x,box.min.y,center.z][i%3])*scale*5000));await fs.writeFile(`assets/scenes/${name}-${key}.bin`,Buffer.from(a.buffer))}}
+const {gzipSync}=await import('node:zlib');for(const suffix of ['', '-surface','-lights','-engine','-chassis']){const p=`assets/scenes/${name}${suffix}.bin`;try{await fs.writeFile(p+'.gz',gzipSync(await fs.readFile(p),{level:9}));await fs.unlink(p)}catch(e){if(e.code!=='ENOENT')throw e}}

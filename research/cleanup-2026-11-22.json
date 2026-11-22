@@ -1,0 +1,117 @@
+{
+  "files": [
+    {
+      "path": "assets/scenes/bentley-surface.bin",
+      "bytes": 8043560
+    },
+    {
+      "path": "assets/scenes/bentley.bin",
+      "bytes": 1352328
+    },
+    {
+      "path": "assets/scenes/bmw-e34-surface.bin",
+      "bytes": 26288
+    },
+    {
+      "path": "assets/scenes/bmw-e34.bin",
+      "bytes": 6876
+    },
+    {
+      "path": "assets/scenes/porsche-992-lights.bin",
+      "bytes": 8256
+    },
+    {
+      "path": "assets/scenes/porsche-992-surface.bin",
+      "bytes": 337844
+    },
+    {
+      "path": "assets/scenes/porsche-992.bin",
+      "bytes": 223548
+    },
+    {
+      "path": "assets/scenes/classic-preview.png",
+      "bytes": 259758
+    },
+    {
+      "path": "assets/scenes/detailing-preview.png",
+      "bytes": 278252
+    },
+    {
+      "path": "assets/scenes/hero-preview.png",
+      "bytes": 151821
+    },
+    {
+      "path": "assets/scenes/import-preview.png",
+      "bytes": 343578
+    },
+    {
+      "path": "assets/scenes/parts-preview.png",
+      "bytes": 302678
+    },
+    {
+      "path": "assets/scenes/sale-preview.png",
+      "bytes": 293907
+    },
+    {
+      "path": "assets/scenes/selection-preview.png",
+      "bytes": 281995
+    },
+    {
+      "path": "assets/scenes/bmw-f90.glb",
+      "bytes": 21567976
+    },
+    {
+      "path": "scripts/company-update.py",
+      "bytes": 6679
+    },
+    {
+      "path": "scripts/integrate-scenes.py",
+      "bytes": 3232
+    },
+    {
+      "path": "scripts/inspect-model.mjs",
+      "bytes": 2538
+    },
+    {
+      "path": "scripts/update-catalog-current.py",
+      "bytes": 3398
+    },
+    {
+      "path": "scripts/compact-model.py",
+      "bytes": 1848
+    },
+    {
+      "path": "research/f90-bounds.txt",
+      "bytes": 21084
+    },
+    {
+      "path": "research/scene-inspect.png",
+      "bytes": 940842
+    },
+    {
+      "path": "research/f90-inspect.png",
+      "bytes": 613127
+    },
+    {
+      "path": "research/bentley-inspect.png",
+      "bytes": 696437
+    },
+    {
+      "path": "src/vendor/GLTFLoader.js",
+      "bytes": 119774
+    },
+    {
+      "path": "src/vendor/utils/BufferGeometryUtils.js",
+      "bytes": 35539
+    },
+    {
+      "path": "scripts/__pycache__/project_paths.cpython-312.pyc",
+      "bytes": 1937
+    },
+    {
+      "path": "research/mini-current.png",
+      "bytes": 252149
+    }
+  ],
+  "bytes": 36177249
+}

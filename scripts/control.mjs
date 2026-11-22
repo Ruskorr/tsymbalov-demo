@@ -13,7 +13,7 @@ try{
   const r=await fetch('http://127.0.0.1:4173/__project_stop',{method:'POST',headers:{'x-project-token':token}});if(!r.ok)throw Error('Server identity or stop token mismatch; nothing was terminated.');
   for(let i=0;i<30;i++){if(!await health()){console.log('Project server stopped.');process.exit(0)}await new Promise(r=>setTimeout(r,100))}throw Error('Server did not stop');
  }
- const inputs=['src','assets'].flatMap(files).concat(['index.html','data/ui-catalog.json','data/services.json','scripts/build.mjs']);
+ const inputs=['src','assets'].flatMap(files).concat(['index.html','data/ui-catalog.json','data/services.json','data/company.json','scripts/build.mjs']);
  const signature=crypto.createHash('sha256').update(inputs.map(p=>p+':'+fs.statSync(p).mtimeMs+':'+fs.statSync(p).size).join('\n')).digest('hex');
  const stamp=path.join(runtime,'build-stamp');
  if(!fs.existsSync('dist/index.html')||!fs.existsSync('dist/app/index.html')||!fs.existsSync(stamp)||fs.readFileSync(stamp,'utf8')!==signature){const r=spawnSync(process.execPath,['scripts/build.mjs'],{stdio:'inherit',windowsHide:true});if(r.status!==0)throw Error('Build failed');fs.writeFileSync(stamp,signature)}

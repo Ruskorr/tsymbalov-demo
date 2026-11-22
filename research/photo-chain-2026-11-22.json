@@ -1,0 +1,44 @@
+[
+  {
+    "car": "2990",
+    "originalDimensions": [
+      800,
+      799
+    ],
+    "galleryDimensions": [
+      800,
+      799
+    ],
+    "originalBytes": 117613,
+    "galleryBytes": 82430,
+    "psnr": 40.62
+  },
+  {
+    "car": "3566",
+    "originalDimensions": [
+      800,
+      800
+    ],
+    "galleryDimensions": [
+      800,
+      800
+    ],
+    "originalBytes": 108436,
+    "galleryBytes": 73820,
+    "psnr": 41.67
+  },
+  {
+    "car": "4545",
+    "originalDimensions": [
+      800,
+      800
+    ],
+    "galleryDimensions": [
+      800,
+      800
+    ],
+    "originalBytes": 112371,
+    "galleryBytes": 76010,
+    "psnr": 41.5
+  }
+]

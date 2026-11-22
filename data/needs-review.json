@@ -1,238 +1,5 @@
 [
   {
-    "id": "tsymbalovmarket-4176",
-    "make": "PORSCHE",
-    "model": "911 GT3 S/C",
-    "year": 2027,
-    "price": null,
-    "currency": null,
-    "mileage_km": null,
-    "engine": "Новый автомобиль, собранный по конфигуратору Exclusive Manufaktur с ручной коробкой передач и четырехлитровым атмосферным двигателем.",
-    "power_hp": null,
-    "fuel": null,
-    "transmission": "КПП из темного дерева ореха с открытым",
-    "drive": null,
-    "body": null,
-    "color": "сочетается с невероятным салоном полностью отделанным кожей двух цветов - сланцево-серого и индийского красного",
-    "trim": null,
-    "description": "⚫️ «Цымбалов Премиум»\n\nВ поставке Porsche 911 GT3 S/C 2027\n\nНовый автомобиль, собранный по конфигуратору Exclusive Manufaktur с ручной коробкой передач и четырехлитровым атмосферным двигателем.\n\nСланцево-серый цвет кузова сочетается с невероятным салоном полностью отделанным кожей двух цветов - сланцево-серого и индийского красного. Центральная часть сидений и перчаточный ящик выполнены из плетеной кожи четырех цветов. Потолок, стойки, козырьки и пластик салонного зеркала исполнены в перфорированной алькантаре Race-Tex с контурным гербом. На серой коже контрастная строчка красного цвета, тиснение «Exclusive Manufaktur» на подлокотнике и вышивка окантовки герба Porsche на подголовниках. Вместо задних сидений интегрирован облегченный бокс из кожи для хранения вещей, выполненный в общей стилистике.\n\nДополняют интерьер декоративные вставки из матового карбона с красной окантовкой и рычаг КПП из темного дерева ореха с открытыми порами. Пакет Sport Chrono в коллаборации с Porsche Design реализован через высококачественные часы с металлическим циферблатом, изготовленным вручную. Дизайн повторяет Chronograph 911 GT3 от PD.\n\nЭкстерьер украшают ливреи акцентного цвета Pyrored, кованые магниевые колесные диски диаметром 20/21 в цвете Slate Grey Nero для лицевой части и Pyrored для внутреннего обода. Центральная гайка черного цвета с контуром герба и тормозные суппорты в цвете Victory Gold. А также полный пакет отделки карбоном, включая поводки дворников.\n\nТитановый выхлоп, лифт подвески, карбоно-керамичемкая тормозная система – полный список всех опций доступен по запросу.\n\nОриентировочная дата поставки автомобиля - январь/февраль 2027 года.\nДоступен к бронированию.\n\nСтоимость: По запросу.\n\n*Часть изображений не отображают весь спектр заказанных опций.\n\nКонтакты менеджера для связи:\n@tsymbalov_manager\n+7 (929) 928-89-92",
-    "condition": null,
-    "status": null,
-    "source_url": "https://t.me/tsymbalovmarket/4176",
-    "published_at": "2026-09-22T15:02:27+00:00",
-    "collected_at": "2026-11-18",
-    "status_source": "https://t.me/tsymbalovmarket/1144",
-    "missing_or_conflicting": [
-      "В закрепе наличия, но производство запланировано на январь 2027; изображения конфигуратора не доказывают внешний вид готовой машины",
-      "Не установлено поле price; см. исходный текст",
-      "Не установлено поле mileage_km; см. исходный текст",
-      "Не установлено поле power_hp; см. исходный текст",
-      "Не установлено поле fuel; см. исходный текст",
-      "Не установлено поле drive; см. исходный текст",
-      "Не установлено поле body; см. исходный текст",
-      "Не установлено поле trim; см. исходный текст"
-    ],
-    "photos": [
-      {
-        "path": "assets/cars/4176/01.webp",
-        "original": "originals/4176/01.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4176?single",
-        "order": 1
-      },
-      {
-        "path": "assets/cars/4176/02.webp",
-        "original": "originals/4176/02.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4177?single",
-        "order": 2
-      },
-      {
-        "path": "assets/cars/4176/03.webp",
-        "original": "originals/4176/03.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4178?single",
-        "order": 3
-      },
-      {
-        "path": "assets/cars/4176/04.webp",
-        "original": "originals/4176/04.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4179?single",
-        "order": 4
-      },
-      {
-        "path": "assets/cars/4176/05.webp",
-        "original": "originals/4176/05.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4180?single",
-        "order": 5
-      },
-      {
-        "path": "assets/cars/4176/06.webp",
-        "original": "originals/4176/06.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4181?single",
-        "order": 6
-      },
-      {
-        "path": "assets/cars/4176/07.webp",
-        "original": "originals/4176/07.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4182?single",
-        "order": 7
-      },
-      {
-        "path": "assets/cars/4176/08.webp",
-        "original": "originals/4176/08.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4183?single",
-        "order": 8
-      },
-      {
-        "path": "assets/cars/4176/09.webp",
-        "original": "originals/4176/09.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4184?single",
-        "order": 9
-      },
-      {
-        "path": "assets/cars/4176/10.webp",
-        "original": "originals/4176/10.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4185?single",
-        "order": 10
-      },
-      {
-        "path": "assets/cars/4176/11.webp",
-        "original": "originals/4176/11.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4186?single",
-        "order": 11
-      },
-      {
-        "path": "assets/cars/4176/12.webp",
-        "original": "originals/4176/12.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4187?single",
-        "order": 12
-      },
-      {
-        "path": "assets/cars/4176/13.webp",
-        "original": "originals/4176/13.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4188?single",
-        "order": 13
-      },
-      {
-        "path": "assets/cars/4176/14.webp",
-        "original": "originals/4176/14.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4189?single",
-        "order": 14
-      },
-      {
-        "path": "assets/cars/4176/15.webp",
-        "original": "originals/4176/15.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4190?single",
-        "order": 15
-      },
-      {
-        "path": "assets/cars/4176/16.webp",
-        "original": "originals/4176/16.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4191?single",
-        "order": 16
-      },
-      {
-        "path": "assets/cars/4176/17.webp",
-        "original": "originals/4176/17.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4192?single",
-        "order": 17
-      },
-      {
-        "path": "assets/cars/4176/18.webp",
-        "original": "originals/4176/18.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4193?single",
-        "order": 18
-      },
-      {
-        "path": "assets/cars/4176/19.webp",
-        "original": "originals/4176/19.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4194?single",
-        "order": 19
-      },
-      {
-        "path": "assets/cars/4176/20.webp",
-        "original": "originals/4176/20.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4195?single",
-        "order": 20
-      }
-    ],
-    "checked_at": "2026-11-19"
-  },
-  {
-    "id": "tsymbalovmarket-4404",
-    "make": "PORSCHE",
-    "model": "911 TURBO S CABRIO",
-    "year": 2026,
-    "price": null,
-    "currency": null,
-    "mileage_km": null,
-    "engine": null,
-    "power_hp": null,
-    "fuel": null,
-    "transmission": null,
-    "drive": null,
-    "body": null,
-    "color": null,
-    "trim": null,
-    "description": "В пути еще один Porsche 911 Turbo S Cabrio 2026\n\nСобран по индивидуальному заказу Exclusive Manufaktur.\n\nИтого в поставке три автомобиля.\n\nНовый Turbo S Cabrio приехал в Москву, скоро покажем.\nНовый Turbo S Cabrio собран заводом-изготовителем, получен дилером.\nНовый GT3 S/C стоит в плане на производство на январь 2027.\n\nКонтакты менеджеров для связи:\n@tsymbalov_manager\n+7 (929) 928-89-92\n+7 (929) 928-81-11\n+7 (926) 787-05-49 (Цымбалов Классика)",
-    "condition": null,
-    "status": null,
-    "source_url": "https://t.me/tsymbalovmarket/4404",
-    "published_at": "2026-10-16T18:26:31+00:00",
-    "collected_at": "2026-11-18",
-    "status_source": "https://t.me/tsymbalovmarket/1144",
-    "missing_or_conflicting": [
-      "В закрепе наличия, но В ПУТИ; три разных Porsche нельзя объединять",
-      "Не установлено поле price; см. исходный текст",
-      "Не установлено поле mileage_km; см. исходный текст",
-      "Не установлено поле engine; см. исходный текст",
-      "Не установлено поле power_hp; см. исходный текст",
-      "Не установлено поле fuel; см. исходный текст",
-      "Не установлено поле transmission; см. исходный текст",
-      "Не установлено поле drive; см. исходный текст",
-      "Не установлено поле body; см. исходный текст",
-      "Не установлено поле color; см. исходный текст",
-      "Не установлено поле trim; см. исходный текст"
-    ],
-    "photos": [
-      {
-        "path": "assets/cars/4404/01.webp",
-        "original": "originals/4404/01.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4404?single",
-        "order": 1
-      },
-      {
-        "path": "assets/cars/4404/02.webp",
-        "original": "originals/4404/02.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4405?single",
-        "order": 2
-      },
-      {
-        "path": "assets/cars/4404/03.webp",
-        "original": "originals/4404/03.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4406?single",
-        "order": 3
-      },
-      {
-        "path": "assets/cars/4404/04.webp",
-        "original": "originals/4404/04.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4407?single",
-        "order": 4
-      },
-      {
-        "path": "assets/cars/4404/05.webp",
-        "original": "originals/4404/05.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4408?single",
-        "order": 5
-      },
-      {
-        "path": "assets/cars/4404/06.webp",
-        "original": "originals/4404/06.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4409?single",
-        "order": 6
-      }
-    ],
-    "checked_at": "2026-11-19"
-  },
-  {
     "id": "tsymbalovmarket-4378",
     "make": "PORSCHE",
     "model": "911 TURBO",
@@ -383,172 +150,8 @@
         "order": 19
       }
     ],
-    "checked_at": "2026-11-19"
-  },
-  {
-    "id": "tsymbalovmarket-4203",
-    "make": "MERCEDES",
-    "model": "W124 500E",
-    "year": 1992,
-    "price": null,
-    "currency": null,
-    "mileage_km": 62790,
-    "engine": null,
-    "power_hp": null,
-    "fuel": null,
-    "transmission": null,
-    "drive": null,
-    "body": null,
-    "color": null,
-    "trim": null,
-    "description": "Боевая тревога для всех фанатов самой великой коллаборации всех времен и народов!\n\nЭксклюзивно в «Цымбалов Классика» – офф-маркет предложение на официально ввезенный экземпляр с одним единственным владельцем с 1992 года.\n\nПолная история обслуживания у старейшего официального дилера и импортера в Японии – Yanase. Оригинальные диски AMG и спойлер Lorinser. Без ДТП, гаражное хранение. Полный комплект ключей, буклетов и документов. Кузов в керамике.\n\nMercedes-Benz 500E в цвете Brillantsilber Metallic с интерьером из черной кожи и пробегом 62 790 км.\n\nНе сухой, не ржавый и тщательно обслуженный автомобиль. Выкуплен и ожидает отправку, доступен к бронированию.\n\nСтоимость: по запросу.\n\nКонтакты менеджеров для связи:\n@tsymbalov_manager\n@tsymbalovauto\n+7 (929) 928-89-92\n+7 (929) 928-81-11\n+7 (926) 787-05-49",
-    "condition": "Эксклюзивно в «Цымбалов Классика» – офф-маркет предложение на официально ввезенный экземпляр с одним единственным владельцем с 1992 года.",
-    "status": null,
-    "source_url": "https://t.me/tsymbalovmarket/4203",
-    "published_at": "2026-09-26T14:29:51+00:00",
-    "collected_at": "2026-11-18",
-    "status_source": "https://t.me/tsymbalovmarket/1144",
-    "missing_or_conflicting": [
-      "4397 подтверждает начало пути; текущий закреп называет наличием, отдельное прибытие не подтверждено",
-      "Не установлено поле price; см. исходный текст",
-      "Не установлено поле engine; см. исходный текст",
-      "Не установлено поле power_hp; см. исходный текст",
-      "Не установлено поле fuel; см. исходный текст",
-      "Не установлено поле transmission; см. исходный текст",
-      "Не установлено поле drive; см. исходный текст",
-      "Не установлено поле body; см. исходный текст",
-      "Не установлено поле color; см. исходный текст",
-      "Не установлено поле trim; см. исходный текст",
-      "Пробег в закрепе: 62 000 км; в карточке использован точный пробег из объявления"
-    ],
-    "photos": [
-      {
-        "path": "assets/cars/4203/01.webp",
-        "original": "originals/4203/01.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4203?single",
-        "order": 1
-      },
-      {
-        "path": "assets/cars/4203/02.webp",
-        "original": "originals/4203/02.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4204?single",
-        "order": 2
-      },
-      {
-        "path": "assets/cars/4203/03.webp",
-        "original": "originals/4203/03.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4205?single",
-        "order": 3
-      },
-      {
-        "path": "assets/cars/4203/04.webp",
-        "original": "originals/4203/04.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4206?single",
-        "order": 4
-      },
-      {
-        "path": "assets/cars/4203/05.webp",
-        "original": "originals/4203/05.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4207?single",
-        "order": 5
-      },
-      {
-        "path": "assets/cars/4203/06.webp",
-        "original": "originals/4203/06.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4208?single",
-        "order": 6
-      },
-      {
-        "path": "assets/cars/4203/07.webp",
-        "original": "originals/4203/07.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4209?single",
-        "order": 7
-      },
-      {
-        "path": "assets/cars/4203/08.webp",
-        "original": "originals/4203/08.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4210?single",
-        "order": 8
-      },
-      {
-        "path": "assets/cars/4203/09.webp",
-        "original": "originals/4203/09.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4211?single",
-        "order": 9
-      },
-      {
-        "path": "assets/cars/4203/10.webp",
-        "original": "originals/4203/10.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4212?single",
-        "order": 10
-      },
-      {
-        "path": "assets/cars/4203/11.webp",
-        "original": "originals/4203/11.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4213?single",
-        "order": 11
-      },
-      {
-        "path": "assets/cars/4203/12.webp",
-        "original": "originals/4203/12.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4214?single",
-        "order": 12
-      },
-      {
-        "path": "assets/cars/4203/13.webp",
-        "original": "originals/4203/13.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4215?single",
-        "order": 13
-      },
-      {
-        "path": "assets/cars/4203/14.webp",
-        "original": "originals/4203/14.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4216?single",
-        "order": 14
-      },
-      {
-        "path": "assets/cars/4203/15.webp",
-        "original": "originals/4203/15.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4217?single",
-        "order": 15
-      },
-      {
-        "path": "assets/cars/4203/16.webp",
-        "original": "originals/4203/16.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4218?single",
-        "order": 16
-      },
-      {
-        "path": "assets/cars/4203/17.webp",
-        "original": "originals/4203/17.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4219?single",
-        "order": 17
-      },
-      {
-        "path": "assets/cars/4203/18.webp",
-        "original": "originals/4203/18.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4220?single",
-        "order": 18
-      },
-      {
-        "path": "assets/cars/4203/19.webp",
-        "original": "originals/4203/19.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4221?single",
-        "order": 19
-      },
-      {
-        "path": "assets/cars/4203/20.webp",
-        "original": "originals/4203/20.jpg",
-        "source_url": "https://t.me/tsymbalovmarket/4222?single",
-        "order": 20
-      }
-    ],
-    "review_sources": [
-      "https://t.me/tsymbalovmarket/4203",
-      "https://t.me/tsymbalovmarket/4397",
-      "https://t.me/tsymbalovmarket/1144"
-    ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "tsymbalovmarket-3184",
@@ -733,7 +336,8 @@
         "order": 24
       }
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "unlinked-9",
@@ -749,7 +353,8 @@
       "https://t.me/tsymbalovmarket/1144",
       "https://t.me/tsymbalovmarket/4565"
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "unlinked-10",
@@ -765,7 +370,8 @@
       "https://t.me/tsymbalovmarket/1144",
       "https://t.me/tsymbalovmarket/4565"
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "unlinked-11",
@@ -781,7 +387,8 @@
       "https://t.me/tsymbalovmarket/1144",
       "https://t.me/tsymbalovmarket/4565"
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "unlinked-12",
@@ -797,7 +404,8 @@
       "https://t.me/tsymbalovmarket/1144",
       "https://t.me/tsymbalovmarket/4565"
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "unlinked-13",
@@ -813,7 +421,8 @@
       "https://t.me/tsymbalovmarket/1144",
       "https://t.me/tsymbalovmarket/4565"
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "unlinked-14",
@@ -829,7 +438,8 @@
       "https://t.me/tsymbalovmarket/1144",
       "https://t.me/tsymbalovmarket/4565"
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "unlinked-15",
@@ -845,7 +455,8 @@
       "https://t.me/tsymbalovmarket/1144",
       "https://t.me/tsymbalovmarket/4565"
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "unlinked-17",
@@ -861,7 +472,8 @@
       "https://t.me/tsymbalovmarket/1144",
       "https://t.me/tsymbalovmarket/4565"
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "tsymbalovmarket-4596",
@@ -878,7 +490,8 @@
       "Торги 19.11.2026: результат и сохранение предложения после торгов не опубликованы в проверенных источниках"
     ],
     "description": " BMW M5 E39 2000   Пробег 40 421 км. Осмотрена, Доступна к покупке на торгах в Японии.   Можем выкупить до торгов по договоренности с продавцом. Торги 19.11.26.  Контакты менеджеров для связи:  +7 (926) 787-05-49  @tsymbalovauto  (Цымбалов Классика) ",
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "tsymbalovmarket-4223",
@@ -923,7 +536,8 @@
     "missing_or_conflicting": [
       "Торги 29.09.2026 уже прошли; исход не указан. Прогнозы ставок и стоимости не являются точной ценой"
     ],
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-11-19",
+    "rechecked_at": "2026-11-22"
   },
   {
     "id": "tsymbalovmarket-4644",
@@ -932,8 +546,9 @@
     "source_url": "https://t.me/tsymbalovmarket/4644",
     "checked_at": "2026-11-21",
     "missing_or_conflicting": [
-      "Короткая видеопубликация сообщает модель и пробег, но не подтверждает статус продажи/наличия. В закрепе 1144 позиция отсутствует."
+      "Наличие подтверждено обновлённым закрепом 1144. Доступна видеопубликация 4644; полноценные фотографии не получены, веб-источник сообщает Media is too big. Не включён в фотокаталог до получения пригодных кадров."
     ],
-    "photos": []
+    "photos": [],
+    "rechecked_at": "2026-11-22"
   }
 ]

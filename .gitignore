@@ -12,3 +12,6 @@ research/tmp/
 dist/
 research/tmp/
 .runtime/
+
+__pycache__/
+*.pyc

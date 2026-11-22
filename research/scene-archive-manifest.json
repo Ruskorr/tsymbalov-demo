@@ -1,0 +1,14 @@
+﻿[
+    {
+        "destination":  "D:\\project archives\\tsymbalov-demo\\models\\porsche-992.glb",
+        "sha256":  "EFDCECE0CA1F7403586FD641EDA8412CF1E0831F2C4A7C1C735D4CEAC9011A47",
+        "source":  "C:\\Project\\vitrinaavto\\tsymbalovautodemo\\assets\\scenes\\porsche-992.glb",
+        "bytes":  826380
+    },
+    {
+        "destination":  "D:\\project archives\\tsymbalov-demo\\models\\bmw-e34.glb",
+        "sha256":  "178A192A67BA9E094BE1B95B0981E7D18485F66ABAE27917223E8B4DE4B8D8F7",
+        "source":  "C:\\Project\\vitrinaavto\\tsymbalovautodemo\\assets\\scenes\\bmw-e34.glb",
+        "bytes":  917676
+    }
+]

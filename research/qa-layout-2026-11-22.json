@@ -1,0 +1,1110 @@
+{
+  "checks": [
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 360,
+      "mode": "mini",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "mode": "mini",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 2,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 430,
+      "mode": "mini",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 4,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 4,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 4,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 4,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "mode": "mini",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 4,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 4,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 4,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 4,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "mode": "mini",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 5,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 5,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "catalog",
+      "overflow": false,
+      "columns": 5,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "services",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "about",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "favorites",
+      "overflow": false,
+      "columns": 5,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "service/selection",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "service/import",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "service/sale",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "service/classic",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "service/detailing",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "service/parts",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    },
+    {
+      "width": 1920,
+      "mode": "mini",
+      "route": "car/tsymbalovmarket-2990",
+      "overflow": false,
+      "columns": null,
+      "brokenImages": []
+    }
+  ],
+  "errors": [],
+  "note": "Empty img in the closed lightbox has no src and is excluded; not a failed file."
+}

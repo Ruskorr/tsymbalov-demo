@@ -1,0 +1,58 @@
+{
+  "collected": "2026-11-22",
+  "name": "Цымбалов Авто",
+  "address": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+  "legal": "ИП Цымбалов Николай Олегович",
+  "inn": "773012993289",
+  "ogrnip": "323774600067415",
+  "email": null,
+  "youtube": {
+    "name": "Цымбалов Авто",
+    "subscribers": "13,4 тыс.",
+    "videosCount": 140,
+    "url": "https://www.youtube.com/channel/UCln35uRK2Q6qqv3xKZH_EQg",
+    "avatar": "assets/company/youtube-avatar.jpg",
+    "videos": [
+      {
+        "title": "Поцкаст #8 | Новый УТИЛЬСБОР, NSX Сенны, новая 296 Challenge Stradale, купили GT3 RS",
+        "url": "https://www.youtube.com/watch?v=EwkUHxNQkH0",
+        "thumbnail": "assets/company/youtube-1.jpg"
+      },
+      {
+        "title": "Поцкаст #7 | Завозин из Синдиката: Маруся, уличный дрифт и янгтаймеры ",
+        "url": "https://www.youtube.com/watch?v=Z6G4EHgEJ6k",
+        "thumbnail": "assets/company/youtube-2.jpg"
+      },
+      {
+        "title": "Subaru 22B – Почему так дорого?!",
+        "url": "https://www.youtube.com/watch?v=FS2kBYHibNw",
+        "thumbnail": "assets/company/youtube-3.jpg"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "name": "Никита Лычагин",
+      "date": "9 июля",
+      "rating": 5,
+      "text": "Заказывал выездную диагностику автомобиля. Результат отличный"
+    },
+    {
+      "name": "Василий",
+      "date": "4 сентября 2025",
+      "rating": 5,
+      "text": "Всем процессом покупки очень доволен!"
+    },
+    {
+      "name": "Александр Мерчук",
+      "date": "2 июля 2025",
+      "rating": 5,
+      "text": "Покупал крыло на е36, все было как в объявлении"
+    }
+  ],
+  "sources": [
+    "https://tsymbalov-auto.ru/",
+    "https://yandex.com/maps/org/tsymbalov_avto/232331194644/reviews/",
+    "https://www.youtube.com/channel/UCln35uRK2Q6qqv3xKZH_EQg/videos"
+  ]
+}
