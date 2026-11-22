@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-22",
+  "measuredAfterCommit": "ad2e29d",
+  "baselineBytes": 169116366,
+  "projectBytes": 295093985.0,
+  "imageBytes": 65928117.0,
+  "carImagesBytes": 63065004.0,
+  "deletedBytes": 36177249,
+  "movedBytes": 1744056,
+  "folders": [
+    {
+      "name": ".git",
+      "bytes": 136080995
+    },
+    {
+      "name": ".runtime",
+      "bytes": 128
+    },
+    {
+      "name": "app",
+      "bytes": 0
+    },
+    {
+      "name": "assets",
+      "bytes": 72510702
+    },
+    {
+      "name": "data",
+      "bytes": 489421
+    },
+    {
+      "name": "dist",
+      "bytes": 69946708
+    },
+    {
+      "name": "research",
+      "bytes": 15176395
+    },
+    {
+      "name": "scripts",
+      "bytes": 69489
+    },
+    {
+      "name": "src",
+      "bytes": 794767
+    },
+    {
+      "name": ".gitignore",
+      "bytes": 159
+    },
+    {
+      "name": "archive-config.json",
+      "bytes": 65
+    },
+    {
+      "name": "index.html",
+      "bytes": 2069
+    },
+    {
+      "name": "package-lock.json",
+      "bytes": 141
+    },
+    {
+      "name": "package.json",
+      "bytes": 187
+    },
+    {
+      "name": "README.md",
+      "bytes": 7880
+    },
+    {
+      "name": "REPORT.md",
+      "bytes": 14614
+    },
+    {
+      "name": "START.cmd",
+      "bytes": 133
+    },
+    {
+      "name": "STOP.cmd",
+      "bytes": 132
+    }
+  ]
+}
