@@ -1,0 +1,14 @@
+{
+  "measuredAt": "2026-11-23T21:34:05.5548227+05:00",
+  "basis": "After implementation commit 1212a0c; before documentation-only commit",
+  "beforeBytes": 408609728,
+  "projectBytes": 470799176,
+  "gitBytes": 206851796,
+  "buildBytes": 113592457,
+  "assetImageBytes": 65916721,
+  "sceneModelBytes": 49871170,
+  "removedBytes": 15015735,
+  "transferredFromCToDBytes": 0,
+  "archiveModelBytes": 317513044,
+  "catalogGalleryBytes": 56563198
+}
