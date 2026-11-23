@@ -1,0 +1,252 @@
+[
+  {
+    "path": "assets\\scenes\\bentley-surface.bin.gz",
+    "bytes": 2986873,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bentley.bin.gz",
+    "bytes": 641909,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bentley.json",
+    "bytes": 84,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bmw-e34-surface.bin.gz",
+    "bytes": 11328,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bmw-e34.bin.gz",
+    "bytes": 3188,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bmw-e34.json",
+    "bytes": 82,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bmw-f90-chassis.bin.gz",
+    "bytes": 7834,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bmw-f90-engine.bin.gz",
+    "bytes": 72395,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bmw-f90-surface.bin.gz",
+    "bytes": 1731672,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bmw-f90.bin.gz",
+    "bytes": 692508,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\bmw-f90.json",
+    "bytes": 85,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\credits.html",
+    "bytes": 1758,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\porsche-992-lights.bin.gz",
+    "bytes": 3044,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\porsche-992-surface.bin.gz",
+    "bytes": 142021,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\porsche-992.bin.gz",
+    "bytes": 88657,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "assets\\scenes\\porsche-992.json",
+    "bytes": 84,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\advance-scenes.mjs",
+    "bytes": 1969,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\assemble-scenes.mjs",
+    "bytes": 1551,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\batch-parts.mjs",
+    "bytes": 1242,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\optimize-w223.mjs",
+    "bytes": 3200,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\parts-closeups.mjs",
+    "bytes": 952,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\prepare-alternatives.mjs",
+    "bytes": 1725,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\prepare-components.mjs",
+    "bytes": 1747,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\prepare-detailing.mjs",
+    "bytes": 1707,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\prepare-wheel.mjs",
+    "bytes": 1705,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\refine-controls.mjs",
+    "bytes": 1180,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\refine-inspection.mjs",
+    "bytes": 1802,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\refine-timelines.mjs",
+    "bytes": 1435,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\rig-scenes.mjs",
+    "bytes": 954,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\final-refinement.mjs",
+    "bytes": 2421,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\fix-wheel-bounds.mjs",
+    "bytes": 499,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\focus-inspection.mjs",
+    "bytes": 2086,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\align-trailer.mjs",
+    "bytes": 478,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\trailer-wheels.mjs",
+    "bytes": 509,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\tire-materials.mjs",
+    "bytes": 704,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\finalize-model-tools.mjs",
+    "bytes": 1023,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\smooth-hero.mjs",
+    "bytes": 381,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\final-lighting.mjs",
+    "bytes": 448,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts\\strip-obsolete-extension.mjs",
+    "bytes": 357,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "research\\screenshots\\actros-alternative.png",
+    "bytes": 416343,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "research\\screenshots\\actros-mp4.png",
+    "bytes": 259621,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "research\\screenshots\\import-assembled.png",
+    "bytes": 187373,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "research\\screenshots\\w223-candidate.png",
+    "bytes": 218827,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "research\\screenshots\\parts-engine.png",
+    "bytes": 325335,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "research\\screenshots\\parts-suspension.png",
+    "bytes": 305260,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "research\\screenshots\\inspection-motion.png",
+    "bytes": 502201,
+    "reason": "Unused derived scene data or one-off processing/debug file"
+  },
+  {
+    "path": "scripts/record-receiver.mjs",
+    "bytes": 890,
+    "reason": "Completed temporary recording or patch helper"
+  },
+  {
+    "path": "scripts/final-light-fix.mjs",
+    "bytes": 427,
+    "reason": "Completed temporary recording or patch helper"
+  },
+  {
+    "path": "scripts/headlight-contrast.mjs",
+    "bytes": 302,
+    "reason": "Completed temporary recording or patch helper"
+  },
+  {
+    "path": "scripts/update-readme.mjs",
+    "bytes": 2037,
+    "reason": "Completed one-off documentation helper"
+  }
+]

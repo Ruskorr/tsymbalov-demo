@@ -1,0 +1,82 @@
+[
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\actros-complete.glb",
+    "bytes": 1343024,
+    "sha256": "8250CD31B41FB5D9756D57FD9B52694E3544B35572D265D534CB44FB318C0544"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\actros-mp4.glb",
+    "bytes": 10723464,
+    "sha256": "3F1B4C9F96A4CF712263744BA8F2555DC13C40F05A25B4321F3879F878A4F413"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\actros-source.glb",
+    "bytes": 13716864,
+    "sha256": "96EBD2B26C3FF37E5FBA8C2A531B8286C8E20CCCB016E0A34A6EA741594BD3AB"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\bentley-source.glb",
+    "bytes": 20413548,
+    "sha256": "74F803B918604F29CCE3DABB6ACC35C704045AA0065ABA3FA0442FCE3B8C39FD"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\bmw-e34.glb",
+    "bytes": 917676,
+    "sha256": "178A192A67BA9E094BE1B95B0981E7D18485F66ABAE27917223E8B4DE4B8D8F7"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\bmw-e39-source.glb",
+    "bytes": 8932900,
+    "sha256": "CA824E098C4FC16E874CD486D11ADAC5761843AEA3DA1FB4C8B0769EEE0D3B9F"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\bmw-f90-source.glb",
+    "bytes": 39205516,
+    "sha256": "A297C05BE055B898419F8C1457CD843C4ECA869725B78FE30CDC34B2C1DC2765"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\damper.glb",
+    "bytes": 2150592,
+    "sha256": "5B6FAF0EB606376690750D203529548088DB3FE743FD03089657CAC835F652F5"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\porsche-992.glb",
+    "bytes": 826380,
+    "sha256": "EFDCECE0CA1F7403586FD641EDA8412CF1E0831F2C4A7C1C735D4CEAC9011A47"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\r8.glb",
+    "bytes": 10482816,
+    "sha256": "FC213590B4E517C715ED98989B354A0DE9D2640FB55765E0FB15AC11B1CC90DF"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\sls-source.glb",
+    "bytes": 14352780,
+    "sha256": "951837507A5E43A554815755B38648F467DD6B1485F4E30C47C7A1F68E8888C9"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\trailer.glb",
+    "bytes": 1600456,
+    "sha256": "CA84A4872A7154AAC007AF83309A2B2903B12C9EAB1870C78C507499B8DAE6CF"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\truck-wheel.glb",
+    "bytes": 2816328,
+    "sha256": "F6D4F148E713AB7BE2B1E19804ACDF5D11316E8F982F4387359D67EA20D21E67"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\w223-brabus.glb",
+    "bytes": 47762132,
+    "sha256": "2474B910EB66543B68EF9EAE9CA958FF70E80F7AD3A56E96B4AD5F5B3F3D54C7"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\w223-s500.glb",
+    "bytes": 23335384,
+    "sha256": "5B931FACF22718964BF23AFD64DA3922F636C8DADFE79DF6F66E78DD27FA9269"
+  },
+  {
+    "path": "D:\\project archives\\tsymbalov-demo\\models\\w223-source.glb",
+    "bytes": 118933184,
+    "sha256": "A5681705D95D06EE89C664C59C1E7FE87CCBDE192C748F4A637F960712EA7BB1"
+  }
+]

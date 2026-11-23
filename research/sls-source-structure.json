@@ -1,0 +1,769 @@
+{
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        -1,
+        0,
+        0,
+        1,
+        2.220446049250313e-16,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "name": "root"
+    },
+    {
+      "children": [
+        3
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        1,
+        0,
+        0,
+        -1,
+        2.220446049250313e-16,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "name": "GLTF_SceneRootNode"
+    },
+    {
+      "children": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "name": "mercedes_sls_0"
+    },
+    {
+      "mesh": 0,
+      "name": "Object_4"
+    },
+    {
+      "mesh": 1,
+      "name": "Object_5"
+    },
+    {
+      "mesh": 2,
+      "name": "Object_6"
+    },
+    {
+      "mesh": 3,
+      "name": "Object_7"
+    },
+    {
+      "mesh": 4,
+      "name": "Object_8"
+    },
+    {
+      "mesh": 5,
+      "name": "Object_9"
+    },
+    {
+      "mesh": 6,
+      "name": "Object_10"
+    },
+    {
+      "mesh": 7,
+      "name": "Object_11"
+    },
+    {
+      "mesh": 8,
+      "name": "Object_12"
+    },
+    {
+      "mesh": 9,
+      "name": "Object_13"
+    },
+    {
+      "mesh": 10,
+      "name": "Object_14"
+    },
+    {
+      "mesh": 11,
+      "name": "Object_15"
+    },
+    {
+      "mesh": 12,
+      "name": "Object_16"
+    },
+    {
+      "mesh": 13,
+      "name": "Object_17"
+    },
+    {
+      "mesh": 14,
+      "name": "Object_18"
+    },
+    {
+      "mesh": 15,
+      "name": "Object_19"
+    },
+    {
+      "mesh": 16,
+      "name": "Object_20"
+    },
+    {
+      "mesh": 17,
+      "name": "Object_21"
+    },
+    {
+      "mesh": 18,
+      "name": "Object_22"
+    },
+    {
+      "mesh": 19,
+      "name": "Object_23"
+    },
+    {
+      "mesh": 20,
+      "name": "Object_24"
+    },
+    {
+      "mesh": 21,
+      "name": "Object_25"
+    },
+    {
+      "mesh": 22,
+      "name": "Object_26"
+    },
+    {
+      "mesh": 23,
+      "name": "Object_27"
+    },
+    {
+      "mesh": 24,
+      "name": "Object_28"
+    },
+    {
+      "mesh": 25,
+      "name": "Object_29"
+    },
+    {
+      "mesh": 26,
+      "name": "Object_30"
+    },
+    {
+      "mesh": 27,
+      "name": "Object_31"
+    },
+    {
+      "mesh": 28,
+      "name": "Object_32"
+    },
+    {
+      "mesh": 29,
+      "name": "Object_33"
+    },
+    {
+      "mesh": 30,
+      "name": "Object_34"
+    },
+    {
+      "mesh": 31,
+      "name": "Object_35"
+    },
+    {
+      "mesh": 32,
+      "name": "Object_36"
+    },
+    {
+      "mesh": 33,
+      "name": "Object_37"
+    },
+    {
+      "mesh": 34,
+      "name": "Object_38"
+    },
+    {
+      "mesh": 35,
+      "name": "Object_39"
+    },
+    {
+      "mesh": 36,
+      "name": "Object_40"
+    },
+    {
+      "mesh": 37,
+      "name": "Object_41"
+    },
+    {
+      "mesh": 38,
+      "name": "Object_42"
+    },
+    {
+      "mesh": 39,
+      "name": "Object_43"
+    },
+    {
+      "mesh": 40,
+      "name": "Object_44"
+    },
+    {
+      "mesh": 41,
+      "name": "Object_45"
+    },
+    {
+      "mesh": 42,
+      "name": "Object_46"
+    },
+    {
+      "mesh": 43,
+      "name": "Object_47"
+    },
+    {
+      "mesh": 44,
+      "name": "Object_48"
+    },
+    {
+      "mesh": 45,
+      "name": "Object_49"
+    },
+    {
+      "mesh": 46,
+      "name": "Object_50"
+    },
+    {
+      "mesh": 47,
+      "name": "Object_51"
+    },
+    {
+      "mesh": 48,
+      "name": "Object_52"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Object_0",
+      "primitives": [
+        {
+          "material": "Chrome.005",
+          "vertices": 6791
+        }
+      ]
+    },
+    {
+      "name": "Object_1",
+      "primitives": [
+        {
+          "material": "Rim.007",
+          "vertices": 15500
+        }
+      ]
+    },
+    {
+      "name": "Object_2",
+      "primitives": [
+        {
+          "material": "Details.005",
+          "vertices": 627
+        }
+      ]
+    },
+    {
+      "name": "Object_3",
+      "primitives": [
+        {
+          "material": "Rim_Blurred_Spokes.003",
+          "vertices": 720
+        }
+      ]
+    },
+    {
+      "name": "Object_4",
+      "primitives": [
+        {
+          "material": "Rim_Blurred_Solid.003",
+          "vertices": 4264
+        }
+      ]
+    },
+    {
+      "name": "Object_5",
+      "primitives": [
+        {
+          "material": "Tyre.007",
+          "vertices": 2400
+        }
+      ]
+    },
+    {
+      "name": "Object_6",
+      "primitives": [
+        {
+          "material": "Plastic.007",
+          "vertices": 6380
+        }
+      ]
+    },
+    {
+      "name": "Object_7",
+      "primitives": [
+        {
+          "material": "Carpaint.007",
+          "vertices": 15540
+        }
+      ]
+    },
+    {
+      "name": "Object_8",
+      "primitives": [
+        {
+          "material": "Mechanics.007",
+          "vertices": 3318
+        }
+      ]
+    },
+    {
+      "name": "Object_9",
+      "primitives": [
+        {
+          "material": "Grid1.005",
+          "vertices": 332
+        }
+      ]
+    },
+    {
+      "name": "Object_10",
+      "primitives": [
+        {
+          "material": "INT_Decals_glossy.005",
+          "vertices": 963
+        }
+      ]
+    },
+    {
+      "name": "Object_11",
+      "primitives": [
+        {
+          "material": "Chrome2.005",
+          "vertices": 283
+        }
+      ]
+    },
+    {
+      "name": "Object_12",
+      "primitives": [
+        {
+          "material": "Grid2.007",
+          "vertices": 29
+        }
+      ]
+    },
+    {
+      "name": "Object_13",
+      "primitives": [
+        {
+          "material": "Lights_Rear.005",
+          "vertices": 1285
+        }
+      ]
+    },
+    {
+      "name": "Object_14",
+      "primitives": [
+        {
+          "material": "Brake_Disk.003",
+          "vertices": 912
+        }
+      ]
+    },
+    {
+      "name": "Object_15",
+      "primitives": [
+        {
+          "material": "EXT_PLATE_plastic.005",
+          "vertices": 100
+        }
+      ]
+    },
+    {
+      "name": "Object_16",
+      "primitives": [
+        {
+          "material": "Brake_Caliper.003",
+          "vertices": 418
+        }
+      ]
+    },
+    {
+      "name": "Object_17",
+      "primitives": [
+        {
+          "material": "INT_Cuciture.001",
+          "vertices": 3043
+        }
+      ]
+    },
+    {
+      "name": "Object_18",
+      "primitives": [
+        {
+          "material": "INT_Alu.005",
+          "vertices": 8425
+        }
+      ]
+    },
+    {
+      "name": "Object_19",
+      "primitives": [
+        {
+          "material": "INT_Decals_alfa_NM.001",
+          "vertices": 706
+        }
+      ]
+    },
+    {
+      "name": "Object_20",
+      "primitives": [
+        {
+          "material": "INT_Skin_volante.003",
+          "vertices": 1167
+        }
+      ]
+    },
+    {
+      "name": "Object_21",
+      "primitives": [
+        {
+          "material": "INT_Cromato.005",
+          "vertices": 2901
+        }
+      ]
+    },
+    {
+      "name": "Object_22",
+      "primitives": [
+        {
+          "material": "INT_Skin.005",
+          "vertices": 16104
+        }
+      ]
+    },
+    {
+      "name": "Object_23",
+      "primitives": [
+        {
+          "material": "INT_Plastica_Grigia.005",
+          "vertices": 15771
+        }
+      ]
+    },
+    {
+      "name": "Object_24",
+      "primitives": [
+        {
+          "material": "INT_Decals_Alu_ALFA.001",
+          "vertices": 96
+        }
+      ]
+    },
+    {
+      "name": "Object_25",
+      "primitives": [
+        {
+          "material": "INT_Decals_Dials.003",
+          "vertices": 363
+        }
+      ]
+    },
+    {
+      "name": "Object_26",
+      "primitives": [
+        {
+          "material": "INT_Carpaint.005",
+          "vertices": 6029
+        }
+      ]
+    },
+    {
+      "name": "Object_27",
+      "primitives": [
+        {
+          "material": "INT_Decals_Alu.005",
+          "vertices": 2698
+        }
+      ]
+    },
+    {
+      "name": "Object_28",
+      "primitives": [
+        {
+          "material": "INT_Griglia_fine.005",
+          "vertices": 382
+        }
+      ]
+    },
+    {
+      "name": "Object_29",
+      "primitives": [
+        {
+          "material": "INT_Alcantara.005",
+          "vertices": 4932
+        }
+      ]
+    },
+    {
+      "name": "Object_30",
+      "primitives": [
+        {
+          "material": "INT_vetro.001",
+          "vertices": 412
+        }
+      ]
+    },
+    {
+      "name": "Object_31",
+      "primitives": [
+        {
+          "material": "INT_Decals_LEDS.005",
+          "vertices": 36
+        }
+      ]
+    },
+    {
+      "name": "Object_32",
+      "primitives": [
+        {
+          "material": "INT_Nero.005",
+          "vertices": 284
+        }
+      ]
+    },
+    {
+      "name": "Object_33",
+      "primitives": [
+        {
+          "material": "INT_Griglia_REF.005",
+          "vertices": 141
+        }
+      ]
+    },
+    {
+      "name": "Object_34",
+      "primitives": [
+        {
+          "material": "INT_Cintura.005",
+          "vertices": 418
+        }
+      ]
+    },
+    {
+      "name": "Object_35",
+      "primitives": [
+        {
+          "material": "INT_carpet.005",
+          "vertices": 704
+        }
+      ]
+    },
+    {
+      "name": "Object_36",
+      "primitives": [
+        {
+          "material": "INT_Plastica_Bianca.005",
+          "vertices": 179
+        }
+      ]
+    },
+    {
+      "name": "Object_37",
+      "primitives": [
+        {
+          "material": "INT_Plastica_rossa.005",
+          "vertices": 153
+        }
+      ]
+    },
+    {
+      "name": "Object_38",
+      "primitives": [
+        {
+          "material": "INT_Alu_Gold.005",
+          "vertices": 1932
+        }
+      ]
+    },
+    {
+      "name": "Object_39",
+      "primitives": [
+        {
+          "material": "INT_Guarnizioni_gomma.005",
+          "vertices": 1958
+        }
+      ]
+    },
+    {
+      "name": "Object_40",
+      "primitives": [
+        {
+          "material": "INT_Pedali.005",
+          "vertices": 204
+        }
+      ]
+    },
+    {
+      "name": "Object_41",
+      "primitives": [
+        {
+          "material": "INT_Rete.005",
+          "vertices": 30
+        }
+      ]
+    },
+    {
+      "name": "Object_42",
+      "primitives": [
+        {
+          "material": "Mirror.005",
+          "vertices": 142
+        }
+      ]
+    },
+    {
+      "name": "Object_43",
+      "primitives": [
+        {
+          "material": "INT_Vetro_Display.001",
+          "vertices": 84
+        }
+      ]
+    },
+    {
+      "name": "Object_44",
+      "primitives": [
+        {
+          "material": "Lights_Front.005",
+          "vertices": 806
+        }
+      ]
+    },
+    {
+      "name": "Object_45",
+      "primitives": [
+        {
+          "material": "EXT_Microluci.005",
+          "vertices": 80
+        }
+      ]
+    },
+    {
+      "name": "Object_46",
+      "primitives": [
+        {
+          "material": "Glass_Clear.005",
+          "vertices": 698
+        }
+      ]
+    },
+    {
+      "name": "Object_47",
+      "primitives": [
+        {
+          "material": "Glass_Windows.005",
+          "vertices": 823
+        }
+      ]
+    },
+    {
+      "name": "Object_48",
+      "primitives": [
+        {
+          "material": "DAMAGE_GLASS.003",
+          "vertices": 1289
+        }
+      ]
+    }
+  ]
+}
