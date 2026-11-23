@@ -1,7 +1,7 @@
 async(page)=>{
  page.setDefaultTimeout(4000);const checks=[],errors=[];const onError=e=>errors.push(e.message);page.on('pageerror',onError);
  await page.goto('http://localhost:4173/');await page.evaluate(()=>sessionStorage.removeItem('catalogFilters'));await page.reload();
- for(const width of [360,390,430,1280,1440,1920]){
+ for(const width of [360,390,430,768,1280,1440,1920]){
   await page.setViewportSize({width,height:900});
   for(const mode of ['site','mini']){
    const base='http://localhost:4173/'+(mode==='mini'?'app':'');
