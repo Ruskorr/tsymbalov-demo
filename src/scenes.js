@@ -25,12 +25,12 @@ export async function mountScene(host,signal){
     const transport=kind==='import'?await assembleImport(car,group,id=>loadSceneModel(id,controller.signal)):null;
     if(dead||signal?.aborted)throw new DOMException('Cancelled','AbortError');
     const meshes=blueprintMaterials(group);
-    if(transport){transport.trailer.traverse(o=>{if(o.isLineSegments)o.material.opacity=.16;if(o.isMesh){o.material.transparent=true;o.material.opacity=.13;o.material.depthWrite=false}});transport.deck.material.transparent=false;transport.deck.material.opacity=1;}
+    if(transport){transport.trailer.traverse(o=>{if(o.isLineSegments)o.material.opacity=.55;if(o.isMesh&&o.name==='transport-wall'){o.material.transparent=true;o.material.opacity=.08;o.material.depthWrite=false}});transport.deck.material.transparent=false;transport.deck.material.opacity=1;}
     const hood=car.userData.hood;
     // The underside remains visible when the original bonnet panel is raised.
     hood?.traverse(o=>{if(o.isMesh)o.material.side=T.DoubleSide});
     const wheelGroups=[],steering=[];
-    car.traverse(o=>{if(/^wheel\./.test(o.name))wheelGroups.push({object:o,base:o.quaternion.clone()});if(/^(FL|FR)$/.test(o.name))steering.push({object:o,base:o.quaternion.clone()})});
+    car.traverse(o=>{if(/^wheel[._]?\d/.test(o.name))wheelGroups.push({object:o,base:o.quaternion.clone()});if(/^(FL|FR)$/.test(o.name))steering.push({object:o,base:o.quaternion.clone()})});
     host.dataset.steeringWheels=String(steering.length);
     host.dataset.rollingWheels=String(wheelGroups.length);
     const lamps=meshes.filter(o=>/headlights|head_light|lightemissive/i.test(o.material.name));
@@ -54,15 +54,15 @@ export async function mountScene(host,signal){
     let aspect=1,manual=false,yaw=0,zoom=1,pointer=null,manualPosition,manualTarget,previousCamera;
     const target=vector(0,.8,0);
     const duration={hero:9,selection:13,import:10,classic:6}[kind];
-    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?7.4:6.6;const vertical=Math.max(kind==='classic'?4.9:4.2,span/aspect);camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
+    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?6:kind==='hero'?5:6.6;const vertical=Math.max(kind==='hero'?2.8:4.2,span/aspect);camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
     const draw=(t,{reduced})=>{
       const end=reduced?duration:t;
       group.position.set(0,0,0);group.rotation.set(0,0,0);camera.zoom=1;target.set(0,.8,0);
       camera.position.set(6,3.6,8);
       if(kind==='hero'){
-        const turn=smooth(end,2.1,5.5),drive=smooth(end,0,5.5);car.position.set(-.4*turn,0,-.65*(1-drive));car.rotation.y=-.42*turn;
-        camera.position.set(6*turn,3.1,9);const steer=-.42*smooth(end,1.95,2.65);
-        wheelGroups.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(1,0,0),drive*3)));
+        const turn=smooth(end,2.1,5.5),drive=smooth(end,0,5.5);car.position.set(-.4*turn,0,-1.25*(1-drive));car.rotation.y=-.42*turn;
+        camera.position.set(6*turn,3.1,9);target.x=-.35*turn;const steer=-.42*smooth(end,1.95,2.65);
+        wheelGroups.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(1,0,0),drive*4.4)));
         steering.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(0,1,0),steer)));
         const flash=(end>.65&&end<.88)||(end>1.25&&end<1.48);lamps.forEach(o=>o.material.emissive.setScalar(flash?8:0));halos.forEach(h=>{h.visible=flash;h.material.opacity=flash?.95:0});host.dataset.headlights=flash?'on':'off';
       }
@@ -100,3 +100,4 @@ export async function mountScene(host,signal){
     return cleanup;
   }catch(error){host.dataset.sceneError=error.message;dead=true;controller.abort();clock?.dispose();observer?.disconnect();disposeObject(scene);renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();signal?.removeEventListener('abort',abort);return ()=>{}}
 }
+

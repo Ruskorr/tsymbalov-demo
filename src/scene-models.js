@@ -34,15 +34,16 @@ export function blueprintMaterials(root) {
   const meshes=[];root.traverse(o=>{if(o.isMesh)meshes.push(o)});
   let outlines=0;
   for(const o of meshes){
-    if(!o.visible)continue;
+    if(!o.visible||!o.geometry.attributes.position)continue;
     const previous=o.material,name=previous.name||'',glass=/glass|window/i.test(name),rubber=/tyre|tire|rubber|black/i.test(name);
-    const material=new T.MeshStandardMaterial({name,color:rubber?0x111e27:glass?0x112b3e:0x253d4c,roughness:.72,metalness:.18,transparent:glass,opacity:glass?.25:1,depthWrite:!glass});
-    material.emissive.set(0x102432);material.emissiveIntensity=.12;
+    const material=new T.MeshStandardMaterial({name,color:0x030609,roughness:1,metalness:0,transparent:false,depthWrite:true,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1});
+    material.emissive.set(0x050a10);material.emissiveIntensity=.35;
     o.material=material;
-    if(outlines<85&&o.geometry.attributes.position.count<140000&&/paint|body|glass|window|chrome|Scene|Wheel/i.test(name)) {
-      const lines=new T.LineSegments(new T.EdgesGeometry(o.geometry,35),new T.LineBasicMaterial({color:0xb7cede,transparent:true,opacity:glass?.28:.48}));
+    if(o.geometry.attributes.position.count<800000) {
+      const lines=new T.LineSegments(new T.EdgesGeometry(o.geometry,42),new T.LineBasicMaterial({color:0xa7c4e3,transparent:true,opacity:.72,depthTest:true}));
       lines.name='blueprint-contours';o.add(lines);outlines++;
     }
   }
   return meshes;
 }
+

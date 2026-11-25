@@ -1,7 +1,8 @@
+import {transportBody} from './transporter.js';
 import * as T from './vendor/three.module.js';import {extractWheels} from './panel-rig.js';
 export async function assembleImport(car,group,model){
 car.scale.setScalar(.6);car.position.set(0,.12,1.6);
-const trailer=await model('trailer');trailer.scale.setScalar(.72);trailer.rotation.y=Math.PI;trailer.position.set(0,0,-.9);group.add(trailer);
+const trailer=transportBody();group.add(trailer);
 const porsche=await model('hero');porsche.scale.setScalar(.37);porsche.position.set(0,.58,-.9);group.add(porsche);
 const wheel=await model('wheel'),spinners=[];const box=new T.Box3().setFromObject(wheel),center=box.getCenter(new T.Vector3());wheel.children.forEach(o=>o.position.sub(center));
 for(const z of [.65,2.35])for(const x of [-.49,.49]){const pivot=new T.Group(),w=wheel.clone(true);w.scale.setScalar(.095);pivot.add(w);pivot.position.set(x,.23,z);group.add(pivot);spinners.push(pivot)}
