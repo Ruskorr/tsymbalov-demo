@@ -1,0 +1,27 @@
+[
+  {
+    "test": "Porsche flashes/off, wheel rig, mouse rotate/zoom/replay",
+    "pass": true
+  },
+  {
+    "test": "Separate hood opens",
+    "angle": "0.9478968861395277",
+    "pass": true
+  },
+  {
+    "test": "Three pads, hidden pause/resume, reduced motion",
+    "pass": true
+  },
+  {
+    "test": "Rapid navigation cleanup",
+    "pass": true
+  },
+  {
+    "test": "Delayed failed model retains poster and navigation",
+    "pass": true
+  },
+  {
+    "test": "Emulated mobile horizontal rotation and vertical page scroll",
+    "pass": true
+  }
+]

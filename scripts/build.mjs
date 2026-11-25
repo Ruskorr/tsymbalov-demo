@@ -17,4 +17,7 @@ await cp('assets/fonts','dist/assets/fonts',{recursive:true});
 await copyFile('data/company.json','dist/data/company.json');await cp('assets/company','dist/assets/company',{recursive:true});
 
 await mkdir('dist/assets/scenes',{recursive:true});
-for(const file of (await import('node:fs/promises')).readdir? await (await import('node:fs/promises')).readdir('assets/scenes'):[])if(/\.(gz|json|webp|html)$/.test(file))await copyFile('assets/scenes/'+file,'dist/assets/scenes/'+file);
+// Former scene models stay in source storage, but are not shipping resources.
+const sceneFiles=['hero','selection','import','classic','trailer','wheel'].map(id=>id+'-model.glb.gz')
+  .concat(['hero','selection','import','classic'].map(id=>id+'-preview.webp'));
+for(const file of sceneFiles)await copyFile('assets/scenes/'+file,'dist/assets/scenes/'+file);

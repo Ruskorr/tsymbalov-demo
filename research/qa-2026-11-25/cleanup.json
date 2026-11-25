@@ -1,0 +1,1135 @@
+{
+  "beforeBytes": 554614182.0,
+  "afterBytes": 478758818.0,
+  "deletedBytes": 75855364.0,
+  "files": [
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-000.png",
+      "bytes": 240913
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-001.png",
+      "bytes": 240976
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-002.png",
+      "bytes": 247410
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-003.png",
+      "bytes": 259776
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-004.png",
+      "bytes": 271907
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-005.png",
+      "bytes": 279241
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-006.png",
+      "bytes": 286534
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-007.png",
+      "bytes": 290713
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-008.png",
+      "bytes": 294995
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-009.png",
+      "bytes": 296070
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-010.png",
+      "bytes": 295891
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\classic-011.png",
+      "bytes": 295905
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-000.png",
+      "bytes": 247039
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-001.png",
+      "bytes": 281619
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-002.png",
+      "bytes": 289379
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-003.png",
+      "bytes": 292893
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-004.png",
+      "bytes": 311895
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-005.png",
+      "bytes": 308261
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-006.png",
+      "bytes": 308261
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-007.png",
+      "bytes": 322920
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-008.png",
+      "bytes": 307584
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-009.png",
+      "bytes": 307584
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-010.png",
+      "bytes": 317141
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-011.png",
+      "bytes": 298928
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-012.png",
+      "bytes": 298941
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-013.png",
+      "bytes": 306352
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-014.png",
+      "bytes": 299178
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-015.png",
+      "bytes": 299178
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-016.png",
+      "bytes": 300115
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-017.png",
+      "bytes": 293130
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-018.png",
+      "bytes": 293120
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-019.png",
+      "bytes": 293130
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-020.png",
+      "bytes": 293130
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\detailing-021.png",
+      "bytes": 278268
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-000.png",
+      "bytes": 200991
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-001.png",
+      "bytes": 201655
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-002.png",
+      "bytes": 201180
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-003.png",
+      "bytes": 200830
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-004.png",
+      "bytes": 201888
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-005.png",
+      "bytes": 205349
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-006.png",
+      "bytes": 206715
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-007.png",
+      "bytes": 209516
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-008.png",
+      "bytes": 213101
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-009.png",
+      "bytes": 212100
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-010.png",
+      "bytes": 210513
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-011.png",
+      "bytes": 208905
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-012.png",
+      "bytes": 208905
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-013.png",
+      "bytes": 208903
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-014.png",
+      "bytes": 208905
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-015.png",
+      "bytes": 208905
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-016.png",
+      "bytes": 208903
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\hero-017.png",
+      "bytes": 208903
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-000.png",
+      "bytes": 375503
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-001.png",
+      "bytes": 375236
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-002.png",
+      "bytes": 375658
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-003.png",
+      "bytes": 375631
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-004.png",
+      "bytes": 374968
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-005.png",
+      "bytes": 376072
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-006.png",
+      "bytes": 377832
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-007.png",
+      "bytes": 379898
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-008.png",
+      "bytes": 382426
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-009.png",
+      "bytes": 383798
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-010.png",
+      "bytes": 385943
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-011.png",
+      "bytes": 386708
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-012.png",
+      "bytes": 387625
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-013.png",
+      "bytes": 387575
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-014.png",
+      "bytes": 387621
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-015.png",
+      "bytes": 387576
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-016.png",
+      "bytes": 387580
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-017.png",
+      "bytes": 387594
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-018.png",
+      "bytes": 387635
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\import-019.png",
+      "bytes": 387598
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-000.png",
+      "bytes": 245462
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-001.png",
+      "bytes": 267755
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-002.png",
+      "bytes": 269775
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-003.png",
+      "bytes": 264649
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-004.png",
+      "bytes": 262215
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-005.png",
+      "bytes": 266198
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-006.png",
+      "bytes": 271810
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-007.png",
+      "bytes": 272159
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-008.png",
+      "bytes": 273907
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-009.png",
+      "bytes": 272175
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-010.png",
+      "bytes": 272471
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-011.png",
+      "bytes": 269808
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-012.png",
+      "bytes": 270498
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-013.png",
+      "bytes": 268662
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-014.png",
+      "bytes": 264232
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-015.png",
+      "bytes": 268128
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-016.png",
+      "bytes": 269274
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-017.png",
+      "bytes": 268193
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-018.png",
+      "bytes": 264883
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-019.png",
+      "bytes": 272792
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-020.png",
+      "bytes": 273436
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-021.png",
+      "bytes": 275208
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-022.png",
+      "bytes": 272573
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-023.png",
+      "bytes": 272718
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-024.png",
+      "bytes": 271896
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-025.png",
+      "bytes": 267974
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-026.png",
+      "bytes": 269424
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-027.png",
+      "bytes": 266837
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-028.png",
+      "bytes": 254365
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-029.png",
+      "bytes": 261986
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-030.png",
+      "bytes": 265430
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-031.png",
+      "bytes": 263855
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-032.png",
+      "bytes": 263758
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-033.png",
+      "bytes": 265280
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-034.png",
+      "bytes": 270920
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-035.png",
+      "bytes": 270931
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-036.png",
+      "bytes": 271336
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-037.png",
+      "bytes": 267448
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-038.png",
+      "bytes": 265777
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-039.png",
+      "bytes": 262258
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-040.png",
+      "bytes": 265177
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-041.png",
+      "bytes": 266187
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-042.png",
+      "bytes": 267497
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-043.png",
+      "bytes": 264498
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-044.png",
+      "bytes": 267287
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-045.png",
+      "bytes": 269176
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-046.png",
+      "bytes": 267718
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-047.png",
+      "bytes": 269222
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-048.png",
+      "bytes": 272346
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-049.png",
+      "bytes": 273631
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-050.png",
+      "bytes": 270451
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-051.png",
+      "bytes": 269497
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-052.png",
+      "bytes": 269957
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-053.png",
+      "bytes": 265143
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-054.png",
+      "bytes": 262843
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-055.png",
+      "bytes": 267015
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-056.png",
+      "bytes": 263483
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-057.png",
+      "bytes": 255154
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-058.png",
+      "bytes": 253947
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-059.png",
+      "bytes": 265424
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-060.png",
+      "bytes": 267935
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-061.png",
+      "bytes": 269499
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-062.png",
+      "bytes": 272750
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-063.png",
+      "bytes": 272762
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-064.png",
+      "bytes": 272438
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-065.png",
+      "bytes": 274287
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-066.png",
+      "bytes": 272145
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-067.png",
+      "bytes": 269897
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-068.png",
+      "bytes": 266266
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-069.png",
+      "bytes": 266851
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-070.png",
+      "bytes": 267779
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\parts-071.png",
+      "bytes": 264444
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-000.png",
+      "bytes": 152250
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-001.png",
+      "bytes": 146443
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-002.png",
+      "bytes": 149899
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-003.png",
+      "bytes": 151152
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-004.png",
+      "bytes": 151944
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-005.png",
+      "bytes": 153041
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-006.png",
+      "bytes": 154851
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-007.png",
+      "bytes": 156114
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-008.png",
+      "bytes": 142159
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-009.png",
+      "bytes": 143755
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-010.png",
+      "bytes": 144784
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-011.png",
+      "bytes": 145494
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-012.png",
+      "bytes": 146666
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-013.png",
+      "bytes": 147663
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-014.png",
+      "bytes": 148813
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-015.png",
+      "bytes": 150308
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-016.png",
+      "bytes": 150308
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-017.png",
+      "bytes": 147202
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-018.png",
+      "bytes": 148396
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-019.png",
+      "bytes": 150196
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-020.png",
+      "bytes": 150196
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-021.png",
+      "bytes": 150196
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-022.png",
+      "bytes": 150196
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-023.png",
+      "bytes": 150196
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-024.png",
+      "bytes": 151984
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-025.png",
+      "bytes": 172093
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-026.png",
+      "bytes": 161578
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\sale-027.png",
+      "bytes": 152250
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-000.png",
+      "bytes": 274402
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-001.png",
+      "bytes": 275841
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-002.png",
+      "bytes": 275837
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-003.png",
+      "bytes": 275740
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-004.png",
+      "bytes": 276236
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-005.png",
+      "bytes": 273875
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-006.png",
+      "bytes": 261481
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-007.png",
+      "bytes": 261464
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-008.png",
+      "bytes": 261346
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-009.png",
+      "bytes": 261331
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-010.png",
+      "bytes": 261347
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-011.png",
+      "bytes": 273430
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-012.png",
+      "bytes": 285832
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-013.png",
+      "bytes": 288934
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-014.png",
+      "bytes": 300928
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-015.png",
+      "bytes": 316841
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-016.png",
+      "bytes": 323515
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-017.png",
+      "bytes": 323498
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-018.png",
+      "bytes": 323500
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-019.png",
+      "bytes": 322008
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-020.png",
+      "bytes": 314244
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-021.png",
+      "bytes": 297600
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-022.png",
+      "bytes": 282442
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-023.png",
+      "bytes": 273518
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-024.png",
+      "bytes": 273491
+    },
+    {
+      "path": "research\\qa-2026-11-25\\frames\\selection-025.png",
+      "bytes": 273504
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-1440-about.png",
+      "bytes": 981355
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-1440-service-classic.png",
+      "bytes": 469295
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-1440-service-detailing.png",
+      "bytes": 430800
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-1440-service-import.png",
+      "bytes": 607292
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-1440-service-parts.png",
+      "bytes": 419865
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-1440-service-sale.png",
+      "bytes": 339509
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-1440-service-selection.png",
+      "bytes": 437191
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-360-about.png",
+      "bytes": 455710
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-360-service-classic.png",
+      "bytes": 256827
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-360-service-detailing.png",
+      "bytes": 233083
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-360-service-import.png",
+      "bytes": 285486
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-360-service-parts.png",
+      "bytes": 228188
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-360-service-sale.png",
+      "bytes": 225115
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-360-service-selection.png",
+      "bytes": 234694
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-390-service-classic.png",
+      "bytes": 261184
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-390-service-detailing.png",
+      "bytes": 237117
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-390-service-import.png",
+      "bytes": 285350
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-390-service-parts.png",
+      "bytes": 231101
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-390-service-selection.png",
+      "bytes": 231977
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-430-about.png",
+      "bytes": 494650
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-430-service-classic.png",
+      "bytes": 264134
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-430-service-detailing.png",
+      "bytes": 250484
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-430-service-import.png",
+      "bytes": 296874
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-430-service-parts.png",
+      "bytes": 242833
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-430-service-sale.png",
+      "bytes": 218842
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-430-service-selection.png",
+      "bytes": 241814
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-768-about.png",
+      "bytes": 568563
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-768-service-classic.png",
+      "bytes": 343232
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-768-service-detailing.png",
+      "bytes": 286734
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-768-service-import.png",
+      "bytes": 391679
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-768-service-parts.png",
+      "bytes": 326280
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-768-service-sale.png",
+      "bytes": 258626
+    },
+    {
+      "path": "research\\qa-2026-11-25\\app-768-service-selection.png",
+      "bytes": 294329
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-1440-about.png",
+      "bytes": 1110828
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-1440-service-classic.png",
+      "bytes": 384723
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-1440-service-detailing.png",
+      "bytes": 359335
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-1440-service-import.png",
+      "bytes": 536483
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-1440-service-parts.png",
+      "bytes": 328349
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-1440-service-sale.png",
+      "bytes": 258669
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-1440-service-selection.png",
+      "bytes": 368531
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-360-about.png",
+      "bytes": 447081
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-360-home.png",
+      "bytes": 720026
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-360-service-classic.png",
+      "bytes": 166876
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-360-service-detailing.png",
+      "bytes": 143305
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-360-service-import.png",
+      "bytes": 197931
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-360-service-parts.png",
+      "bytes": 137195
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-360-service-sale.png",
+      "bytes": 141502
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-360-service-selection.png",
+      "bytes": 143566
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-390-about.png",
+      "bytes": 458901
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-390-service-classic.png",
+      "bytes": 176418
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-390-service-detailing.png",
+      "bytes": 151242
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-390-service-import.png",
+      "bytes": 204300
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-390-service-parts.png",
+      "bytes": 144768
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-390-service-sale.png",
+      "bytes": 135540
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-390-service-selection.png",
+      "bytes": 144087
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-430-about.png",
+      "bytes": 486797
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-430-home.png",
+      "bytes": 830492
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-430-service-classic.png",
+      "bytes": 179085
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-430-service-detailing.png",
+      "bytes": 160590
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-430-service-import.png",
+      "bytes": 216019
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-430-service-parts.png",
+      "bytes": 156208
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-430-service-sale.png",
+      "bytes": 143568
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-430-service-selection.png",
+      "bytes": 155540
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-768-about.png",
+      "bytes": 645507
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-768-home.png",
+      "bytes": 1131491
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-768-service-classic.png",
+      "bytes": 270436
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-768-service-detailing.png",
+      "bytes": 197589
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-768-service-import.png",
+      "bytes": 308581
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-768-service-parts.png",
+      "bytes": 243308
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-768-service-sale.png",
+      "bytes": 174277
+    },
+    {
+      "path": "research\\qa-2026-11-25\\site-768-service-selection.png",
+      "bytes": 207064
+    },
+    {
+      "path": "research\\update-2026-11-25\\finalize-integration.mjs",
+      "bytes": 525
+    },
+    {
+      "path": "research\\update-2026-11-25\\integrate.mjs",
+      "bytes": 3053
+    },
+    {
+      "path": "research\\update-2026-11-25\\modify-import.mjs",
+      "bytes": 483
+    },
+    {
+      "path": "research\\update-2026-11-25\\refine.mjs",
+      "bytes": 666
+    },
+    {
+      "path": "research\\update-2026-11-25\\runtime-audit.txt",
+      "bytes": 5721
+    }
+  ],
+  "omittedReproducibleDist": [
+    {
+      "path": "dist/assets/scenes/sale-model.glb.gz",
+      "bytes": 10118719
+    },
+    {
+      "path": "dist/assets/scenes/detailing-model.glb.gz",
+      "bytes": 9200888
+    },
+    {
+      "path": "dist/assets/scenes/parts-model.glb.gz",
+      "bytes": 3499407
+    },
+    {
+      "path": "dist/assets/scenes/damper-model.glb.gz",
+      "bytes": 438134
+    },
+    {
+      "path": "dist/assets/scenes/sale-preview.webp",
+      "bytes": 16918
+    },
+    {
+      "path": "dist/assets/scenes/detailing-preview.webp",
+      "bytes": 19414
+    },
+    {
+      "path": "dist/assets/scenes/parts-preview.webp",
+      "bytes": 16430
+    }
+  ],
+  "distBytesRemoved": 23309910.0,
+  "transferredToDBytes": 0
+}

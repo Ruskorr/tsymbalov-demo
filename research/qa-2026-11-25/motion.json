@@ -1,0 +1,103 @@
+{
+  "results": [
+    {
+      "kind": "hero",
+      "cycles": 3,
+      "frames": 18,
+      "phases": [
+        null
+      ],
+      "headlights": [
+        "off",
+        "on"
+      ],
+      "cameraPositions": 109,
+      "hiddenPaused": true
+    },
+    {
+      "kind": "selection",
+      "cycles": 3,
+      "frames": 26,
+      "phases": [
+        "scan",
+        "fender",
+        "rear-door",
+        "hood-opening",
+        "engine",
+        "closing",
+        "rest"
+      ],
+      "headlights": [
+        null
+      ],
+      "cameraPositions": 161,
+      "hiddenPaused": true
+    },
+    {
+      "kind": "import",
+      "cycles": 3,
+      "frames": 20,
+      "phases": [
+        null
+      ],
+      "headlights": [
+        null
+      ],
+      "cameraPositions": 1,
+      "hiddenPaused": true
+    },
+    {
+      "kind": "classic",
+      "cycles": 3,
+      "frames": 12,
+      "phases": [
+        null
+      ],
+      "headlights": [
+        null
+      ],
+      "cameraPositions": 1,
+      "hiddenPaused": true
+    },
+    {
+      "kind": "sale",
+      "cycles": 3,
+      "frames": 28,
+      "phases": [
+        null
+      ],
+      "headlights": [
+        null
+      ],
+      "cameraPositions": 1,
+      "hiddenPaused": true
+    },
+    {
+      "kind": "detailing",
+      "cycles": 3,
+      "frames": 22,
+      "phases": [
+        null
+      ],
+      "headlights": [
+        null
+      ],
+      "cameraPositions": 1,
+      "hiddenPaused": true
+    },
+    {
+      "kind": "parts",
+      "cycles": 3,
+      "frames": 72,
+      "phases": [
+        null
+      ],
+      "headlights": [
+        null
+      ],
+      "cameraPositions": 1,
+      "hiddenPaused": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,14 @@
+{
+  "footer": {
+    "footerBottom": 744.015625,
+    "navTop": 784,
+    "overflow": false
+  },
+  "startStop": "STOP stopped this project; START started; second START reused server",
+  "http": [
+    "localhost / 200",
+    "localhost /app 200",
+    "192.168.0.13 / 200",
+    "192.168.0.13 /app 200"
+  ]
+}

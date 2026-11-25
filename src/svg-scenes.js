@@ -1,0 +1,30 @@
+import {sceneClock} from './scene-clock.js';
+import {detailingSVG,partsSVG,coveredCarSVG} from './illustrations.js';
+const clamp = (x,a=0,b=1) => Math.max(a,Math.min(b,x));
+const smooth = x => {x=clamp(x);return x*x*(3-2*x)};
+export function mountSVGScene(host,signal) {
+  const kind=host.dataset.scene;
+  const layer=document.createElement('div');layer.className='vector-scene vector-'+kind;
+  host.append(layer);
+  let draw,duration,loop=true;
+  if(kind==='detailing') {
+    layer.innerHTML=detailingSVG();duration=11;
+    const groups=[...layer.querySelectorAll('[data-drawing]')];
+    const lines=[...layer.querySelectorAll('path,circle')];lines.forEach(p=>{p.setAttribute('pathLength','1');p.style.strokeDasharray='1'});
+    draw=(t,{reduced})=>{const progress=reduced?1:clamp(t/2);lines.forEach(p=>p.style.strokeDashoffset=String(1-progress));groups.forEach((g,i)=>{const active=!reduced&&t>=2+i*1.5&&t<3.5+i*1.5;g.classList.toggle('lit',active);g.style.fillOpacity=String(progress*.7);g.style.opacity=String(reduced?1:1-smooth((t-10.3)/.7))});};
+  } else if(kind==='parts') {
+    layer.innerHTML=partsSVG();duration=36;
+    const items=[...layer.querySelectorAll('[data-part]')];
+    draw=(t,{reduced,elapsed})=>{const time=reduced?0:elapsed;items.forEach((g,i)=>{const a=time*Math.PI*2/36+i*Math.PI*2/5+.035*Math.sin(time*.32+i),x=265*Math.cos(a),y=145*Math.sin(a),tilt=-.38;const px=400+x*Math.cos(tilt)-y*Math.sin(tilt),py=270+x*Math.sin(tilt)+y*Math.cos(tilt);const phase=((a/(Math.PI*2))%1+1)%1;const fade=reduced?1:Math.min(smooth(phase/.045),smooth((1-phase)/.045));g.setAttribute('transform',`translate(${px} ${py}) scale(${.85+.04*Math.sin(a)})`);g.style.opacity=String(fade);});};
+  } else {
+    duration=14;
+    const messages=[['Здравствуйте! Можно завтра посмотреть автомобиль?','12:00','client'],['Да, приезжайте к 12:00. Подготовим автомобиль к осмотру.','12:01','salon'],['Отлично, буду!','12:02','client']];
+    layer.innerHTML=`<div class="covered-art">${coveredCarSVG()}</div><div class="scene-conversation" aria-label="Пример диалога о просмотре автомобиля">${messages.map(([text,time,side])=>`<div class="chat-message ${side}"><div class="message-reserve" aria-hidden="true">${text}</div><div class="message-typed"></div><div class="message-meta"><time>${time}</time><svg viewBox="0 0 26 14" aria-label="Прочитано"><path d="m1 7 4 4L16 1M11 8l3 3L25 1"/></svg></div></div>`).join('')}</div>`;
+    const starts=[.6,4.1,8.1],ends=[3.2,7.5,9.2],boxes=[...layer.querySelectorAll('.chat-message')];
+    draw=(t,{reduced})=>{const fade=reduced?1:t<12?1:1-smooth((t-12)/1.2);boxes.forEach((b,i)=>{const progress=reduced?1:clamp((t-starts[i])/(ends[i]-starts[i]));b.style.opacity=String((t<starts[i]&&!reduced?0:1)*fade);b.style.transform=`translateY(${(1-smooth(progress*4))*6}px)`;b.querySelector('.message-typed').textContent=messages[i][0].slice(0,Math.floor(messages[i][0].length*progress));b.querySelector('.message-meta').style.opacity=progress>=1?'1':'0';});};
+  }
+  const clock=sceneClock(host,{duration,loop,draw,signal});
+  const click=()=>clock.replay();layer.addEventListener('click',click);
+  host.classList.add('scene-ready');
+  return ()=>{clock.dispose();layer.remove();host.classList.remove('scene-ready')};
+}

@@ -5,7 +5,7 @@
   "legal": "ИП Цымбалов Николай Олегович",
   "inn": "773012993289",
   "ogrnip": "323774600067415",
-  "email": null,
+  "email": "mailto@tsymbalovauto.ru",
   "youtube": {
     "name": "Цымбалов Авто",
     "subscribers": "13,4 тыс.",
@@ -99,5 +99,9 @@
     "https://tsymbalov-auto.ru/",
     "https://yandex.com/maps/org/tsymbalov_avto/232331194644/reviews/",
     "https://www.youtube.com/channel/UCln35uRK2Q6qqv3xKZH_EQg/videos"
-  ]
+  ],
+  "emailConfirmation": {
+    "date": "2026-11-25",
+    "source": "Explicit project owner instruction in Codex"
+  }
 }
