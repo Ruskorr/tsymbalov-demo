@@ -1,0 +1,1405 @@
+{
+  "checks": [
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "159.609px 159.609px"
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "159.609px 159.609px"
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "159.609px 159.609px"
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/app"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "159.609px 159.609px"
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 360,
+      "mode": "app",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "173.406px 173.406px"
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "173.406px 173.406px"
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "173.406px 173.406px"
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/app"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "173.406px 173.406px"
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 390,
+      "mode": "app",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "222.188px 222.188px 222.188px"
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "222.188px 222.188px 222.188px"
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "222.188px 222.188px 222.188px"
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/app"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "222.188px 222.188px 222.188px"
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 768,
+      "mode": "app",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "300.688px 300.703px 300.688px"
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "300.688px 300.688px 300.688px"
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "300.688px 300.703px 300.688px"
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/app"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "300.688px 300.688px 300.688px"
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1024,
+      "mode": "app",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "316.203px 316.203px 316.203px 316.203px"
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": "316.203px 316.203px 316.203px 316.203px"
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": false,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "site",
+      "route": "home",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "catalog",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "316.203px 316.203px 316.203px 316.203px"
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "services",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "about",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "footer-links",
+      "links": [
+        {
+          "text": "",
+          "href": "http://localhost:4173/app"
+        },
+        {
+          "text": "+7 929 928-89-92",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "mailto@tsymbalovauto.ru",
+          "href": "mailto:mailto@tsymbalovauto.ru"
+        },
+        {
+          "text": " Написать",
+          "href": "https://t.me/tsymbalov_manager?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F."
+        },
+        {
+          "text": " Позвонить",
+          "href": "tel:+79299288992"
+        },
+        {
+          "text": "Москва, Автозаводская улица, 18, ТРЦ Ривьера, −2 этаж, R20",
+          "href": "https://yandex.com/maps/org/tsymbalov_avto/232331194644/"
+        },
+        {
+          "text": "Построить маршрут ",
+          "href": "https://yandex.com/maps/?rtext=~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2018&rtt=auto"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "favorites",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": "316.203px 316.203px 316.203px 316.203px"
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "service/selection",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "service/import",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "service/sale",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "service/classic",
+      "overflow": false,
+      "broken": [],
+      "canvas": 1,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "service/detailing",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    },
+    {
+      "width": 1440,
+      "mode": "app",
+      "route": "service/parts",
+      "overflow": false,
+      "broken": [],
+      "canvas": 0,
+      "footer": true,
+      "columns": null
+    }
+  ],
+  "errors": []
+}

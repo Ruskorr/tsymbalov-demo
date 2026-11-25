@@ -21,3 +21,5 @@ await mkdir('dist/assets/scenes',{recursive:true});
 const sceneFiles=['hero','selection','import','classic','trailer','wheel'].map(id=>id+'-model.glb.gz')
   .concat(['hero','selection','import','classic'].map(id=>id+'-preview.webp'));
 for(const file of sceneFiles)await copyFile('assets/scenes/'+file,'dist/assets/scenes/'+file);
+
+await cp('assets/scene-layers','dist/assets/scene-layers',{recursive:true});

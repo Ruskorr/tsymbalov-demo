@@ -51,17 +51,17 @@ export async function mountScene(host,signal){
       float engine=smoothstep(.65,1.2,inspectionWorld.z)*smoothstep(.65,.95,inspectionWorld.y);
       totalEmissiveRadiance+=vec3(.18,.42,.65)*(band*.8+area*.6+engine*inspectionHood*.55);`);
     };}
-    let aspect=1,manual=false,yaw=0,zoom=1,pointer=null,manualPosition,manualTarget,previousCamera;
+    let aspect=1,manual=false,yaw=0,zoom=1,pointer=null,manualPosition,manualTarget,previousCamera,previousZoom;
     const target=vector(0,.8,0);
     const duration={hero:9,selection:13,import:10,classic:6}[kind];
-    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?6:kind==='hero'?5:6.6;const vertical=Math.max(kind==='hero'?2.8:4.2,span/aspect);camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
+    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?5.6:kind==='hero'?4.2:6.6;const vertical=Math.max(kind==='hero'?2.5:4.2,span/aspect);camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
     const draw=(t,{reduced})=>{
       const end=reduced?duration:t;
       group.position.set(0,0,0);group.rotation.set(0,0,0);camera.zoom=1;target.set(0,.8,0);
       camera.position.set(6,3.6,8);
       if(kind==='hero'){
-        const turn=smooth(end,2.1,5.5),drive=smooth(end,0,5.5);car.position.set(-.4*turn,0,-1.25*(1-drive));car.rotation.y=-.42*turn;
-        camera.position.set(6*turn,3.1,9);target.x=-.35*turn;const steer=-.42*smooth(end,1.95,2.65);
+        const turn=smooth(end,2.1,5.5),drive=smooth(end,0,5.5);car.position.set(-.4*turn,0,-1.25*(1-drive));car.rotation.y=-.13*turn;
+        camera.position.set(4.6,3.1,9);target.x=-.35*turn;const steer=-.2*smooth(end,1.95,2.65);
         wheelGroups.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(1,0,0),drive*4.4)));
         steering.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(0,1,0),steer)));
         const flash=(end>.65&&end<.88)||(end>1.25&&end<1.48);lamps.forEach(o=>o.material.emissive.setScalar(flash?8:0));halos.forEach(h=>{h.visible=flash;h.material.opacity=flash?.95:0});host.dataset.headlights=flash?'on':'off';
@@ -80,11 +80,11 @@ export async function mountScene(host,signal){
       }
       if(kind==='classic'){
         const level=smooth(end,.6,4.8);ambient.intensity=.14+level*1.05;key.intensity=.15+level*1.7;rim.intensity=.1+level*.6;parkLight(level);
-        camera.position.set(6,3.2,8);target.set(0,1,0); // Deliberately fixed for the whole scenario and all pointer gestures.
+        camera.position.set(6,3.2,8);target.set(0,1,0);camera.zoom=1.08+.08*smooth(end,0,6); // Fixed viewing direction; a gentle optical approach keeps the parking context.
       }
       if(manual&&kind!=='classic'){camera.position.copy(manualPosition).sub(manualTarget).applyAxisAngle(vector(0,1,0),yaw).add(manualTarget);target.copy(manualTarget);camera.zoom=zoom}
       if(previousCamera&&t<.45&&!reduced)camera.position.lerp(previousCamera,1-smooth(t,0,.45));
-      camera.updateProjectionMatrix();camera.lookAt(target);renderer.render(scene,camera);host.classList.add('scene-ready');
+      if(previousZoom!==undefined&&t<.8&&!reduced)camera.zoom=T.MathUtils.lerp(previousZoom,camera.zoom,smooth(t,0,.8));camera.updateProjectionMatrix();camera.lookAt(target);renderer.render(scene,camera);host.classList.add('scene-ready');
       host.dataset.camera=camera.position.toArray().map(n=>n.toFixed(3)).join(',');
     };
     clock=sceneClock(host,{duration,draw,signal:controller.signal});
@@ -95,9 +95,11 @@ export async function mountScene(host,signal){
     canvas.onpointermove=e=>{if(pointer?.id!==e.pointerId)return;const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y;if(Math.abs(dy)>8)pointer.moved=true;if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){pointer.moved=true;if(kind!=='classic'){freeze();yaw=T.MathUtils.clamp(yaw+(e.clientX-pointer.last)*.004,-.45,.45);clock.wake()}}pointer.last=e.clientX};
     canvas.onpointerup=e=>{if(pointer?.id===e.pointerId&&!pointer.moved)clock.replay();pointer=null};canvas.onpointercancel=()=>pointer=null;
     canvas.addEventListener('wheel',e=>{if(kind==='classic'||matchMedia('(pointer:coarse)').matches)return;e.preventDefault();freeze();zoom=T.MathUtils.clamp(zoom-e.deltaY*.0005,.9,1.12);clock.wake()},{passive:false});
-    const reset=()=>{previousCamera=kind==='classic'?null:camera.position.clone();manual=false;yaw=0;zoom=1};host.addEventListener('scene-reset',reset);
+    const reset=()=>{previousZoom=camera.zoom;previousCamera=kind==='classic'?null:camera.position.clone();manual=false;yaw=0;zoom=1};host.addEventListener('scene-reset',reset);
     cleanup=()=>{if(dead)return;dead=true;controller.abort();clock?.dispose();observer?.disconnect();host.removeEventListener('scene-reset',reset);signal?.removeEventListener('abort',abort);disposeObject(scene);renderer.dispose();renderer.forceContextLoss();canvas.remove();host.classList.remove('scene-ready')};
     return cleanup;
   }catch(error){host.dataset.sceneError=error.message;dead=true;controller.abort();clock?.dispose();observer?.disconnect();disposeObject(scene);renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();signal?.removeEventListener('abort',abort);return ()=>{}}
 }
+
+
 

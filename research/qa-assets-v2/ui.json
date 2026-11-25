@@ -1,0 +1,45 @@
+{
+  "results": [
+    {
+      "name": "search",
+      "result": "make/model search",
+      "pass": true
+    },
+    {
+      "name": "brand/model dependency",
+      "result": {
+        "models": 8
+      },
+      "pass": true
+    },
+    {
+      "name": "combined status/category/range filters",
+      "result": "2 transit offers, one after 2020",
+      "pass": true
+    },
+    {
+      "name": "sorting",
+      "result": 30,
+      "pass": true
+    },
+    {
+      "name": "favorites persistence and empty filters",
+      "result": "passed both empty states",
+      "pass": true
+    },
+    {
+      "name": "all vehicle routes, gallery and request context",
+      "result": 30,
+      "pass": true
+    },
+    {
+      "name": "catalog return retains DOM, filter and scroll",
+      "result": {
+        "scroll": 600,
+        "cards": 8
+      },
+      "pass": true
+    }
+  ],
+  "errors": []
+}

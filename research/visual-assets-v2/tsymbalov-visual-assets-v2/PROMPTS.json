@@ -1,0 +1,44 @@
+{
+  "mode": "built-in image generation",
+  "style": "Premium automotive CAD / blueprint illustration for a nearly black navy dealership website. Delicate crisp pale steel-blue contour lines (#a7c4e3), dense enough to describe real product detail but not a triangular wireframe. Nearly black charcoal-navy surfaces (#0b1420), very restrained cool edge highlights and dark tonal shading for volume, no bright filled metal. Professional dimensional industrial illustration, NOT a cartoon, NOT a simplified flat SVG icon, NOT a photo. Correct proportions, distinguishable real parts, hidden rear edges occluded. Transparent background with no floor, no large glow, no pedestal, no border, no letters, no logos, no brand, no labels. Whole object comfortably inside canvas with ~8 percent padding. Asset must remain readable at 180–350 CSS pixels. Consistent perspective and line weight.",
+  "subjects": [
+    [
+      "detail-polisher",
+      "ONE dual-action automotive polishing machine, top-down slightly oblique view (about 15 degrees off top-down) so thickness is visible. Horizontal composition: big circular polishing backing plate on left, realistic compact gearbox, ergonomic long motor body extending to right, textured grip, ventilation slots, a short neatly curved power cable exiting right. One machine, not a grinder collection. Delicate contour detail shows layered circular backing plate and foam thickness."
+    ],
+    [
+      "detail-pads",
+      "Exactly THREE separate automotive foam polishing pads, arranged in a horizontal row with generous clear gaps and no overlap, one group image. Same diameter, seen from almost top-down (15 degrees off top-down), each with visibly thick cylindrical foam sides and bevelled edge. Left: smooth flat porous foam working face. Center: softly dimpled/waffle foam working face. Right: fine short-fiber finishing pad working face. Clear industrial detailing, distinguish these from wheels or coins. No mounting machine, no text. Three pads only."
+    ],
+    [
+      "detail-sprayer",
+      "ONE professional unbranded car detailing trigger spray bottle, upright portrait composition, view from almost directly above as if laid flat in a flat-lay (15 degrees off top-down), trigger and nozzle readable at top pointing left, sculpted neck, cylindrical bottle with rounded shoulder, visible depth and seams. Blank body with no label panel or text. Handle and trigger separated clearly. Restrained line detail."
+    ],
+    [
+      "detail-microfiber",
+      "ONE folded automotive microfiber towel, neatly folded twice to a thick rectangular stack with softly rounded irregular edges; viewed nearly from above, 15 degrees off top-down, gentle perspective revealing layered lower/right edges. Fine fuzzy microfiber pile suggested by selective short contour strokes and delicate edge texture, not dense visual noise. A soft shallow fabric crease and one slightly lifted folded corner, natural cloth tension. Clearly cloth, NOT a hard rectangle, not paper, not a window, no embroidered branding. Wide landscape object."
+    ],
+    [
+      "part-wheel",
+      "ONE assembled automotive wheel with tire and a five double-spoke alloy rim inspired by premium European sports sedans. Nearly frontal three-quarter angle only 12 degrees, tire sidewall and tread depth visible on right. Realistic spokes, hub with five lug holes, neutral center cap, no BMW or other logo, no tire lettering. Silvery-blue linework on almost black surfaces, tread and rim barrel depth."
+    ],
+    [
+      "part-brake",
+      "ONE automotive ventilated brake rotor with attached substantial caliper as a single coherent assembly. Front three-quarter view with a slight angle, circular rotor on left and caliper wrapping its right edge. Correct depth: central mounting hat with large center hole and five bolt holes, drilled friction ring, ventilation gap with internal vanes, caliper body with visible bridge and brake pad edges. Selective fine detail, realistic proportional assembly, no hoses sprawling away, no logos."
+    ],
+    [
+      "part-piston",
+      "ONE realistic engine piston attached to ONE connecting rod. Diagonal composition, cylindrical piston at upper right and connecting rod big-end ring at lower left. Three-quarter view. Clearly visible piston crown, 3 piston-ring grooves, skirt and wrist-pin geometry; connecting rod shaft has recessed I-section and realistic thick circular big end with cap and two bolts. Clean precise object geometry, no engine block, no text."
+    ],
+    [
+      "part-battery",
+      "ONE unbranded automotive starter battery in front three-quarter view, showing front, right side and top. Recognizable rectangular molded case, stepped top lid, folded carry handle, exactly two separated cylindrical terminals at opposite top corners. Crisp molded seams and shallow ribs. STRICTLY no brand, no VARTA, no logos, no printed labels, no text and no sticker rectangles. Dark charcoal surfaces with restrained pale blue contour details, neutral product geometry."
+    ],
+    [
+      "part-spring",
+      "ONE isolated automotive suspension coil spring, no shock absorber, no strut, no mount. Slightly leaning diagonal from lower left to upper right, readable three-quarter view, six to seven smooth substantial helical turns and neatly flattened end turns. Clearly round thick wire cross-section and believable gaps between coils, occlusion of hidden segments. Dimensional CAD contour drawing, not a simple zigzag or flat spiral."
+    ]
+  ],
+  "cover": "Edit the supplied covered-car asset. Preserve its realistic car silhouette, viewpoint, left-facing nose, proportions, complete opaque cloth coverage, natural draping folds and transparent background. Change ONLY rendering style: reduce smooth photo-like shading significantly, make fabric surfaces nearly black charcoal-navy and add precise pale ice-blue contour strokes along outer silhouette and selected major fabric ridges and tension folds. The final should read as a sophisticated dimensional CAD / blueprint illustration, not a glossy product photograph, not a flat icon. Folds must remain visually credible and not become window outlines or arbitrary body seams. Dark surfaces should blend with #10151d website background; geometry explained mainly by delicate #a7c4e3 contour lines plus a little subdued cool shading. No text, symbols, platform or background. Keep complete car comfortably inside frame.",
+  "note": "Selected generated outputs; sprayer received a background-removal edit, but some external haze remains. Images are raster illustrations, not CAD geometry."
+}

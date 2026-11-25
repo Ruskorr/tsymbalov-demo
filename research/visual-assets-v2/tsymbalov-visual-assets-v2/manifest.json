@@ -1,0 +1,122 @@
+[
+  {
+    "file": "assets/commission-covered-car.png",
+    "title": "Автомобиль под чехлом",
+    "width": 1754,
+    "height": 897,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1392613
+  },
+  {
+    "file": "assets/detail-polisher.png",
+    "title": "Полировальная машина",
+    "width": 1774,
+    "height": 887,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1267458
+  },
+  {
+    "file": "assets/detail-pads.png",
+    "title": "Три полировальных круга",
+    "width": 2172,
+    "height": 724,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 2772247
+  },
+  {
+    "file": "assets/detail-sprayer.png",
+    "title": "Распылитель",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      254
+    ],
+    "bytes": 1406806
+  },
+  {
+    "file": "assets/detail-microfiber.png",
+    "title": "Микрофибра",
+    "width": 1752,
+    "height": 897,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 2699017
+  },
+  {
+    "file": "assets/part-wheel.png",
+    "title": "Колесо",
+    "width": 1312,
+    "height": 1199,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 2160462
+  },
+  {
+    "file": "assets/part-brake.png",
+    "title": "Тормозной диск и суппорт",
+    "width": 1312,
+    "height": 1199,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 2172775
+  },
+  {
+    "file": "assets/part-piston.png",
+    "title": "Поршень с шатуном",
+    "width": 1312,
+    "height": 1199,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 947877
+  },
+  {
+    "file": "assets/part-battery.png",
+    "title": "Аккумулятор без бренда",
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      254
+    ],
+    "bytes": 1918141
+  },
+  {
+    "file": "assets/part-spring.png",
+    "title": "Пружина",
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      254
+    ],
+    "bytes": 1517652
+  }
+]

@@ -11,7 +11,7 @@ export function mountSVGScene(host,signal) {
     layer.innerHTML=detailingSVG();duration=11;
     const groups=[...layer.querySelectorAll('[data-drawing]')];
     const lines=[...layer.querySelectorAll('path,circle')];lines.forEach(p=>{p.setAttribute('pathLength','1');p.style.strokeDasharray='1'});
-    draw=(t,{reduced})=>{const progress=reduced?1:clamp(t/2);lines.forEach(p=>p.style.strokeDashoffset=String(1-progress));groups.forEach((g,i)=>{const active=!reduced&&t>=2+i*1.5&&t<3.5+i*1.5;g.classList.toggle('lit',active);g.style.fillOpacity=String(progress*.7);g.style.opacity=String(reduced?1:1-smooth((t-10.3)/.7))});};
+    draw=(t,{reduced})=>{const progress=reduced?1:clamp(t/2);lines.forEach(p=>p.style.strokeDashoffset=String(1-progress));groups.forEach((g,i)=>{const active=!reduced&&t>=2+i*1.5&&t<3.5+i*1.5;g.classList.toggle('lit',active);g.style.fillOpacity=String(progress*.7);g.style.opacity=String(reduced?1:progress*(1-smooth((t-10.3)/.7)))});};
   } else if(kind==='parts') {
     layer.innerHTML=partsSVG();duration=36;
     const items=[...layer.querySelectorAll('[data-part]')];
