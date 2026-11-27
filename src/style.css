@@ -74,3 +74,6 @@
 .hero h1{font-size:clamp(42px,5.2vw,76px)}
 .hero p{max-width:32em;line-height:1.7}
 @media(max-width:760px){.hero .hero-logo{width:220px;height:105px}.hero h1{font-size:36px}.hero p{font-size:15px;line-height:1.65}}
+
+/* Luminance transfer in svgShell treats ink and surfaces separately. */
+.blueprint-svg image{filter:none}

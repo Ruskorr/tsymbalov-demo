@@ -1,0 +1,12 @@
+{
+  "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+  "hiddenPaused": true,
+  "reduced": {
+    "time": "11.60",
+    "running": "false",
+    "headlights": "off",
+    "opacity": "1"
+  },
+  "focusActive": true,
+  "focusCleared": true
+}
