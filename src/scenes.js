@@ -36,7 +36,7 @@ export async function mountScene(host,signal){
     const lamps=meshes.filter(o=>/headlights|head_light|lightemissive/i.test(o.material.name));
     lamps.forEach(o=>{o.material=o.material.clone();o.material.color.set(0x08121b);o.material.emissive.set(0);o.material.roughness=1});
     const halos=[];
-    if(kind==='hero'){const texture=lightTexture();for(const x of [-.73,.64]){const sprite=new T.Sprite(new T.SpriteMaterial({map:texture,transparent:true,depthWrite:false,blending:T.AdditiveBlending,opacity:0}));sprite.position.set(x,.65,1.59);sprite.scale.set(.7,.7,1);car.add(sprite);halos.push(sprite)}}
+    if(kind==='hero'){const texture=lightTexture();for(const x of [-.73,.64]){const sprite=new T.Sprite(new T.SpriteMaterial({map:texture,transparent:true,depthWrite:false,blending:T.AdditiveBlending,opacity:0}));sprite.position.set(x,.65,1.59);sprite.scale.set(.42,.42,1);car.add(sprite);halos.push(sprite);const c=document.createElement('canvas');c.width=16;c.height=64;const ctx=c.getContext('2d'),gr=ctx.createLinearGradient(0,0,0,64);gr.addColorStop(0,'rgba(210,232,255,0)');gr.addColorStop(.8,'rgba(210,232,255,.16)');gr.addColorStop(1,'rgba(255,255,255,.3)');ctx.fillStyle=gr;ctx.fillRect(0,0,16,64);const beam=new T.Mesh(new T.ConeGeometry(.15,.6,24,1,true),new T.MeshBasicMaterial({map:new T.CanvasTexture(c),transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending}));beam.rotation.x=-Math.PI/2;beam.position.set(x,.65,1.88);car.add(beam);halos.push(beam)}}
     const parkLight=kind==='classic'?parkingEnvironment(scene):null;
     const scan={value:-10},panel={value:0},hoodLight={value:0};
     if(kind==='selection')for(const o of meshes){if(!/paint|body|engine/i.test(o.material.name+' '+o.name))continue;o.material=o.material.clone();o.material.onBeforeCompile=shader=>{
@@ -54,7 +54,7 @@ export async function mountScene(host,signal){
     let aspect=1,manual=false,yaw=0,zoom=1,pointer=null,manualPosition,manualTarget,previousCamera,previousZoom;
     const target=vector(0,.8,0);
     const duration={hero:9,selection:13,import:10,classic:6}[kind];
-    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?5.6:kind==='hero'?4.2:6.6;const vertical=Math.max(kind==='hero'?2.5:4.2,span/aspect);camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
+    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?5.6:kind==='hero'?3.9:6.6;const vertical=Math.max(kind==='hero'?2.3:4.2,span/aspect);camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
     const draw=(t,{reduced})=>{
       const end=reduced?duration:t;
       group.position.set(0,0,0);group.rotation.set(0,0,0);camera.zoom=1;target.set(0,.8,0);
@@ -64,7 +64,7 @@ export async function mountScene(host,signal){
         camera.position.set(4.6,3.1,9);target.x=-.35*turn;const steer=-.2*smooth(end,1.95,2.65);
         wheelGroups.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(1,0,0),drive*4.4)));
         steering.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(0,1,0),steer)));
-        const flash=(end>.65&&end<.88)||(end>1.25&&end<1.48);lamps.forEach(o=>o.material.emissive.setScalar(flash?8:0));halos.forEach(h=>{h.visible=flash;h.material.opacity=flash?.95:0});host.dataset.headlights=flash?'on':'off';
+        const pulse=(a)=>{const t=end-a;return t<0||t>.16?0:t<.04?t/.04:1-(t-.04)/.12};const intensity=Math.max(pulse(.65),pulse(.99));const flash=intensity>0;lamps.forEach(o=>o.material.emissive.setScalar(intensity*8));halos.forEach(h=>{h.visible=flash;h.material.opacity=intensity*.95});host.dataset.headlights=flash?'on':'off';
       }
       if(kind==='selection'){
         scan.value=end<2.6?2.5-end*1.9:-10;panel.value=end>=2.6&&end<4?1:end>=4&&end<5.4?2:0;
@@ -75,7 +75,8 @@ export async function mountScene(host,signal){
         host.dataset.inspection=end<2.6?'scan':end<4?'fender':end<5.4?'rear-door':end<6.6?'hood-opening':end<9.5?'engine':end<11.5?'closing':'rest';
       }
       if(kind==='import'){
-        const drive=smooth(end,0,6);group.position.z=-.55*(1-drive);transport.spinners.forEach(w=>w.rotation.x=-drive*6);transport.trailerWheels.forEach(w=>w.quaternion.setFromAxisAngle(w.userData.axis,-drive*6));
+        renderer.domElement.style.opacity=String(reduced?1:smooth(end,0,.4));
+        const drive=smooth(end,0,6);group.position.z=-.55*(1-drive);transport.spinners.forEach(w=>w.rotation.x=drive*.55/transport.radii.tractor);transport.trailerWheels.forEach(w=>w.quaternion.setFromAxisAngle(w.userData.axis,drive*.55/transport.radii.trailer));
         camera.position.set(7,4.8,9);target.set(0,.9,.1);camera.zoom=1+smooth(end,2,6)*.05;
       }
       if(kind==='classic'){
@@ -92,14 +93,16 @@ export async function mountScene(host,signal){
     const canvas=renderer.domElement;canvas.style.touchAction='pan-y pinch-zoom';
     function freeze(){if(!manual){manual=true;manualPosition=camera.position.clone();manualTarget=target.clone();yaw=0;zoom=camera.zoom}}
     canvas.onpointerdown=e=>{if(e.pointerType==='mouse'&&e.button!==0)return;pointer={id:e.pointerId,x:e.clientX,y:e.clientY,last:e.clientX,moved:false}};
-    canvas.onpointermove=e=>{if(pointer?.id!==e.pointerId)return;const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y;if(Math.abs(dy)>8)pointer.moved=true;if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){pointer.moved=true;if(kind!=='classic'){freeze();yaw=T.MathUtils.clamp(yaw+(e.clientX-pointer.last)*.004,-.45,.45);clock.wake()}}pointer.last=e.clientX};
+    canvas.onpointermove=e=>{if(pointer?.id!==e.pointerId)return;const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y;if(Math.abs(dy)>8)pointer.moved=true;if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){pointer.moved=true;if(kind!=='classic'){freeze();yaw=T.MathUtils.clamp(yaw+(e.clientX-pointer.last)*.004,kind==='hero'?-.12:-.45,kind==='hero'?.12:.45);clock.wake()}}pointer.last=e.clientX};
     canvas.onpointerup=e=>{if(pointer?.id===e.pointerId&&!pointer.moved)clock.replay();pointer=null};canvas.onpointercancel=()=>pointer=null;
-    canvas.addEventListener('wheel',e=>{if(kind==='classic'||matchMedia('(pointer:coarse)').matches)return;e.preventDefault();freeze();zoom=T.MathUtils.clamp(zoom-e.deltaY*.0005,.9,1.12);clock.wake()},{passive:false});
+    canvas.addEventListener('wheel',e=>{if(kind==='classic'||matchMedia('(pointer:coarse)').matches)return;e.preventDefault();freeze();zoom=T.MathUtils.clamp(zoom-e.deltaY*.0005,.9,kind==='hero'?1:1.12);clock.wake()},{passive:false});
     const reset=()=>{previousZoom=camera.zoom;previousCamera=kind==='classic'?null:camera.position.clone();manual=false;yaw=0;zoom=1};host.addEventListener('scene-reset',reset);
     cleanup=()=>{if(dead)return;dead=true;controller.abort();clock?.dispose();observer?.disconnect();host.removeEventListener('scene-reset',reset);signal?.removeEventListener('abort',abort);disposeObject(scene);renderer.dispose();renderer.forceContextLoss();canvas.remove();host.classList.remove('scene-ready')};
     return cleanup;
   }catch(error){host.dataset.sceneError=error.message;dead=true;controller.abort();clock?.dispose();observer?.disconnect();disposeObject(scene);renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();signal?.removeEventListener('abort',abort);return ()=>{}}
 }
+
+
 
 
 

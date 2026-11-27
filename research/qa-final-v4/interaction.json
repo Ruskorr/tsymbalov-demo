@@ -1,0 +1,19 @@
+[
+  {
+    "mode": "/",
+    "zones": 6,
+    "keyboard": true,
+    "tap": true,
+    "outside": true
+  },
+  {
+    "mode": "/app",
+    "zones": 6,
+    "keyboard": true,
+    "tap": true,
+    "outside": true
+  },
+  {
+    "hover": true
+  }
+]

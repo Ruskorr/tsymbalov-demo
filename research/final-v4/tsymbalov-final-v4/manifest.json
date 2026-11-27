@@ -1,0 +1,134 @@
+[
+  {
+    "file": "assets/commission-covered-car.png",
+    "size": [
+      1672,
+      941
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "assets/detail-microfiber.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  },
+  {
+    "file": "assets/detail-pad-fiber.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  },
+  {
+    "file": "assets/detail-pad-smooth.png",
+    "size": [
+      1672,
+      941
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "assets/detail-pad-waffle.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  },
+  {
+    "file": "assets/detail-polisher.png",
+    "size": [
+      1774,
+      887
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "assets/detail-sprayer.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  },
+  {
+    "file": "assets/part-battery.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  },
+  {
+    "file": "assets/part-brake.png",
+    "size": [
+      1448,
+      1086
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "file": "assets/part-piston.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  },
+  {
+    "file": "assets/part-spring.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  },
+  {
+    "file": "assets/part-wheel.png",
+    "size": [
+      1199,
+      1312
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  }
+]

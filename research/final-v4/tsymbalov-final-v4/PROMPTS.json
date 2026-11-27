@@ -1,0 +1,55 @@
+{
+  "mode": "built-in",
+  "style": "Use attached screenshot ONLY as style reference: thin technical CAD visible-edge line drawing on almost BLACK unshaded faces. Create isolated object asset, transparent outside silhouette. Monochrome muted GRAY-BLUE lines #9aaebd, hairline consistent weight, detailed realistic geometry. NO realistic rendering, NO gradients, NO material texture, NO lighting, NO highlights, NO bloom, NO haze, NO shadows, NO saturated blue fill. Flat near-black #080c10 interior faces occlude hidden lines. Like hidden-line CAD viewport illustration in reference. Whole object with margin, no words, dimensions, logos, grid, ground or UI. Subject: ",
+  "subjects": [
+    [
+      "commission-covered-car",
+      "A full-size sedan under a loose fabric cover, front three-quarter view. Plausible long hood, cabin, trunk and mirrors under fabric. Natural draped folds described with sparse precise curved lines only, no cloth texture. Cover reaches floor."
+    ],
+    [
+      "detail-polisher",
+      "One dual action polisher horizontal, pad left, motor handle right, 3/4 view; vents screws backing plate foam thickness described by precise edges."
+    ],
+    [
+      "detail-pad-smooth",
+      "One thick circular smooth foam polishing pad, slightly top-down oblique view, bevelled edge and circular layered side; no texture."
+    ],
+    [
+      "detail-pad-waffle",
+      "One thick circular waffle foam polishing pad, slightly top-down oblique view. Rounded waffle recesses drawn as contour lines."
+    ],
+    [
+      "detail-pad-fiber",
+      "One thick circular microfiber polishing pad, slightly top-down oblique view. Sparse fine short edge strokes indicate fibers; dark clean interior, no photoreal texture."
+    ],
+    [
+      "detail-sprayer",
+      "One blank trigger spray bottle upright, nozzle left, clearly separated trigger, threaded neck and cylindrical body, slight 3/4 view."
+    ],
+    [
+      "detail-microfiber",
+      "One folded microfiber cloth, 3/4 slightly top-down view. Soft layered edges and small wrinkles drawn with contour lines; sparse short strokes at hem, no realistic pile."
+    ],
+    [
+      "part-wheel",
+      "One tire with five double-spoke alloy rim, slight 3/4 view, five lug holes neutral center, tread edges, no logos or lettering."
+    ],
+    [
+      "part-brake",
+      "One ventilated drilled brake rotor with caliper attached on right, 3/4 view; central mounting hat, bolt holes, vents and pads precisely drawn."
+    ],
+    [
+      "part-piston",
+      "One piston with connecting rod diagonally, piston upper right rod lower left; ring grooves, pin hole and big-end bolts."
+    ],
+    [
+      "part-battery",
+      "One completely unbranded starter battery, 3/4 view, two terminals, carry handle, case ribs; no sticker or text."
+    ],
+    [
+      "part-spring",
+      "One automotive suspension coil spring of round wire, 6 turns, diagonal 3/4 view, flat end turns, no strut or separate end plates."
+    ]
+  ],
+  "cover_correction": "opaque cover, no vehicle detail visible through cloth"
+}

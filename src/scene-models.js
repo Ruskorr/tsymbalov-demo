@@ -36,7 +36,7 @@ export function blueprintMaterials(root) {
   for(const o of meshes){
     if(!o.visible||!o.geometry.attributes.position)continue;
     const previous=o.material,name=previous.name||'',glass=/glass|window/i.test(name),rubber=/tyre|tire|rubber|black/i.test(name);
-    const material=new T.MeshStandardMaterial({name,color:0x030609,roughness:1,metalness:0,transparent:false,depthWrite:true,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1});
+    const material=new T.MeshStandardMaterial({name,side:previous.side??T.FrontSide,color:0x030609,roughness:1,metalness:0,transparent:false,depthWrite:true,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1});
     material.emissive.set(0x050a10);material.emissiveIntensity=.35;
     o.material=material;
     if(o.geometry.attributes.position.count<800000) {
@@ -46,4 +46,5 @@ export function blueprintMaterials(root) {
   }
   return meshes;
 }
+
 
