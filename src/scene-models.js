@@ -40,7 +40,7 @@ export function blueprintMaterials(root) {
     material.emissive.set(0x050a10);material.emissiveIntensity=.35;
     o.material=material;
     if(o.geometry.attributes.position.count<800000) {
-      const lines=new T.LineSegments(new T.EdgesGeometry(o.geometry,42),new T.LineBasicMaterial({color:0xa7bfd3,toneMapped:false,transparent:true,opacity:.8,depthTest:true}));
+      const lines=new T.LineSegments(new T.EdgesGeometry(o.geometry,42),new T.LineBasicMaterial({color:0xa7bfd3,toneMapped:false,transparent:true,opacity:1,depthTest:true}));
       lines.name='blueprint-contours';o.add(lines);outlines++;
     }
   }

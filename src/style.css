@@ -60,3 +60,9 @@
 .drawing-group[role=button]{cursor:pointer;outline:none;transition:filter .25s}.drawing-group.pointer-lit,.drawing-group[role=button]:focus-visible,.drawing-group[aria-pressed=true]{filter:brightness(1.5)}
 .blueprint-svg image{filter:brightness(2.4)}
 
+
+/* Hero balance: independent from the navigation logo. */
+.hero .hero-logo{width:248px;height:118px}
+.hero h1{font-size:clamp(40px,5vw,72px)}
+.hero p{font-size:17px;max-width:33em;line-height:1.65}
+@media(max-width:760px){.hero h1{font-size:35px;letter-spacing:-1px}.hero p{font-size:15px;max-width:34em}.hero .hero-logo{display:block;width:190px;height:90px;margin-bottom:4px}}

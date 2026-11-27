@@ -25,7 +25,8 @@ export async function mountScene(host,signal){
     const transport=kind==='import'?await assembleImport(car,group,id=>loadSceneModel(id,controller.signal)):null;
     if(dead||signal?.aborted)throw new DOMException('Cancelled','AbortError');
     const meshes=blueprintMaterials(group);
-    if(transport){transport.trailer.traverse(o=>{if(o.isLineSegments)o.material.opacity=.55;if(o.isMesh&&o.name==='transport-wall'){o.material.transparent=true;o.material.opacity=.08;o.material.depthWrite=false}});transport.deck.material.transparent=false;transport.deck.material.opacity=1;}
+    if(kind==='hero')group.traverse(o=>{if(o.isLineSegments){o.material.color.set(0xffffff);o.material.opacity=1}});
+    if(transport){transport.trailer.traverse(o=>{if(o.isLineSegments)o.material.opacity=.85;if(o.isMesh&&o.name==='transport-wall'){o.material.transparent=true;o.material.opacity=.08;o.material.depthWrite=false}});transport.deck.material.transparent=false;transport.deck.material.opacity=1;}
     const hood=car.userData.hood;
     // The underside remains visible when the original bonnet panel is raised.
     hood?.traverse(o=>{if(o.isMesh)o.material.side=T.DoubleSide});
@@ -54,14 +55,14 @@ export async function mountScene(host,signal){
     let aspect=1,manual=false,yaw=0,zoom=1,pointer=null,manualPosition,manualTarget,previousCamera,previousZoom;
     const target=vector(0,.8,0);
     const duration={hero:9,selection:13,import:10,classic:6}[kind];
-    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?5.6:kind==='hero'?(aspect<1.4?3.6:3.48):6.6;const vertical=Math.max(kind==='hero'?2.05:4.2,span/aspect);camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
+    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?5.6:kind==='hero'?(aspect<1.4?3.87:3.80):6.6;const vertical=Math.max(kind==='hero'?2.20:4.2,span/aspect);camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
     const draw=(t,{reduced})=>{
       const end=reduced?duration:t;
       group.position.set(0,0,0);group.rotation.set(0,0,0);camera.zoom=1;target.set(0,.8,0);
       camera.position.set(6,3.6,8);
       if(kind==='hero'){
         const turn=smooth(end,2.1,5.5),drive=smooth(end,0,5.5);car.position.set(-.4*turn,0,-1.25*(1-drive));car.rotation.y=-.13*turn;
-        camera.position.set(4.6,3.1,9);target.x=-.45*turn;const steer=-.2*smooth(end,1.95,2.65);
+        camera.position.set(4.6,2.85,9-1.25*(1-drive));target.y=.55;target.z=-1.25*(1-drive);target.x=-.45*turn;const steer=-.2*smooth(end,1.95,2.65);
         wheelGroups.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(1,0,0),drive*4.4)));
         steering.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(0,1,0),steer)));
         const pulse=(a)=>{const t=end-a;return t<0||t>.16?0:t<.04?t/.04:1-(t-.04)/.12};const intensity=Math.max(pulse(.65),pulse(.99));const flash=intensity>0;lamps.forEach(o=>o.material.emissive.setScalar(intensity*8));halos.forEach(h=>{h.visible=flash;h.material.opacity=intensity*.95});host.dataset.headlights=flash?'on':'off';
@@ -101,11 +102,3 @@ export async function mountScene(host,signal){
     return cleanup;
   }catch(error){host.dataset.sceneError=error.message;dead=true;controller.abort();clock?.dispose();observer?.disconnect();disposeObject(scene);renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();signal?.removeEventListener('abort',abort);return ()=>{}}
 }
-
-
-
-
-
-
-
-
