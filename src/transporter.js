@@ -17,6 +17,6 @@ export function transportBody(){
  for(const x of [-.33,.33]){beam(.65,0.95,.018,x,1.02,-2.71,'transport-wall');beam(.02,0.8,.04,x,1.02,-2.74);for(const y of [.8,1.3])beam(.1,.06,.05,x*.04+(x<0?-.6:.6),y,-2.75)}
  beam(1.42,.1,.13,0,.36,-2.78);for(const x of [-.52,.52])beam(.18,.07,.035,x,.47,-2.78);
  for(const x of [-.57,.57])for(const z of [-1.8,-2.3]){const arch=new T.Shape();arch.absarc(0,0,.31,0,Math.PI,false);arch.absarc(0,0,.275,Math.PI,0,true);arch.closePath();const fender=new T.Mesh(new T.ExtrudeGeometry(arch,{depth:.14,bevelEnabled:false,curveSegments:24}),material.clone());fender.rotation.y=Math.PI/2;fender.position.set(x-.07,.24,z);g.add(fender)}
- for(const x of [-.4,.4]){beam(.065,.32,.065,x,.28,-.15);beam(.2,.035,.2,x,.12,-.15)}
+ for(const x of [-.4,.4]){beam(.065,.13,.065,x,.4,-.15);beam(.2,.035,.2,x,.335,-.15)}
  return g;
 }

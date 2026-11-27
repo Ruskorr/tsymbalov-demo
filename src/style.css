@@ -58,3 +58,5 @@
 @media(prefers-reduced-motion:reduce){.drawing-group{transition:none}.part-orbit{will-change:auto}}
 .covered-car{fill:#0d1724;stroke:#a7c4e3;stroke-width:1.35}.blueprint-svg{color:#a7c4e3;stroke-width:1.35}.drawing-group{fill-opacity:.3}
 .drawing-group[role=button]{cursor:pointer;outline:none;transition:filter .25s}.drawing-group.pointer-lit,.drawing-group[role=button]:focus-visible,.drawing-group[aria-pressed=true]{filter:brightness(1.5)}
+.blueprint-svg image{filter:brightness(2.4)}
+
