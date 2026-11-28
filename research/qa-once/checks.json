@@ -1,0 +1,64 @@
+[
+  {
+    "width": 1440,
+    "mode": "",
+    "final": {
+      "time": "10.60",
+      "running": "false",
+      "position": "-0.4,0,0",
+      "opacity": "1"
+    },
+    "restarted": {
+      "time": "0.68",
+      "running": "true",
+      "paused": "false",
+      "position": "-1.0867710013401402,0,-4.2027336132730815",
+      "opacity": "1"
+    },
+    "paused": {
+      "time": "0.73",
+      "running": "false",
+      "paused": "true",
+      "position": "-1.0773530817138,0,-4.1562735571505165",
+      "opacity": "1"
+    },
+    "resumed": {
+      "time": "1.22",
+      "running": "true",
+      "paused": "false",
+      "position": "-0.9861370385192098,0,-3.706290688933379",
+      "opacity": "1"
+    }
+  },
+  {
+    "width": 390,
+    "mode": "app",
+    "final": {
+      "time": "10.60",
+      "running": "false",
+      "position": "-0.4,0,0",
+      "opacity": "1"
+    },
+    "restarted": {
+      "time": "0.70",
+      "running": "true",
+      "paused": "false",
+      "position": "-1.0836568595799276,0,-4.18737106966542",
+      "opacity": "1"
+    },
+    "paused": {
+      "time": "0.72",
+      "running": "false",
+      "paused": "true",
+      "position": "-1.0804860970604384,0,-4.171729207083074",
+      "opacity": "1"
+    },
+    "resumed": {
+      "time": "1.20",
+      "running": "true",
+      "paused": "false",
+      "position": "-0.9892700538658482,0,-3.7217463388659366",
+      "opacity": "1"
+    }
+  }
+]

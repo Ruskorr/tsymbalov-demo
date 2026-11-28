@@ -19,7 +19,7 @@ export function sceneClock(host, {duration, loop = false, draw, signal}) {
   function toggle(){userPaused=!userPaused;pause();host.dataset.scenePaused=String(userPaused);wake();}
   const observer = new IntersectionObserver(entries => { visible = entries[0].isIntersecting; if (visible) wake(); else pause(); });
   const visibility = () => { pause(); wake(); };
-  const replay = () => { elapsed = 0; last = 0; host.dispatchEvent(new Event('scene-reset')); wake(); };
+  const replay = () => { elapsed = 0; last = 0; userPaused = false; host.dataset.scenePaused='false'; host.dispatchEvent(new Event('scene-reset')); wake(); };
   observer.observe(host);
   document.addEventListener('visibilitychange', visibility);
   motion.addEventListener('change', visibility);
@@ -27,5 +27,5 @@ export function sceneClock(host, {duration, loop = false, draw, signal}) {
   function dispose() { if (disposed) return; disposed = true; pause(); observer.disconnect(); document.removeEventListener('visibilitychange', visibility); motion.removeEventListener('change', visibility); host.removeEventListener('scene-replay', replay); signal?.removeEventListener('abort', dispose); }
   signal?.addEventListener('abort', dispose, {once:true});
   if (signal?.aborted) dispose();
-  return {wake, replay, toggle, dispose};
+  return {wake, replay, toggle, dispose, get finished(){return !loop && (elapsed>=duration || motion.matches)}};
 }

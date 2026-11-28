@@ -57,7 +57,7 @@ export async function mountScene(host,signal){
     };}
     let aspect=1,manual=false,yaw=0,zoom=1,pointer=null,manualPosition,manualTarget,previousCamera,previousZoom,manualTime=0,lastTime=0;
     const target=vector(0,.8,0);
-    const duration={hero:13.6,selection:13,import:10,classic:6}[kind];
+    const duration={hero:10.6,selection:13,import:10,classic:6}[kind];
     function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?5.6:kind==='hero'?(aspect<1.4?3.87:3.80):6.6;const vertical=Math.max(kind==='hero'?2.20:4.2,span/aspect);if(kind==='hero'){camera.aspect=aspect;camera.fov=T.MathUtils.radToDeg(2*Math.atan(Math.max(2.65,4.5/aspect)/(2*10.2)));camera.updateProjectionMatrix();clock?.wake();return}camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
     const draw=(t,{reduced})=>{
       lastTime=t;const end=reduced?duration:kind==='hero'&&manual?manualTime:t;
@@ -86,7 +86,7 @@ export async function mountScene(host,signal){
         host.dataset.wheelAngles=wheelGroups.map(w=>((straight*drive+Math.hypot(radius+w.center.x,w.center.z)*sweep*arc)/w.radius).toFixed(4)).join(',');
         host.dataset.heading=angle.toFixed(4);host.dataset.steer=steer.toFixed(4);
         const pulse=(a)=>{const t=end-a;return t<0||t>.16?0:t<.04?t/.04:1-(t-.04)/.12};const intensity=reduced?0:Math.max(pulse(4.6),pulse(4.94));const flash=intensity>0;lamps.forEach(o=>o.material.emissive.setScalar(intensity*8));halos.forEach(h=>{h.visible=flash;h.material.opacity=intensity*.95});host.dataset.headlights=flash?'on':'off';
-        renderer.domElement.style.opacity=String(reduced||manual?1:smooth(end,0,.35)*(1-smooth(end,12,12.7)));
+        renderer.domElement.style.opacity=String(reduced||manual?1:smooth(end,0,.35));
         host.dataset.travel=distance.toFixed(3);host.dataset.carPosition=car.position.toArray().join(',');
       }
       if(kind==='selection'){
@@ -111,13 +111,13 @@ export async function mountScene(host,signal){
       if(previousZoom!==undefined&&t<.8&&!reduced)camera.zoom=T.MathUtils.lerp(previousZoom,camera.zoom,smooth(t,0,.8));camera.updateProjectionMatrix();camera.lookAt(target);renderer.render(scene,camera);host.classList.add('scene-ready');
       host.dataset.camera=camera.position.toArray().map(n=>n.toFixed(3)).join(',');
     };
-    clock=sceneClock(host,{duration,loop:kind==='hero',draw,signal:controller.signal});
+    clock=sceneClock(host,{duration,loop:false,draw,signal:controller.signal});
     observer=new ResizeObserver(fit);observer.observe(host);fit();
     const canvas=renderer.domElement;canvas.style.touchAction='pan-y pinch-zoom';
     function freeze(){if(!manual){manual=true;manualTime=lastTime;manualPosition=camera.position.clone();manualTarget=target.clone();yaw=0;zoom=camera.zoom}}
     canvas.onpointerdown=e=>{if(e.pointerType==='mouse'&&e.button!==0)return;pointer={id:e.pointerId,x:e.clientX,y:e.clientY,last:e.clientX,moved:false}};
     canvas.onpointermove=e=>{if(pointer?.id!==e.pointerId)return;const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y;if(Math.abs(dy)>8)pointer.moved=true;if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){pointer.moved=true;if(kind!=='classic'&&kind!=='hero'){freeze();yaw=T.MathUtils.clamp(yaw+(e.clientX-pointer.last)*.004,kind==='hero'?-.12:-.45,kind==='hero'?.12:.45);clock.wake()}}pointer.last=e.clientX};
-    canvas.onpointerup=e=>{if(pointer?.id===e.pointerId&&!pointer.moved&&Math.hypot(e.clientX-pointer.x,e.clientY-pointer.y)<=8){if(kind==='hero')clock.toggle();else clock.replay();}pointer=null};canvas.onpointercancel=()=>pointer=null;
+    canvas.onpointerup=e=>{if(pointer?.id===e.pointerId&&!pointer.moved&&Math.hypot(e.clientX-pointer.x,e.clientY-pointer.y)<=8){if(kind==='hero'&&!clock.finished)clock.toggle();else clock.replay();}pointer=null};canvas.onpointercancel=()=>pointer=null;
     canvas.addEventListener('wheel',e=>{if(kind==='hero'||kind==='classic'||matchMedia('(pointer:coarse)').matches)return;e.preventDefault();freeze();zoom=T.MathUtils.clamp(zoom-e.deltaY*.0005,.9,kind==='hero'?1:1.12);clock.wake()},{passive:false});
     const reset=()=>{previousZoom=camera.zoom;previousCamera=kind==='classic'?null:camera.position.clone();manual=false;yaw=0;zoom=1};host.addEventListener('scene-reset',reset);
     cleanup=()=>{if(dead)return;dead=true;controller.abort();clock?.dispose();observer?.disconnect();host.removeEventListener('scene-reset',reset);signal?.removeEventListener('abort',abort);disposeObject(scene);renderer.dispose();renderer.forceContextLoss();canvas.remove();host.classList.remove('scene-ready')};
