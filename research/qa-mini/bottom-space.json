@@ -1,0 +1,92 @@
+[
+  {
+    "width": 360,
+    "kind": "selection",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 360,
+    "kind": "import",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 360,
+    "kind": "sale",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 360,
+    "kind": "classic",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 360,
+    "kind": "detailing",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 360,
+    "kind": "parts",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 390,
+    "kind": "selection",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 390,
+    "kind": "import",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 390,
+    "kind": "sale",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 390,
+    "kind": "classic",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 390,
+    "kind": "detailing",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 390,
+    "kind": "parts",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 430,
+    "kind": "selection",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 430,
+    "kind": "import",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 430,
+    "kind": "sale",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 430,
+    "kind": "classic",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 430,
+    "kind": "detailing",
+    "contactAboveNavigation": true
+  },
+  {
+    "width": 430,
+    "kind": "parts",
+    "contactAboveNavigation": true
+  }
+]

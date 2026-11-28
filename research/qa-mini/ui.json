@@ -1,0 +1,10 @@
+{
+  "results": [
+    "search and dependent models",
+    "status/year, reset, 30-price sorting",
+    "favorites persistence and both empty states",
+    "30 galleries and last frames, no car footer",
+    "return filter preserved"
+  ],
+  "passed": true
+}

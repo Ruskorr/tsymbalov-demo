@@ -3,7 +3,8 @@ import {mkdir,copyFile,cp,readFile,writeFile,rm} from 'node:fs/promises';
 await rm(new URL('../dist/',import.meta.url),{recursive:true,force:true});
 await mkdir('dist/app',{recursive:true});
 for(const file of ['index.html'])await copyFile(file,'dist/'+file);
-await copyFile('index.html','dist/app/index.html');
+// The mobile shell is styled before module/data downloads, including cold entry.
+await writeFile('dist/app/index.html',(await readFile('index.html','utf8')).replace('<body>','<body class="mini">'));
 await cp('src','dist/src',{recursive:true});await mkdir('dist/data',{recursive:true});
 await copyFile('data/ui-catalog.json','dist/data/ui-catalog.json');await copyFile('data/services.json','dist/data/services.json');
 const cars=JSON.parse(await readFile('data/ui-catalog.json','utf8'));
@@ -19,7 +20,7 @@ await copyFile('data/company.json','dist/data/company.json');await cp('assets/co
 await mkdir('dist/assets/scenes',{recursive:true});
 // Former scene models stay in source storage, but are not shipping resources.
 const sceneFiles=['hero','selection','import','classic','trailer','wheel'].map(id=>id+'-model.glb.gz')
-  .concat(['hero','selection','import','classic'].map(id=>id+'-preview.webp'));
+  .concat(['hero','selection','import','classic'].map(id=>id+'-preview.webp')).concat(['selection','import','classic'].map(id=>id+'-mini-preview.webp'));
 for(const file of sceneFiles)await copyFile('assets/scenes/'+file,'dist/assets/scenes/'+file);
 
 await cp('assets/scene-layers','dist/assets/scene-layers',{recursive:true});

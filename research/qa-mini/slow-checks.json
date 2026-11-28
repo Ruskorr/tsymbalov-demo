@@ -1,0 +1,95 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "kind": "selection",
+      "height": 268.5,
+      "afterHeight": 268.5,
+      "reused": true,
+      "overflow": false,
+      "footer": false,
+      "heightSpread": 0,
+      "prematureCanvas": false
+    },
+    {
+      "width": 390,
+      "kind": "import",
+      "height": 268.5,
+      "afterHeight": 268.5,
+      "reused": true,
+      "overflow": false,
+      "footer": false,
+      "heightSpread": 0,
+      "prematureCanvas": false
+    },
+    {
+      "width": 390,
+      "kind": "classic",
+      "height": 268.5,
+      "afterHeight": 268.5,
+      "reused": true,
+      "overflow": false,
+      "footer": false,
+      "heightSpread": 0,
+      "prematureCanvas": false
+    },
+    {
+      "width": 390,
+      "kind": "sale",
+      "height": 486.15625,
+      "afterHeight": 486.15625,
+      "reused": true,
+      "overflow": false,
+      "footer": false,
+      "heightSpread": 0,
+      "prematureCanvas": false
+    },
+    {
+      "width": 390,
+      "kind": "detailing",
+      "height": 268.5,
+      "afterHeight": 268.5,
+      "reused": true,
+      "overflow": false,
+      "footer": false,
+      "heightSpread": 0,
+      "prematureCanvas": false
+    },
+    {
+      "width": 390,
+      "kind": "parts",
+      "height": 268.5,
+      "afterHeight": 268.5,
+      "reused": true,
+      "overflow": false,
+      "footer": false,
+      "heightSpread": 0,
+      "prematureCanvas": false
+    },
+    {
+      "width": 390,
+      "route": "catalog",
+      "footer": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "favorites",
+      "footer": false,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "about",
+      "footer": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "services",
+      "footer": false,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

@@ -9,7 +9,7 @@ const vector=(x,y,z)=>new T.Vector3(x,y,z);
 function lightTexture(){const c=document.createElement('canvas');c.width=c.height=96;const x=c.getContext('2d'),g=x.createRadialGradient(48,48,1,48,48,46);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.12,'rgba(229,246,255,.9)');g.addColorStop(.35,'rgba(139,199,243,.25)');g.addColorStop(1,'rgba(139,199,243,0)');x.fillStyle=g;x.fillRect(0,0,96,96);return new T.CanvasTexture(c)}
 
 export async function mountScene(host,signal){
-  const kind=host.dataset.scene;
+  const kind=host.dataset.scene;const mini=!!host.closest('.mini');
   if(['detailing','parts','sale'].includes(kind)){const {mountSVGScene}=await import('./svg-scenes.js');if(signal?.aborted)return ()=>{};return mountSVGScene(host,signal)}
   const controller=new AbortController();let dead=false,renderer,clock,observer;
   const scene=new T.Scene(),group=new T.Group();scene.add(group);
@@ -58,7 +58,7 @@ export async function mountScene(host,signal){
     let aspect=1,manual=false,yaw=0,zoom=1,pointer=null,manualPosition,manualTarget,previousCamera,previousZoom,manualTime=0,lastTime=0;
     const target=vector(0,.8,0);
     const duration={hero:10.6,selection:13,import:10,classic:6}[kind];
-    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?5.6:kind==='hero'?(aspect<1.4?3.87:3.80):6.6;const vertical=Math.max(kind==='hero'?2.20:4.2,span/aspect);if(kind==='hero'){camera.aspect=aspect;camera.fov=T.MathUtils.radToDeg(2*Math.atan(Math.max(2.65,4.5/aspect)/(2*10.2)));camera.updateProjectionMatrix();clock?.wake();return}camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
+    function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?(mini?5.9:5.6):kind==='hero'?(aspect<1.4?3.87:3.80):(mini?5.9:6.6);const vertical=Math.max(kind==='hero'?2.20:4.2,span/aspect);if(kind==='hero'){camera.aspect=aspect;camera.fov=T.MathUtils.radToDeg(2*Math.atan(Math.max(2.65,4.5/aspect)/(2*10.2)));camera.updateProjectionMatrix();clock?.wake();return}camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
     const draw=(t,{reduced})=>{
       lastTime=t;const end=reduced?duration:kind==='hero'&&manual?manualTime:t;
       group.position.set(0,0,0);group.rotation.set(0,0,0);camera.zoom=1;target.set(0,.8,0);
@@ -111,6 +111,7 @@ export async function mountScene(host,signal){
       if(previousZoom!==undefined&&t<.8&&!reduced)camera.zoom=T.MathUtils.lerp(previousZoom,camera.zoom,smooth(t,0,.8));camera.updateProjectionMatrix();camera.lookAt(target);renderer.render(scene,camera);host.classList.add('scene-ready');
       host.dataset.camera=camera.position.toArray().map(n=>n.toFixed(3)).join(',');
     };
+    if(mini)fit();
     clock=sceneClock(host,{duration,loop:false,draw,signal:controller.signal});
     observer=new ResizeObserver(fit);observer.observe(host);fit();
     const canvas=renderer.domElement;canvas.style.touchAction='pan-y pinch-zoom';

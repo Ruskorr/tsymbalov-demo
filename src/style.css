@@ -81,3 +81,29 @@
 .hero .hero-logo{width:328px;height:156px}.hero h1{font-size:clamp(44px,5.5vw,81px)}.hero p{max-width:31em;line-height:1.7}@media(max-width:760px){.hero .hero-logo{width:242px;height:115px}.hero h1{font-size:38px}.hero p{font-size:15px;line-height:1.65}}
 
 .scene[data-scene="hero"] canvas,.scene[data-scene="hero"] canvas:active{cursor:pointer}
+
+/* Mini App only: stable mobile geometry, readable two-column catalogue. */
+.mini{font-size:16px;padding-bottom:0;--mini-nav-space:calc(90px + env(safe-area-inset-bottom))}
+.mini main{min-height:calc(100dvh - 64px);padding-bottom:var(--mini-nav-space)}
+.mini .section{padding:22px 16px}.mini h1,.mini .section-head h1{font-size:28px;line-height:1.18;letter-spacing:-.7px;margin:12px 0 20px}
+.mini h2{font-size:25px}.mini .description{font-size:16px;line-height:1.65}.mini .specs div{font-size:15px}.mini .specs small{font-size:13px}
+.mini .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.mini .card img{aspect-ratio:4/3;object-fit:cover}
+.mini .card h3{font-size:17px;line-height:1.3;letter-spacing:-.25px;min-height:0;margin:10px 0 7px;overflow-wrap:normal}
+.mini .card p{font-size:13px;line-height:1.45;min-height:0;margin:7px 0 9px}.mini .card .price{font-size:17px;line-height:1.3;letter-spacing:-.45px;white-space:nowrap}
+.mini .card .tag{font-size:12px;letter-spacing:.3px;margin-top:8px}.mini .card .heart{width:42px;height:42px}
+.mini .toolbar input{font-size:16px}.mini .toolbar button,.mini .sorter summary{font-size:14px;min-height:44px}.mini .chips button{font-size:13px;min-height:36px}
+.mini .service-grid{grid-template-columns:1fr;gap:24px}.mini .service-card{padding-bottom:18px}.mini .service-card h3{font-size:21px;margin:12px 0 7px}.mini .service-card p{font-size:15px;line-height:1.55;margin:0}
+.mini .scene-preview,.mini .scene[data-scene]:where(:not([data-scene=hero])){width:100%;height:auto;min-height:0;aspect-ratio:4/3}
+.mini .scene-preview .scene-poster{object-fit:contain!important}.mini .vector-poster .blueprint-svg{padding:0}
+.mini .scene[data-scene=sale]{aspect-ratio:auto;height:calc((100vw - 32px)*.52 + 300px)}
+.mini .vector-sale{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) 290px;gap:10px;padding:0}.mini .scene[data-scene=sale]>.vector-poster{height:calc(100% - 300px)}
+.mini .vector-detailing,.mini .vector-parts{padding:0}.mini .scene-conversation{width:100%;max-width:none;padding:0 3px}.mini .chat-message{font-size:14px}
+.mini .scene:not(.scene-ready) canvas,.mini .scene:not(.scene-ready) .vector-scene{visibility:hidden}
+.mini .scene-poster{transition:opacity .3s ease}.mini .scene-ready .scene-poster{visibility:visible;pointer-events:none}.mini #root[data-screen^="service/"]>.fade{animation:none}
+.mini .empty{padding:24px 8px;min-height:clamp(260px,calc(100dvh - 330px),440px);gap:8px}.mini .empty svg{width:180px;height:65px}.mini .empty h2{font-size:25px;margin:8px 0}.mini .empty p{font-size:15px;line-height:1.55;margin:0;max-width:30ch}.mini .empty .button{margin-top:10px;min-height:44px}
+.mini .bottom{padding:8px 4px calc(8px + env(safe-area-inset-bottom));min-height:72px}.mini .bottom a{font-size:12px;min-height:48px;display:flex;align-items:center;justify-content:center}
+.mini #site-footer{padding-bottom:calc(24px + var(--mini-nav-space))}.mini:has(#site-footer:not([hidden])) main{padding-bottom:0}
+@media(min-width:761px){.mini .scene[data-scene=sale]{height:560px}}
+
+.mini #root[data-screen=favorites]:has(.empty .catalog-link) .toolbar,.mini #root[data-screen=favorites]:has(.empty .catalog-link) #count,.mini #root[data-screen=favorites]:has(.empty .catalog-link) .chips{display:none}
+.mini #root[data-screen=favorites]:has(.empty .catalog-link) .empty{min-height:clamp(260px,calc(100dvh - 220px),540px);padding:16px 8px}

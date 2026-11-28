@@ -8,11 +8,15 @@ export function disposeObject(object) {
   object.traverse(o=>{if(o.geometry)geometries.add(o.geometry);for(const m of (Array.isArray(o.material)?o.material:[o.material]))if(m)materials.add(m)});
   geometries.forEach(g=>g.dispose());materials.forEach(m=>{Object.values(m).forEach(v=>{if(v?.isTexture)v.dispose()});m.dispose()});
 }
+const modelBuffers=new Map();
 export async function loadSceneModel(id,signal) {
-  const response=await fetch(`/assets/scenes/${id}-model.glb.gz`,{signal});
-  if(!response.ok)throw Error('Model unavailable');
-  const buffer=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
-  const {scene:object}=await new GLTFLoader().parseAsync(buffer,'');
+  const mini=document.body.classList.contains('mini');
+  let buffer=mini?modelBuffers.get(id):null;
+  if(buffer){modelBuffers.delete(id);modelBuffers.set(id,buffer)}
+  else {const response=await fetch(`/assets/scenes/${id}-model.glb.gz`,{signal});if(!response.ok)throw Error('Model unavailable');buffer=await response.arrayBuffer();
+    if(mini&&buffer.byteLength<=64*1024*1024){modelBuffers.set(id,buffer);let bytes=[...modelBuffers.values()].reduce((n,b)=>n+b.byteLength,0);while(bytes>64*1024*1024){const key=modelBuffers.keys().next().value;bytes-=modelBuffers.get(key).byteLength;modelBuffers.delete(key)}}}
+  const decoded=await new Response(new Blob([buffer]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  const {scene:object}=await new GLTFLoader().parseAsync(decoded,'');
   if(signal.aborted){disposeObject(object);throw new DOMException('Cancelled','AbortError')}
   object.updateMatrixWorld(true);
   const remove=[];

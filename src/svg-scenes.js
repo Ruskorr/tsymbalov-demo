@@ -2,7 +2,7 @@ import {sceneClock} from './scene-clock.js';
 import {detailingSVG,partsSVG,coveredCarSVG} from './illustrations.js';
 const clamp = (x,a=0,b=1) => Math.max(a,Math.min(b,x));
 const smooth = x => {x=clamp(x);return x*x*(3-2*x)};
-export function mountSVGScene(host,signal) {
+export async function mountSVGScene(host,signal) {
   const kind=host.dataset.scene;
   const layer=document.createElement('div');layer.className='vector-scene vector-'+kind;
   host.append(layer);
@@ -25,8 +25,11 @@ export function mountSVGScene(host,signal) {
     const starts=[.6,4.1,8.1],ends=[3.2,7.5,9.2],boxes=[...layer.querySelectorAll('.chat-message')];
     draw=(t,{reduced})=>{const fade=reduced?1:t<12?1:1-smooth((t-12)/1.2);boxes.forEach((b,i)=>{const progress=reduced?1:clamp((t-starts[i])/(ends[i]-starts[i]));b.style.opacity=String((t<starts[i]&&!reduced?0:1)*fade);b.style.transform=`translateY(${(1-smooth(progress*4))*6}px)`;b.querySelector('.message-typed').textContent=messages[i][0].slice(0,Math.floor(messages[i][0].length*progress));b.querySelector('.message-meta').style.opacity=progress>=1?'1':'0';});};
   }
-  const clock=sceneClock(host,{duration,loop,draw,signal});
+  const mini=!!host.closest('.mini');
+  if(mini){await Promise.all([...layer.querySelectorAll('image')].map(async e=>{const img=new Image();img.src=e.getAttribute('href');try{await img.decode()}catch{}}));if(signal?.aborted){if(outside)document.removeEventListener('pointerdown',outside);layer.remove();return ()=>{}}}
+  const render=mini?(t,state)=>{draw(t,state);host.classList.add('scene-ready')}:draw;
+  const clock=sceneClock(host,{duration,loop,draw:render,signal});
   const click=()=>clock.replay();if(kind!=='detailing')layer.addEventListener('click',click);
-  host.classList.add('scene-ready');
+  if(!mini)host.classList.add('scene-ready');
   return ()=>{if(outside)document.removeEventListener('pointerdown',outside);clock.dispose();layer.remove();host.classList.remove('scene-ready')};
 }
