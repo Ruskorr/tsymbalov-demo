@@ -1,10 +1,13 @@
+import {createHash} from 'node:crypto';
 import {mkdir,copyFile,cp,readFile,writeFile,rm} from 'node:fs/promises';
 // dist contains only reproducible output; source assets and research are outside it.
 await rm(new URL('../dist/',import.meta.url),{recursive:true,force:true});
 await mkdir('dist/app',{recursive:true});
-for(const file of ['index.html'])await copyFile(file,'dist/'+file);
+const version=createHash('sha256').update(await readFile('src/style.css')).update(await readFile('src/main.js')).digest('hex').slice(0,12);
+const shell=(await readFile('index.html','utf8')).replace('/src/style.css','/src/style.css?v='+version).replace('/src/main.js','/src/main.js?v='+version);
+await writeFile('dist/index.html',shell);
 // The mobile shell is styled before module/data downloads, including cold entry.
-await writeFile('dist/app/index.html',(await readFile('index.html','utf8')).replace('<body>','<body class="mini">'));
+await writeFile('dist/app/index.html',shell.replace('<body>','<body class="mini">'));
 await cp('src','dist/src',{recursive:true});await mkdir('dist/data',{recursive:true});
 await copyFile('data/ui-catalog.json','dist/data/ui-catalog.json');await copyFile('data/services.json','dist/data/services.json');
 const cars=JSON.parse(await readFile('data/ui-catalog.json','utf8'));
