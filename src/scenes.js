@@ -79,7 +79,7 @@ export async function mountScene(host,signal){
         const joinX=-.4-arcX,joinZ=-arcZ;
         car.position.set(joinX-Math.sin(heading)*straight*(1-drive)+radius*(Math.cos(angle)-Math.cos(heading)),0,joinZ-Math.cos(heading)*straight*(1-drive)+radius*(Math.sin(heading)-Math.sin(angle)));
         car.rotation.y=angle;
-        camera.position.set(4.6,1.05,9);target.set(-.25,.7,0);
+        camera.position.set(4.6,1.65,9);target.set(-.25,.7,0);
         const steer=-.22*smooth(distanceTotal,straight-.06,straight+.12),distance=straight*drive+radius*sweep*arc;
         wheelGroups.forEach(w=>{const arcRadius=Math.hypot(radius+w.center.x,w.center.z);const travel=straight*drive+arcRadius*sweep*arc;w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(1,0,0),travel/w.radius));});
         steering.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(0,1,0),steer)));
@@ -116,9 +116,9 @@ export async function mountScene(host,signal){
     const canvas=renderer.domElement;canvas.style.touchAction='pan-y pinch-zoom';
     function freeze(){if(!manual){manual=true;manualTime=lastTime;manualPosition=camera.position.clone();manualTarget=target.clone();yaw=0;zoom=camera.zoom}}
     canvas.onpointerdown=e=>{if(e.pointerType==='mouse'&&e.button!==0)return;pointer={id:e.pointerId,x:e.clientX,y:e.clientY,last:e.clientX,moved:false}};
-    canvas.onpointermove=e=>{if(pointer?.id!==e.pointerId)return;const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y;if(Math.abs(dy)>8)pointer.moved=true;if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){pointer.moved=true;if(kind!=='classic'){freeze();yaw=T.MathUtils.clamp(yaw+(e.clientX-pointer.last)*.004,kind==='hero'?-.12:-.45,kind==='hero'?.12:.45);clock.wake()}}pointer.last=e.clientX};
-    canvas.onpointerup=e=>{if(pointer?.id===e.pointerId&&!pointer.moved)clock.replay();pointer=null};canvas.onpointercancel=()=>pointer=null;
-    canvas.addEventListener('wheel',e=>{if(kind==='classic'||matchMedia('(pointer:coarse)').matches)return;e.preventDefault();freeze();zoom=T.MathUtils.clamp(zoom-e.deltaY*.0005,.9,kind==='hero'?1:1.12);clock.wake()},{passive:false});
+    canvas.onpointermove=e=>{if(pointer?.id!==e.pointerId)return;const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y;if(Math.abs(dy)>8)pointer.moved=true;if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){pointer.moved=true;if(kind!=='classic'&&kind!=='hero'){freeze();yaw=T.MathUtils.clamp(yaw+(e.clientX-pointer.last)*.004,kind==='hero'?-.12:-.45,kind==='hero'?.12:.45);clock.wake()}}pointer.last=e.clientX};
+    canvas.onpointerup=e=>{if(pointer?.id===e.pointerId&&!pointer.moved&&Math.hypot(e.clientX-pointer.x,e.clientY-pointer.y)<=8){if(kind==='hero')clock.toggle();else clock.replay();}pointer=null};canvas.onpointercancel=()=>pointer=null;
+    canvas.addEventListener('wheel',e=>{if(kind==='hero'||kind==='classic'||matchMedia('(pointer:coarse)').matches)return;e.preventDefault();freeze();zoom=T.MathUtils.clamp(zoom-e.deltaY*.0005,.9,kind==='hero'?1:1.12);clock.wake()},{passive:false});
     const reset=()=>{previousZoom=camera.zoom;previousCamera=kind==='classic'?null:camera.position.clone();manual=false;yaw=0;zoom=1};host.addEventListener('scene-reset',reset);
     cleanup=()=>{if(dead)return;dead=true;controller.abort();clock?.dispose();observer?.disconnect();host.removeEventListener('scene-reset',reset);signal?.removeEventListener('abort',abort);disposeObject(scene);renderer.dispose();renderer.forceContextLoss();canvas.remove();host.classList.remove('scene-ready')};
     return cleanup;

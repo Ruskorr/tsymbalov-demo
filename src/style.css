@@ -79,3 +79,5 @@
 .blueprint-svg image{filter:none}
 
 .hero .hero-logo{width:328px;height:156px}.hero h1{font-size:clamp(44px,5.5vw,81px)}.hero p{max-width:31em;line-height:1.7}@media(max-width:760px){.hero .hero-logo{width:242px;height:115px}.hero h1{font-size:38px}.hero p{font-size:15px;line-height:1.65}}
+
+.scene[data-scene="hero"] canvas,.scene[data-scene="hero"] canvas:active{cursor:pointer}
