@@ -1,0 +1,212 @@
+[
+  {
+    "width": 360,
+    "mode": "",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  },
+  {
+    "width": 360,
+    "mode": "app",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  },
+  {
+    "width": 390,
+    "mode": "",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  },
+  {
+    "width": 390,
+    "mode": "app",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  },
+  {
+    "width": 430,
+    "mode": "",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  },
+  {
+    "width": 430,
+    "mode": "app",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  },
+  {
+    "width": 768,
+    "mode": "",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  },
+  {
+    "width": 768,
+    "mode": "app",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  },
+  {
+    "width": 1440,
+    "mode": "",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  },
+  {
+    "width": 1440,
+    "mode": "app",
+    "overflow": false,
+    "state": {
+      "scene": "hero",
+      "wheelRadius": "0.325905,0.325905,0.335331,0.335331",
+      "steeringWheels": "2",
+      "rollingWheels": "4",
+      "wheelAngles": "14.9641,13.5749,14.5505,13.1879",
+      "heading": "-0.1300",
+      "steer": "-0.2200",
+      "headlights": "off",
+      "travel": "4.590",
+      "carPosition": "-0.4,0,0",
+      "camera": "4.600,1.050,9.000",
+      "sceneTime": "13.60",
+      "sceneCycle": "0",
+      "sceneRunning": "false"
+    }
+  }
+]

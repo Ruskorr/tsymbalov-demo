@@ -57,27 +57,36 @@ export async function mountScene(host,signal){
     };}
     let aspect=1,manual=false,yaw=0,zoom=1,pointer=null,manualPosition,manualTarget,previousCamera,previousZoom,manualTime=0,lastTime=0;
     const target=vector(0,.8,0);
-    const duration={hero:11.6,selection:13,import:10,classic:6}[kind];
+    const duration={hero:13.6,selection:13,import:10,classic:6}[kind];
     function fit(){const width=host.clientWidth,height=host.clientHeight;aspect=width/height;renderer.setSize(width,height,false);const span=kind==='import'?8.1:kind==='classic'?5.6:kind==='hero'?(aspect<1.4?3.87:3.80):6.6;const vertical=Math.max(kind==='hero'?2.20:4.2,span/aspect);if(kind==='hero'){camera.aspect=aspect;camera.fov=T.MathUtils.radToDeg(2*Math.atan(Math.max(2.65,4.5/aspect)/(2*10.2)));camera.updateProjectionMatrix();clock?.wake();return}camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();clock?.wake()}
     const draw=(t,{reduced})=>{
       lastTime=t;const end=reduced?duration:kind==='hero'&&manual?manualTime:t;
       group.position.set(0,0,0);group.rotation.set(0,0,0);camera.zoom=1;target.set(0,.8,0);
       camera.position.set(6,3.6,8);
       if(kind==='hero'){
-        const drive=smooth(end,.35,4.1),arc=smooth(end,5.55,7.3);
+        // Integral of one continuous velocity profile: cruise, crawl, final braking.
+        const t=Math.max(0,end-.35),cruise=.95,crawl=.22;
+        let distanceTotal;
+        if(t<3)distanceTotal=cruise*t;
+        else if(t<4){const u=t-3;distanceTotal=2.85+cruise*u-(cruise-crawl)*(u*u*u-.5*u*u*u*u);}
+        else if(t<8.25)distanceTotal=3.435+crawl*(t-4);
+        else if(t<10.25){const u=(t-8.25)/2;distanceTotal=4.37+2*crawl*(u-u*u*u+.5*u*u*u*u);}
+        else distanceTotal=4.59;
+        const arcLength=.99,straight=4.59-arcLength;
+        const drive=Math.min(distanceTotal/straight,1),arc=Math.max(0,Math.min(1,(distanceTotal-straight)/arcLength));
         const heading=.2,sweep=.33,radius=3,angle=heading-sweep*arc;
         const arcX=radius*(Math.cos(-.13)-Math.cos(heading)),arcZ=radius*(Math.sin(heading)-Math.sin(-.13));
         const joinX=-.4-arcX,joinZ=-arcZ;
-        car.position.set(joinX-Math.sin(heading)*3.6*(1-drive)+radius*(Math.cos(angle)-Math.cos(heading)),0,joinZ-Math.cos(heading)*3.6*(1-drive)+radius*(Math.sin(heading)-Math.sin(angle)));
+        car.position.set(joinX-Math.sin(heading)*straight*(1-drive)+radius*(Math.cos(angle)-Math.cos(heading)),0,joinZ-Math.cos(heading)*straight*(1-drive)+radius*(Math.sin(heading)-Math.sin(angle)));
         car.rotation.y=angle;
-        camera.position.set(4.6,3,9);target.set(-.25,.7,0);
-        const steer=-.22*smooth(end,5.25,5.65),distance=3.6*drive+radius*sweep*arc;
-        wheelGroups.forEach(w=>{const arcRadius=Math.hypot(radius+w.center.x,w.center.z);const travel=3.6*drive+arcRadius*sweep*arc;w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(1,0,0),travel/w.radius));});
+        camera.position.set(4.6,1.05,9);target.set(-.25,.7,0);
+        const steer=-.22*smooth(distanceTotal,straight-.06,straight+.12),distance=straight*drive+radius*sweep*arc;
+        wheelGroups.forEach(w=>{const arcRadius=Math.hypot(radius+w.center.x,w.center.z);const travel=straight*drive+arcRadius*sweep*arc;w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(1,0,0),travel/w.radius));});
         steering.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(0,1,0),steer)));
-        host.dataset.wheelAngles=wheelGroups.map(w=>((3.6*drive+Math.hypot(radius+w.center.x,w.center.z)*sweep*arc)/w.radius).toFixed(4)).join(',');
+        host.dataset.wheelAngles=wheelGroups.map(w=>((straight*drive+Math.hypot(radius+w.center.x,w.center.z)*sweep*arc)/w.radius).toFixed(4)).join(',');
         host.dataset.heading=angle.toFixed(4);host.dataset.steer=steer.toFixed(4);
         const pulse=(a)=>{const t=end-a;return t<0||t>.16?0:t<.04?t/.04:1-(t-.04)/.12};const intensity=reduced?0:Math.max(pulse(4.6),pulse(4.94));const flash=intensity>0;lamps.forEach(o=>o.material.emissive.setScalar(intensity*8));halos.forEach(h=>{h.visible=flash;h.material.opacity=intensity*.95});host.dataset.headlights=flash?'on':'off';
-        renderer.domElement.style.opacity=String(reduced||manual?1:smooth(end,0,.35)*(1-smooth(end,10.4,11.1)));
+        renderer.domElement.style.opacity=String(reduced||manual?1:smooth(end,0,.35)*(1-smooth(end,12,12.7)));
         host.dataset.travel=distance.toFixed(3);host.dataset.carPosition=car.position.toArray().join(',');
       }
       if(kind==='selection'){
