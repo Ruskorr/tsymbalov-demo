@@ -107,3 +107,37 @@
 
 .mini #root[data-screen=favorites]:has(.empty .catalog-link) .toolbar,.mini #root[data-screen=favorites]:has(.empty .catalog-link) #count,.mini #root[data-screen=favorites]:has(.empty .catalog-link) .chips{display:none}
 .mini #root[data-screen=favorites]:has(.empty .catalog-link) .empty{min-height:clamp(260px,calc(100dvh - 220px),540px);padding:16px 8px}
+
+/* Phone website: two readable direction cards per row with fitted mobile previews. */
+@media(max-width:760px){
+  body:not(.mini) .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+  body:not(.mini) .service-card{min-width:0;padding-bottom:22px}
+  body:not(.mini) .service-card .scene-preview{width:100%;height:auto;min-height:0;aspect-ratio:4/3}
+  body:not(.mini) .service-card .scene-poster{object-fit:contain!important}
+  body:not(.mini) .service-card .vector-poster .blueprint-svg{padding:0}
+  body:not(.mini) .service-card h3{font-size:16px;line-height:1.35;letter-spacing:-.2px;margin:12px 0 8px;gap:6px}
+  body:not(.mini) .service-card p{font-size:14px;line-height:1.55;margin:0}
+  body:not(.mini) #root[data-screen^="service/"]>.section{padding:24px 16px 32px}
+  body:not(.mini) #root[data-screen^="service/"] h1{font-size:30px;line-height:1.2;letter-spacing:-.7px;margin:18px 0 20px}
+  body:not(.mini) #root[data-screen^="service/"] .description{font-size:16px;line-height:1.65}
+  body:not(.mini) #root[data-screen^="service/"] .scene:not([data-scene=sale]){width:100%;height:auto;min-height:0;aspect-ratio:4/3}
+  body:not(.mini) #root[data-screen^="service/"] .vector-detailing,
+  body:not(.mini) #root[data-screen^="service/"] .vector-parts{padding:0}
+  body:not(.mini) #root[data-screen^="service/"] .contact{display:grid;grid-template-columns:1fr;gap:10px;margin:24px 0}
+  body:not(.mini) #root[data-screen^="service/"] .contact>*{min-height:48px;text-align:center;font-size:16px}
+}
+
+/* Mini App phone directions: two cards per row. */
+@media(max-width:760px){
+  .mini .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+  .mini .service-card{min-width:0;padding-bottom:18px}
+  .mini .service-card h3{font-size:16px;line-height:1.35;letter-spacing:-.2px;min-height:44px;margin:12px 0 8px;gap:6px}
+  .mini .service-card p{font-size:14px;line-height:1.55;margin:0}
+}
+
+/* Phone scenes keep their fitted poster until the first correctly sized frame. */
+@media(max-width:760px){
+  body:not(.mini) .scene:not(.scene-ready) canvas,body:not(.mini) .scene:not(.scene-ready) .vector-scene{visibility:hidden}
+  body:not(.mini) .scene-ready .scene-poster{visibility:visible;pointer-events:none}
+  body:not(.mini) #root[data-screen^="service/"]>.fade{animation:none}
+}
