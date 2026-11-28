@@ -111,7 +111,7 @@ export async function mountScene(host,signal){
       if(previousZoom!==undefined&&t<.8&&!reduced)camera.zoom=T.MathUtils.lerp(previousZoom,camera.zoom,smooth(t,0,.8));camera.updateProjectionMatrix();camera.lookAt(target);renderer.render(scene,camera);host.classList.add('scene-ready');
       host.dataset.camera=camera.position.toArray().map(n=>n.toFixed(3)).join(',');
     };
-    if(mini)fit();
+    fit();
     clock=sceneClock(host,{duration,loop:false,draw,signal:controller.signal});
     observer=new ResizeObserver(fit);observer.observe(host);fit();
     const canvas=renderer.domElement;canvas.style.touchAction='pan-y pinch-zoom';
