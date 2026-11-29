@@ -1,0 +1,36 @@
+.theme-comparison{display:none}
+.mini:has(#root[data-screen=catalog]){--cb:#101216;--cs:#1c2027;--ct:#f5f7fa;--cm:#aeb8c7;--cl:#303641;--ca:#6b9dff;background:var(--cb);color:var(--ct);--muted:var(--cm);--panel:var(--cs);--line:var(--cl);color-scheme:dark}
+.mini[data-catalog-theme=light]:has(#root[data-screen=catalog]){--cb:#f4f5f7;--cs:#fff;--ct:#15181e;--cm:#596473;--cl:#dce1e8;--ca:#2459d3;color-scheme:light}
+.mini:has(#root[data-screen=catalog]) header{background:#101216;border-bottom:1px solid #303641;min-height:80px;padding:12px 20px;flex-wrap:nowrap;color:#f5f7fa}
+.mini:has(#root[data-screen=catalog]) .brand img{width:110px;height:48px}
+.mini:has(#root[data-screen=catalog]) .theme-comparison{display:flex;gap:3px;padding:4px;background:#222833;border:1px solid #394252;border-radius:12px}
+.mini .theme-comparison button{padding:9px 10px;min-height:40px;border:0;background:transparent;color:#bfc9d8;border-radius:8px;font-size:12px}
+.mini .theme-comparison button[aria-pressed=true]{background:#2463eb;color:#fff}
+.mini #root[data-screen=catalog]{background:var(--cb)}
+.mini #root[data-screen=catalog]>.section{max-width:1100px;padding:30px 20px 24px}
+.mini #root[data-screen=catalog] .section-head{margin-bottom:24px}
+.mini #root[data-screen=catalog] .section-head .eyebrow{display:block;color:var(--ca);font-size:10px;letter-spacing:2px;margin-bottom:9px}
+.mini #root[data-screen=catalog] .section-head h1{font-size:32px;font-weight:600;letter-spacing:-1px;margin:0}
+.mini #root[data-screen=catalog] .toolbar{gap:10px;margin:0 0 16px}
+.mini #root[data-screen=catalog] input,.mini #root[data-screen=catalog] .sorter summary,.mini #root[data-screen=catalog] button:not(.heart){background:var(--cs);color:var(--ct);border-color:var(--cl);border-radius:12px}
+.mini #root[data-screen=catalog] input::placeholder{color:var(--cm)}
+.mini #root[data-screen=catalog] #search{min-height:50px;padding:14px 16px;font-size:15px}
+.mini #root[data-screen=catalog] .toolbar .filter-toggle,.mini #root[data-screen=catalog] #apply-filters{background:#2463eb;color:#fff;border-color:#2463eb}
+.mini #root[data-screen=catalog] .sorter summary{min-height:46px;padding:13px 12px}
+.mini #root[data-screen=catalog] .sort-options,.mini #root[data-screen=catalog] .parameter-body{background:var(--cs);color:var(--ct);border-color:var(--cl)}
+.mini #root[data-screen=catalog] .grid{gap:16px 12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.mini #root[data-screen=catalog] .card{background:var(--cs);border:1px solid var(--cl);border-radius:16px;padding:0 0 15px;overflow:hidden;box-shadow:0 6px 18px #00000006}
+.mini #root[data-screen=catalog] .card img{aspect-ratio:1.2;border-radius:0;background:var(--cs)}
+.mini #root[data-screen=catalog] .card h3,.mini #root[data-screen=catalog] .card p,.mini #root[data-screen=catalog] .card .price,.mini #root[data-screen=catalog] .card .tag{margin-left:12px;margin-right:12px}
+.mini #root[data-screen=catalog] .card h3{font-size:15px;line-height:1.4;min-height:42px;margin-top:8px;margin-bottom:6px;letter-spacing:-.25px}
+.mini #root[data-screen=catalog] .card p{font-size:12px;line-height:1.6;min-height:39px;margin-top:0;margin-bottom:10px;color:var(--cm)}
+.mini #root[data-screen=catalog] .card .price{display:block;font-size:17px;line-height:1.4;font-weight:600;letter-spacing:-.5px}
+.mini #root[data-screen=catalog] .card .tag{font-size:9px;letter-spacing:.6px;color:var(--ca);margin-top:12px}
+.mini #root[data-screen=catalog] .card .heart{height:34px;width:34px;top:8px;right:8px;font-size:22px;background:#101216d9;border:1px solid #ffffff50}
+.mini #root[data-screen=catalog] .card .heart[aria-pressed=true]{background:#2463eb}
+.mini:has(#root[data-screen=catalog]) .bottom{background:var(--cs);border-color:var(--cl);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:4px;box-shadow:0 -8px 24px #00000008}
+.mini:has(#root[data-screen=catalog]) .bottom a{color:var(--cm);font-size:11px;border-radius:12px}
+.mini:has(#root[data-screen=catalog]) .bottom a.active{background:#2463eb;color:white}
+.mini:has(#root[data-screen=catalog]) :focus-visible{outline:3px solid var(--ca);outline-offset:3px}
+@media(min-width:761px){.mini #root[data-screen=catalog]>.section{padding-top:40px}.mini #root[data-screen=catalog] .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.mini #root[data-screen=catalog] .card h3{font-size:18px}.mini #root[data-screen=catalog] .card .price{font-size:21px}}
+@media(max-width:360px){.mini:has(#root[data-screen=catalog]) header{padding:10px 14px}.mini:has(#root[data-screen=catalog]) .brand img{width:96px}.mini #root[data-screen=catalog]>.section{padding-left:14px;padding-right:14px}.mini #root[data-screen=catalog] .card .price{font-size:15px}}

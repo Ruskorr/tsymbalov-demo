@@ -27,3 +27,5 @@ const sceneFiles=['hero','selection','import','classic','trailer','wheel'].map(i
 for(const file of sceneFiles)await copyFile('assets/scenes/'+file,'dist/assets/scenes/'+file);
 
 await cp('assets/scene-layers','dist/assets/scene-layers',{recursive:true});
+
+await cp('assets/video','dist/assets/video',{recursive:true});
