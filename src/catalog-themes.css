@@ -34,3 +34,15 @@
 .mini:has(#root[data-screen=catalog]) :focus-visible{outline:3px solid var(--ca);outline-offset:3px}
 @media(min-width:761px){.mini #root[data-screen=catalog]>.section{padding-top:40px}.mini #root[data-screen=catalog] .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.mini #root[data-screen=catalog] .card h3{font-size:18px}.mini #root[data-screen=catalog] .card .price{font-size:21px}}
 @media(max-width:360px){.mini:has(#root[data-screen=catalog]) header{padding:10px 14px}.mini:has(#root[data-screen=catalog]) .brand img{width:96px}.mini #root[data-screen=catalog]>.section{padding-left:14px;padding-right:14px}.mini #root[data-screen=catalog] .card .price{font-size:15px}}
+
+/* Persistent Mini App theme, with independently dark illustration stages. */
+.mini header .theme-comparison{display:flex;gap:3px;margin-left:auto}
+.mini[data-catalog-theme=light]{color:#18334d;background:#edf3f8;--muted:#49627a;--line:#c3d3e2;--panel:#e8f0f7;color-scheme:light}
+.mini[data-catalog-theme=light] :is(.description,.eyebrow,.muted,.specs small,.footer-legal,.footer-address,.review-card p,.review-card small){color:#49627a}
+.mini[data-catalog-theme=light] :is(h1,h2,h3,.price,.specs,.footer-phone,#site-footer){color:#18334d}
+.mini[data-catalog-theme=light] #site-footer .footer-brand img{filter:brightness(.18)}
+.mini[data-catalog-theme=light] :is(input,textarea){background:#fff;color:#18334d}
+.mini[data-catalog-theme=light] :is(input,textarea)::placeholder{color:#596b7d}
+.mini .scene{background:#101923!important;color:#edf4ff;isolation:isolate}
+.mini .scene-poster{background:#101923}
+.mini .catalog-feature{color:#edf4ff;color-scheme:dark}
