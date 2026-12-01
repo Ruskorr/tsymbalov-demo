@@ -4244,146 +4244,6 @@
     "sha256": "0d0d70aa8bc71823c1c9dddae5e5f06516db98cd60dde39e5bff5d8443fe3aae"
   },
   {
-    "path": "assets/video/bmw-m5-arrival.mp4",
-    "sha256": "03bd9b89f79988e6234002ef7326999b904f8d2e9ca4f1c25c495160fb8a1f04"
-  },
-  {
-    "path": "assets/video/bmw-m5-cutout.webm",
-    "sha256": "cd96035600901e7a8bbce239fb0421f3121b3d566e9ad28a12063f1c90cb1bcb"
-  },
-  {
-    "path": "assets/video/bmw-m5-still.png",
-    "sha256": "9582315af3e94e63fcaaf050cf874eb0aa4b101d4b8327fbbd64ec73cd0cd406"
-  },
-  {
-    "path": "assets/video/kling-arrival.mp4",
-    "sha256": "27a770ffed6d86da7166b3f5ceb499388fc2dde834b6cb0280b9e14fee335524"
-  },
-  {
-    "path": "assets/video/kling-door/01.webp",
-    "sha256": "4533c70f031d2e340c6966e2baba8a889055fbc0346546cdda90adfe9d01570e"
-  },
-  {
-    "path": "assets/video/kling-door/02.webp",
-    "sha256": "a4d37c6fbab9563a04cb30970f6c4418f60160ab0b548fdc9ec5a0be8b2cee1e"
-  },
-  {
-    "path": "assets/video/kling-door/03.webp",
-    "sha256": "d9c98f3c046570be9d583a0e8ecbdeb602a9f411410fb33535d880b9b0808bd7"
-  },
-  {
-    "path": "assets/video/kling-door/04.webp",
-    "sha256": "7e2e2a3df76150142e2c5ed9fde9d580d871595f1d272429dad1c27ff5aaf90f"
-  },
-  {
-    "path": "assets/video/kling-door/05.webp",
-    "sha256": "dec796aee31a37a41faa429a530678ffd4bcb9a8112f3c8b8bd427f167f959b1"
-  },
-  {
-    "path": "assets/video/kling-door/06.webp",
-    "sha256": "545a15762cd5faf08402baaf1a3aeed1ac3a129140ef68f835ff312fe3976547"
-  },
-  {
-    "path": "assets/video/kling-door/07.webp",
-    "sha256": "6a6e3ef5fdfc9720bba9324493cdeef2365766b657147f2ec7e3d77dbd2f420b"
-  },
-  {
-    "path": "assets/video/kling-door/08.webp",
-    "sha256": "d8748e388b48a3e4d2c3e38e7e688ef639e76956bb2bae6baea8dc3320490cc5"
-  },
-  {
-    "path": "assets/video/kling-door/09.webp",
-    "sha256": "8949add767afd494d810edd843ce7db999209a456415a6ff0c6104c55979b547"
-  },
-  {
-    "path": "assets/video/kling-door/10.webp",
-    "sha256": "d645d250fe5fc34376fa1b15b68291c23f17f6fc0f7fc7978adf9cb89c99a321"
-  },
-  {
-    "path": "assets/video/kling-door/11.webp",
-    "sha256": "d069f7371ebfdf8dff46ae31e08c5609f408a45080e2bca23b82b2314c3b1367"
-  },
-  {
-    "path": "assets/video/kling-door/12.webp",
-    "sha256": "f68eb102e0ffc7c51aacb47216b965c56ba5a3e0275fc0b013b350d11e5576ea"
-  },
-  {
-    "path": "assets/video/kling-door/13.webp",
-    "sha256": "e096aafb64513493e2b652b2454b8f80a66b7bf6de5bffa30fa5a40c5956379f"
-  },
-  {
-    "path": "assets/video/kling-door/14.webp",
-    "sha256": "ffa869c8b5014143ab886f238c9516675fd5c600f45769eaef19582554417062"
-  },
-  {
-    "path": "assets/video/kling-door/15.webp",
-    "sha256": "af81afdd6ef0334654aafae50db2e389749578f8378e75a020622e2219ef0711"
-  },
-  {
-    "path": "assets/video/kling-door/16.webp",
-    "sha256": "df15e98faae14274ff879ed71f8271843e97cc314c64c00fdcf39cd54b620f89"
-  },
-  {
-    "path": "assets/video/kling-door/17.webp",
-    "sha256": "53867e940f2f40f6f124db25c99039c5fb27fd981115dd779b39c91aa05f4ac8"
-  },
-  {
-    "path": "assets/video/kling-door/18.webp",
-    "sha256": "5cace2d5c503fd096778655214570f07d9aa246b5d49b913469e5886e0863554"
-  },
-  {
-    "path": "assets/video/kling-door/19.webp",
-    "sha256": "d5affc74423c045dddd5d648a0a94a6081c97c6d14e534b93db605e712aa9d53"
-  },
-  {
-    "path": "assets/video/kling-door/20.webp",
-    "sha256": "dadf549f8e4212762900bca5741a831ef863eeb0b7247678f159ad19fcb4c012"
-  },
-  {
-    "path": "assets/video/kling-door/21.webp",
-    "sha256": "75acf683b8b50542136007255e71c402acf8e77e3d2062b71b9d4669bd8fd333"
-  },
-  {
-    "path": "assets/video/kling-door/22.webp",
-    "sha256": "8155ca03b766a493a0a80583109b6ae9d9b8771903bda9d80d45b7fec66ab078"
-  },
-  {
-    "path": "assets/video/kling-door/23.webp",
-    "sha256": "f1afcaae1030512b0d9fbd23a00ed392ecfd6ab99d0ae75382e68f067e8828d0"
-  },
-  {
-    "path": "assets/video/kling-door/24.webp",
-    "sha256": "49c107930a948977f56485470d6ef46530a456d5dfbb6f3fa3d742485e3f9f69"
-  },
-  {
-    "path": "assets/video/kling-door/25.webp",
-    "sha256": "23176c1d37ed379a7e9b0e2e8f70e01516306bd243891770acf435f8456e20aa"
-  },
-  {
-    "path": "assets/video/kling-wheels.mp4",
-    "sha256": "7e36879ac3119d6ab5769a179171f88708ba16dbd5e239ab699c2de300483ed3"
-  },
-  {
-    "path": "assets/video/porsche-arrival-poster.webp",
-    "sha256": "be54e756355f06fb73eb0d8cebbc6bba6320b859fbcffb247ffdd258d1dc1566"
-  },
-  {
-    "path": "assets/video/porsche-arrival.mp4",
-    "sha256": "38749395ce882cc7e9599b300083390951abb88ba14bd2c4c726d259607249d4"
-  },
-  {
-    "path": "assets/video/porsche-door-close.mp4",
-    "sha256": "50363841ec856018b75f03dc0db774ff90495abf78af6c4e43f58c5571ec0a1a"
-  },
-  {
-    "path": "assets/video/porsche-door-open.mp4",
-    "sha256": "539b1ed3f70310eaff7d19ca4d63faa3d531ce21b7ebd3cc5f0f4e3b6175b7be"
-  },
-  {
-    "path": "assets/video/porsche-door-open.webp",
-    "sha256": "ea169cfef2a9656256f4c9ce3365f3270e56160617f180ff19997c1f79eb0dec"
-  },
-  {
     "path": "data/company.json",
     "sha256": "5d8198cd327c0aaa6bf49231445afedc0c2b414bf229336da012547f94fc0bd7"
   },
@@ -4486,5 +4346,13 @@
   {
     "path": "assets/brand/wordmark.png",
     "added": "stage1"
+  },
+  {
+    "path": "assets/video/porsche-banner-source.mp4",
+    "added": "stage3"
+  },
+  {
+    "path": "assets/video/porsche-banner-poster.webp",
+    "added": "stage3"
   }
 ]

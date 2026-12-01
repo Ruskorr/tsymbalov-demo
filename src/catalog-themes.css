@@ -46,3 +46,15 @@
 .mini .scene{background:#101923!important;color:#edf4ff;isolation:isolate}
 .mini .scene-poster{background:#101923}
 .mini .catalog-feature{color:#edf4ff;color-scheme:dark}
+/* The supplied film and its final frame share one quiet banner in both themes. */
+body.mini .catalog-feature{background:linear-gradient(110deg,#091321,#223349)!important;color:#edf4ff!important}
+body.mini .catalog-feature .banner-film{position:relative;aspect-ratio:1284/724;height:auto;min-height:0;overflow:visible}
+.banner-film video{display:block;width:100%;height:auto;aspect-ratio:1284/724;object-fit:contain;mask-image:linear-gradient(to bottom,transparent,#000 7%,#000 94%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 7%,#000 94%,transparent)}
+.banner-headlamps{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0}
+body.mini .catalog-feature .feature-copy h2{font-size:27px;color:#edf4ff!important}body.mini .catalog-feature .feature-copy h2 span{font-size:16px;color:#bcc8d8!important}
+body.mini .catalog-feature .feature-bottom strong{font-size:23px;color:#edf4ff!important}
+body.mini .catalog-feature .feature-bottom a{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:10px 0!important;font-size:16px;color:#edf4ff!important}
+
+body.mini .catalog-feature .banner-film video{position:relative;inset:auto;transform:none;visibility:visible;aspect-ratio:1284/724;mask-image:linear-gradient(to bottom,transparent,#000 7%,#000 94%,transparent);mask-composite:add}
+
+.mini[data-catalog-theme=light] :is(.review blockquote,.review small,.review a,.review-head span){color:#49627a}

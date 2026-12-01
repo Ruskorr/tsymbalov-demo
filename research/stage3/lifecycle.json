@@ -1,0 +1,48 @@
+[
+  {
+    "bannerReturnTime": 4.996667,
+    "end": 5.041667
+  },
+  {
+    "mode": "/",
+    "kind": "selection",
+    "coldMs": 1867,
+    "repeatMs": 1287,
+    "liveTime": "1.77"
+  },
+  {
+    "mode": "/",
+    "kind": "import",
+    "coldMs": 1260,
+    "repeatMs": 1044,
+    "liveTime": "1.60"
+  },
+  {
+    "mode": "/",
+    "kind": "classic",
+    "coldMs": 1336,
+    "repeatMs": 951,
+    "liveTime": "1.60"
+  },
+  {
+    "mode": "/app/",
+    "kind": "selection",
+    "coldMs": 1775,
+    "repeatMs": 1231,
+    "liveTime": "1.98"
+  },
+  {
+    "mode": "/app/",
+    "kind": "import",
+    "coldMs": 1109,
+    "repeatMs": 1013,
+    "liveTime": "1.60"
+  },
+  {
+    "mode": "/app/",
+    "kind": "classic",
+    "coldMs": 984,
+    "repeatMs": 953,
+    "liveTime": "1.62"
+  }
+]

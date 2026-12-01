@@ -10,7 +10,7 @@ export function disposeObject(object) {
 }
 const modelBuffers=new Map();
 export async function loadSceneModel(id,signal) {
-  const mini=document.body.classList.contains('mini');
+  const mini=true; // Bounded compressed-resource cache also benefits repeat website visits.
   let buffer=mini?modelBuffers.get(id):null;
   if(buffer){modelBuffers.delete(id);modelBuffers.set(id,buffer)}
   else {const response=await fetch(`/assets/scenes/${id}-model.glb.gz`,{signal});if(!response.ok)throw Error('Model unavailable');buffer=await response.arrayBuffer();

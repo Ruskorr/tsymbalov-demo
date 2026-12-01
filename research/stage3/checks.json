@@ -1,0 +1,53 @@
+[
+  {
+    "width": 360,
+    "video": {
+      "time": 5.041667,
+      "duration": 5.041667,
+      "paused": true
+    }
+  },
+  {
+    "width": 360,
+    "canvas": {
+      "w": 820,
+      "css": 328,
+      "h": 615,
+      "ready": true
+    }
+  },
+  {
+    "width": 390,
+    "video": {
+      "time": 5.041667,
+      "duration": 5.041667,
+      "paused": true
+    }
+  },
+  {
+    "width": 390,
+    "canvas": {
+      "w": 895,
+      "css": 358,
+      "h": 672,
+      "ready": true
+    }
+  },
+  {
+    "width": 430,
+    "video": {
+      "time": 5.041667,
+      "duration": 5.041667,
+      "paused": true
+    }
+  },
+  {
+    "width": 430,
+    "canvas": {
+      "w": 995,
+      "css": 398,
+      "h": 747,
+      "ready": true
+    }
+  }
+]

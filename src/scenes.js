@@ -16,7 +16,7 @@ export async function mountScene(host,signal){
   let cleanup=()=>{dead=true;controller.abort()};
   const abort=()=>cleanup();signal?.addEventListener('abort',abort,{once:true});
   try {
-    renderer=new T.WebGLRenderer({alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setClearColor(0,0);renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;host.append(renderer.domElement);
+    renderer=new T.WebGLRenderer({alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,matchMedia('(max-width:760px)').matches?2.5:1.5));renderer.setClearColor(0,0);renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;host.append(renderer.domElement);
     const camera=kind==='hero'?new T.PerspectiveCamera(20,1,.1,100):new T.OrthographicCamera(-4,4,3,-3,.1,100);
     const ambient=new T.HemisphereLight(0xc7e5fa,0x142638,1.5);scene.add(ambient);
     const key=new T.DirectionalLight(0xe7f0fa,2.3);key.position.set(4,7,5);scene.add(key);
@@ -79,7 +79,7 @@ export async function mountScene(host,signal){
         const joinX=-.4-arcX,joinZ=-arcZ;
         car.position.set(joinX-Math.sin(heading)*straight*(1-drive)+radius*(Math.cos(angle)-Math.cos(heading)),0,joinZ-Math.cos(heading)*straight*(1-drive)+radius*(Math.sin(heading)-Math.sin(angle)));
         car.rotation.y=angle;
-        camera.position.set(4.6,1.65,9);target.set(-.25,.7,0);
+        camera.position.set(4.6,1.65,9);target.set(matchMedia('(max-width:760px)').matches?-.4:-.25,.7,0);
         const steer=-.22*smooth(distanceTotal,straight-.06,straight+.12),distance=straight*drive+radius*sweep*arc;
         wheelGroups.forEach(w=>{const arcRadius=Math.hypot(radius+w.center.x,w.center.z);const travel=straight*drive+arcRadius*sweep*arc;w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(1,0,0),travel/w.radius));});
         steering.forEach(w=>w.object.quaternion.copy(w.base).multiply(new T.Quaternion().setFromAxisAngle(vector(0,1,0),steer)));
