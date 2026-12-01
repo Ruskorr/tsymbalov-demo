@@ -54,7 +54,7 @@ $('.brand').addEventListener('click',()=>{scrollTo(0,0);const b=$('.brand');b.cl
 
 if(!mini){
  const header=document.querySelector('header'),menu=document.createElement('dialog'),toggle=document.createElement('button');
- toggle.className='mobile-menu-toggle';toggle.type='button';toggle.textContent='Меню';toggle.setAttribute('aria-haspopup','dialog');toggle.setAttribute('aria-controls','mobile-menu');toggle.setAttribute('aria-expanded','false');
+ toggle.className='mobile-menu-toggle';toggle.type='button';toggle.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>';toggle.setAttribute('aria-label','Открыть меню');toggle.setAttribute('aria-haspopup','dialog');toggle.setAttribute('aria-controls','mobile-menu');toggle.setAttribute('aria-expanded','false');
  menu.id='mobile-menu';menu.className='mobile-menu';menu.setAttribute('aria-label','Разделы сайта');menu.innerHTML='<button class="menu-close" aria-label="Закрыть меню">×</button><nav>'+header.querySelector('nav').innerHTML+'</nav>';
  header.append(toggle);document.body.append(menu);let scroll=0;toggle.onclick=()=>{scroll=window.scrollY;menu.showModal();document.body.classList.add('menu-open');toggle.setAttribute('aria-expanded','true')};const close=()=>menu.close();menu.querySelector('button').onclick=close;menu.addEventListener('click',e=>{if(e.target===menu||e.target.closest('a'))close()});menu.addEventListener('close',()=>{document.body.classList.remove('menu-open');toggle.setAttribute('aria-expanded','false');toggle.focus()});window.addEventListener('hashchange',()=>{if(menu.open)close()});
 }
