@@ -64,6 +64,13 @@ body.mini .catalog-feature .banner-film{aspect-ratio:1284/560;overflow:hidden;wi
 body.mini .catalog-feature .banner-film video{position:absolute;top:-17.857%;left:0;width:100%;height:auto;mask-image:linear-gradient(transparent,#000 17%,#000 83%,transparent 93%)}
 .banner-film .banner-headlamps{top:-17.857%;height:129.286%}
 body.mini .catalog-feature .feature-copy h2{font-size:23px!important}body.mini .catalog-feature .feature-copy h2 span{font-size:14px!important}body.mini .catalog-feature .feature-bottom strong{font-size:20px!important}.feature-bottom a svg{vertical-align:middle;margin-left:4px}
-.hot-offer{display:flex;align-items:center;gap:8px}.hot-offer .offer-flame{width:18px;height:23px;animation:offer-warmth 2.4s ease-in-out infinite}@keyframes offer-warmth{50%{opacity:.7;transform:scale(.92)}}
+.hot-offer{display:flex;align-items:center;gap:8px}.hot-offer .offer-flame{width:18px;height:23px;animation:offer-warmth 2.4s ease-in-out infinite}@keyframes offer-warmth{50%{opacity:1;transform:scale(1.055)}}
 
 body.mini .catalog-feature .banner-film{mask-image:linear-gradient(transparent,#000 9%,#000 90%,transparent),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-composite:intersect}.mini[data-catalog-theme=light] .themed-drawing .drawing-group{fill-opacity:1}
+
+.hot-offer .offer-flame{opacity:1;flex:0 0 18px;align-self:center;filter:drop-shadow(0 0 4px #ffad5866)}
+body.mini .catalog-feature .feature-bottom a{display:inline-flex;align-items:center;justify-content:flex-end;gap:7px;margin-left:auto;white-space:nowrap;flex:none!important}
+body.mini .catalog-feature .feature-bottom a svg{margin:0;width:18px;height:18px;flex:none}
+body.mini .catalog-feature .feature-copy h2{font-size:21px!important}body.mini .catalog-feature .feature-copy h2 span{font-size:13px!important}body.mini .catalog-feature .feature-bottom strong{font-size:18px!important}
+body.mini .catalog-feature .banner-film video{width:106%;max-width:none;left:-3%;top:-21.74%}
+.banner-film .banner-headlamps{width:106%;max-width:none;left:-3%;height:137.04%;top:-21.74%}
