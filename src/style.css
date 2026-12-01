@@ -320,10 +320,10 @@ body .floating-menu .menu-close{top:10px;right:16px;width:48px;height:48px;paddi
 body header button.mobile-menu-toggle,body dialog.floating-menu button.menu-close{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-radius:0!important}
 
 /* Desktop navigation and direction cards: paint-only hover feedback. */
-body:not(.mini) header nav a{text-decoration:none!important;border-bottom:0;transition:transform .22s ease,color .22s ease,background .22s ease,box-shadow .22s ease;border-radius:8px}
+body:not(.mini) header nav a{text-decoration:none!important;border-bottom:0;transition:transform .22s ease;background:transparent;box-shadow:none}
 body:not(.mini) header nav a:hover,body:not(.mini) header nav a:active{text-decoration:none!important}
 @media(hover:hover) and (pointer:fine){
- body:not(.mini) header nav a:hover{transform:scale(1.055);background:#a9c9ee12;box-shadow:0 0 16px #a9c9ee18,inset 0 0 0 1px #d9eaff28}
+ body:not(.mini) header nav a:hover{transform:scale(1.055);background:transparent;box-shadow:none;color:inherit}
  body:not(.mini) .service-card{border-radius:8px;transition:transform .22s ease,box-shadow .22s ease}
  body:not(.mini) .service-card:hover{transform:scale(1.025);box-shadow:0 0 0 1px #b4d2ef55,0 6px 24px #a9c9ee13}
 }
