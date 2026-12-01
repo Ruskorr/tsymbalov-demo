@@ -1,0 +1,32 @@
+[
+  {
+    "name": "src/main.js",
+    "status": 403,
+    "equal": false
+  },
+  {
+    "name": "src/style.css",
+    "status": 403,
+    "equal": false
+  },
+  {
+    "name": "src/scenes.js",
+    "status": 403,
+    "equal": false
+  },
+  {
+    "name": "src/catalog-themes.css",
+    "status": 403,
+    "equal": false
+  },
+  {
+    "name": "src/catalog-feature.js",
+    "status": 403,
+    "equal": false
+  },
+  {
+    "name": "data/ui-catalog.json",
+    "status": 403,
+    "equal": false
+  }
+]

@@ -25,7 +25,7 @@ export async function mountSVGScene(host,signal) {
     const starts=[.6,4.1,8.1],ends=[3.2,7.5,9.2],boxes=[...layer.querySelectorAll('.chat-message')];
     draw=(t,{reduced})=>{const fade=reduced?1:t<12?1:1-smooth((t-12)/1.2);boxes.forEach((b,i)=>{const progress=reduced?1:clamp((t-starts[i])/(ends[i]-starts[i]));b.style.opacity=String((t<starts[i]&&!reduced?0:1)*fade);b.style.transform=`translateY(${(1-smooth(progress*4))*6}px)`;b.querySelector('.message-typed').textContent=messages[i][0].slice(0,Math.floor(messages[i][0].length*progress));b.querySelector('.message-meta').style.opacity=progress>=1?'1':'0';});};
   }
-  const mini=!!host.closest('.mini');
+  const mini=!!host.closest('.mini')||matchMedia('(max-width:760px)').matches;
   if(mini){await Promise.all([...layer.querySelectorAll('image')].map(async e=>{const img=new Image();img.src=e.getAttribute('href');try{await img.decode()}catch{}}));if(signal?.aborted){if(outside)document.removeEventListener('pointerdown',outside);layer.remove();return ()=>{}}}
   const render=mini?(t,state)=>{draw(t,state);host.classList.add('scene-ready')}:draw;
   const clock=sceneClock(host,{duration,loop,draw:render,signal});
