@@ -298,3 +298,15 @@ body:not(.mini) .featured-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap
 @media(prefers-reduced-motion:reduce){.mobile-menu{animation:none}body:not(.mini) header nav a,body:not(.mini) .service-card{transition:none}}
 
 body .mobile-menu-toggle{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;width:48px;height:48px;padding:12px!important}body .mobile-menu-toggle svg{width:24px;height:24px}body[data-catalog-theme=light] #root .card .tag{color:#245b96}
+
+/* Floating website navigation: each link owns its surface. */
+.floating-menu{inset:0 0 auto auto;width:min(78vw,290px);height:auto;padding:72px 16px 16px;margin:0;background:transparent;border:0;box-shadow:none;overflow:visible;animation:none}
+.floating-menu::backdrop{background:#0003;backdrop-filter:none}
+.floating-menu nav{margin:0;gap:8px}.floating-menu nav a{padding:13px 18px;border:1px solid #adcae91c;border-radius:10px;background:#14253bdb;backdrop-filter:blur(14px);animation:menu-item-in .22s ease both}
+.floating-menu nav a:nth-child(2){animation-delay:35ms}.floating-menu nav a:nth-child(3){animation-delay:70ms}.floating-menu nav a:nth-child(4){animation-delay:105ms}
+body .floating-menu .menu-close{top:10px;right:16px;width:48px;height:48px;padding:12px;background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}.menu-close svg{width:24px;height:24px}
+.floating-menu.closing nav a{animation:menu-item-out .16s ease both;animation-delay:0ms}
+@keyframes menu-item-in{from{opacity:0;transform:translateY(-9px)}to{opacity:1;transform:none}}@keyframes menu-item-out{to{opacity:0;transform:translateY(-6px)}}
+@media(max-width:760px){body:not(.mini) .hero .brand-heading{width:96%;margin-bottom:26px}body:not(.mini) .hero{gap:0;padding-bottom:24px}body:not(.mini) .hero p{margin-bottom:0}body:not(.mini) .hero .scene{height:285px;margin-top:-12px}}
+.mini[data-catalog-theme=light] :is(.socials a,.socials a svg,#site-footer a){color:#173e63!important}
+.mini :is(.scene-kind-sale,.scene-kind-detailing,.scene-kind-parts),.mini :is(.scene-kind-sale,.scene-kind-detailing,.scene-kind-parts) .scene-poster{background:transparent!important;border:0!important}
