@@ -4482,5 +4482,9 @@
   {
     "path": "src/vendor/three.module.js",
     "sha256": "ff29585116898cc56ddeb871764f2c8edf02cc2ca5b7521056f332d11053b799"
+  },
+  {
+    "path": "assets/brand/wordmark.png",
+    "added": "stage1"
   }
 ]
