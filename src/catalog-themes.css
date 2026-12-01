@@ -74,3 +74,9 @@ body.mini .catalog-feature .feature-bottom a svg{margin:0;width:18px;height:18px
 body.mini .catalog-feature .feature-copy h2{font-size:21px!important}body.mini .catalog-feature .feature-copy h2 span{font-size:13px!important}body.mini .catalog-feature .feature-bottom strong{font-size:18px!important}
 body.mini .catalog-feature .banner-film video{width:106%;max-width:none;left:-3%;top:-21.74%}
 .banner-film .banner-headlamps{width:106%;max-width:none;left:-3%;height:137.04%;top:-21.74%}
+
+/* Light page ambience only. Dark Mini App and scene surfaces stay unchanged. */
+body.mini[data-catalog-theme=light],body.mini[data-catalog-theme=light]:has(#root[data-screen=catalog]){background:radial-gradient(ellipse at 8% 12%,#ffffffb8,transparent 58%),radial-gradient(ellipse at 92% 70%,#dcebf87a,transparent 62%),linear-gradient(145deg,#f3f7fb,#edf3f8 55%,#f7faff);background-attachment:fixed}
+/* Video edge colours sampled from the supplied clip; no blur on the film. */
+body.mini .catalog-feature{background:linear-gradient(105deg,#071120 0%,#142336 48%,#24364d 100%)!important}
+body.mini .catalog-feature .banner-film{mask-image:linear-gradient(transparent,#000 15%,#000 92%,transparent),linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}
