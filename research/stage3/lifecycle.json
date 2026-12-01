@@ -6,43 +6,43 @@
   {
     "mode": "/",
     "kind": "selection",
-    "coldMs": 1867,
-    "repeatMs": 1287,
-    "liveTime": "1.77"
+    "coldMs": 1811,
+    "repeatMs": 1303,
+    "liveTime": "1.75"
   },
   {
     "mode": "/",
     "kind": "import",
-    "coldMs": 1260,
-    "repeatMs": 1044,
-    "liveTime": "1.60"
+    "coldMs": 1324,
+    "repeatMs": 1003,
+    "liveTime": "1.62"
   },
   {
     "mode": "/",
     "kind": "classic",
-    "coldMs": 1336,
-    "repeatMs": 951,
-    "liveTime": "1.60"
+    "coldMs": 1339,
+    "repeatMs": 970,
+    "liveTime": "1.62"
   },
   {
     "mode": "/app/",
     "kind": "selection",
-    "coldMs": 1775,
-    "repeatMs": 1231,
+    "coldMs": 1809,
+    "repeatMs": 1274,
     "liveTime": "1.98"
   },
   {
     "mode": "/app/",
     "kind": "import",
-    "coldMs": 1109,
-    "repeatMs": 1013,
-    "liveTime": "1.60"
+    "coldMs": 1487,
+    "repeatMs": 1060,
+    "liveTime": "1.98"
   },
   {
     "mode": "/app/",
     "kind": "classic",
-    "coldMs": 984,
-    "repeatMs": 953,
-    "liveTime": "1.62"
+    "coldMs": 1035,
+    "repeatMs": 968,
+    "liveTime": "1.60"
   }
 ]
