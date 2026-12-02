@@ -1,13 +1,15 @@
 /* Loaded by index.html only; Mini App keeps its own theme and layout. */
 body:not(.mini) header > nav{margin-left:auto}
-body .site-theme-toggle{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;padding:10px;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:50%!important;color:inherit!important}
+body:not(.mini) header button.site-theme-toggle,body:not(.mini) header button.site-theme-toggle:hover,body:not(.mini) header button.site-theme-toggle:active{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;padding:10px;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;color:#edf4ff!important}
+body:not(.mini) dialog.floating-menu button.menu-close{color:#edf4ff!important}
+body:not(.mini) dialog.floating-menu button.menu-close:focus-visible{outline:2px solid #d9e7ff;outline-offset:4px}
 .site-theme-toggle svg{width:23px;height:23px}
 .site-theme-toggle:focus:not(:focus-visible){outline:none}
 body:not(.mini) #root[data-screen=home] .home-title{font-family:Manrope,sans-serif;font-size:inherit;line-height:1;margin:0 0 28px;width:100%;max-width:620px}
 .accessible-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .home-wordmark{display:block;width:100%;height:auto;overflow:visible}
 /* A self-contained dark hero prevents theme changes from affecting Porsche. */
-body:not(.mini) .hero{color:#edf0f4;color-scheme:dark;--silver:#d9e0e8;--muted:#a2aab5;background:radial-gradient(ellipse at 60% 20%,#282b3080,transparent 70%),linear-gradient(110deg,#0e1319,#182330);padding-top:28px;padding-bottom:28px;min-height:0}
+body:not(.mini) .hero{max-width:none;width:100%;margin:0;padding-inline:max(4vw,calc((100% - 1728px)/2 + 4vw));color:#edf0f4;color-scheme:dark;--silver:#d9e0e8;--muted:#a2aab5;background:radial-gradient(ellipse at 60% 20%,#282b3080,transparent 70%),linear-gradient(110deg,#0e1319,#182330);padding-top:28px;padding-bottom:28px;min-height:0}
 body:not(.mini) #root[data-screen=home] .home-lead{color:#d9e0e8}
 body:not(.mini) #root[data-screen=home] .home-description{color:#b6bfca;max-width:34em}
 body:not(.mini) .scene:not(.scene-kind-hero){background:#101923!important;color:#edf4ff;color-scheme:dark;--muted:#a2aab5;--glass-ink:#edf4ff}
@@ -20,8 +22,10 @@ html[data-site-theme=light] body{
  --glass-surface:linear-gradient(135deg,#ffffffed,#dbe8f3aa);--glass-line:#6886a64d;--glass-ink:#18334d;--glass-muted:#49627a;--glass-shadow:0 8px 24px #23436412,inset 0 1px 0 #ffffff;--glass-active:linear-gradient(135deg,#b2d2f1e6,#86b4e4a6);
  --control-bg:linear-gradient(135deg,#f7fbff,#e3edf6);--control-hover:linear-gradient(135deg,#e4f0fc,#d3e3f2);--control-border:#6987a54d;--control-selected:#4c7da5aa;
 }
-html[data-site-theme=light] header{background:#f0f6fb;border-color:var(--line);color:#18334d}
-html[data-site-theme=light] :is(header .brand img,.footer-brand img){filter:brightness(.18)}
+body:not(.mini) header{background:#101318;border-color:#303740;color:#edf4ff;color-scheme:dark;--glass-ink:#edf4ff}
+body:not(.mini) header .brand img{filter:none}
+body:not(.mini) header :focus-visible{outline:2px solid #d9e7ff;outline-offset:4px}
+html[data-site-theme=light] .footer-brand img{filter:brightness(.18)}
 html[data-site-theme=light] :is(.description,.eyebrow,.muted,.specs small,.footer-email,.footer-address,.footer-legal,.review blockquote,.review small,.review a,.review-head span,.empty p){color:#49627a}
 html[data-site-theme=light] :is(.socials,.socials a,.footer-route,.catalog-link,.video-strip h3){color:#173e63}
 html[data-site-theme=light] #site-footer{color:#18334d;border-color:var(--line)}
