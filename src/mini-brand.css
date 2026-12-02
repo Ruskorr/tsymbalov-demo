@@ -49,11 +49,13 @@ body.mini :is(input,textarea){background:var(--mb-surface);color:var(--mb-text);
 body.mini :is(input,textarea)::placeholder{color:var(--mb-muted)}
 body.mini #root[data-screen] .filter-actions button,body.mini .contact :is(a,button),body.mini .empty .button{font-family:MiniMagistral,Arial,sans-serif;font-style:italic;font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.2px}
 body.mini #root[data-screen] #apply-filters,body.mini .contact button[data-request]{background:var(--mb-text)!important;color:var(--mb-bg)!important;border-color:var(--mb-text)!important}
-body.mini #root[data-screen] .service-grid{grid-template-columns:1fr;gap:24px}
+body.mini #root[data-screen] .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}
 body.mini #root[data-screen] .service-card{border:1px solid var(--mb-line);border-radius:3px;padding:0 0 18px;background:var(--mb-surface);overflow:hidden}
-body.mini #root[data-screen] .service-card :is(h3,p){margin-left:14px;margin-right:14px}
-body.mini #root[data-screen] .service-card h3{font-size:21px;margin-top:18px;margin-bottom:10px}
-body.mini #root[data-screen] .service-card p{font-size:15px;line-height:1.65;color:var(--mb-muted);margin-bottom:0}
+body.mini #root[data-screen] .service-card :is(h3,p){margin-left:10px;margin-right:10px}
+body.mini #root[data-screen] .service-card h3{position:relative;display:block;font-size:clamp(14px,3.85vw,17px);line-height:1.25;margin-top:12px;margin-bottom:8px;padding-right:0;overflow-wrap:anywhere}
+body.mini #root[data-screen] .service-card h3>span{display:none}
+body.mini #root[data-screen] .service-card h3 .link-icon{width:14px;height:14px}
+body.mini #root[data-screen] .service-card p{font-size:13px;line-height:1.6;color:var(--mb-muted);margin-bottom:0}
 /* Scene backgrounds, art, cameras and live typography are deliberately unchanged. */
 body.mini .scene{font-family:Manrope,'Segoe UI',sans-serif;line-height:normal}
 body.mini #root[data-screen] .specs{margin:22px 0;color:var(--mb-text)}
@@ -84,5 +86,16 @@ body.mini #root[data-screen] .catalog-feature .feature-copy h2{font-size:21px!im
 body.mini #root[data-screen] .catalog-feature .feature-copy h2 span{font-family:MiniRoboto,sans-serif;font-style:normal;text-transform:none;font-size:13px!important}
 body.mini #root[data-screen] .catalog-feature .feature-bottom strong{font-family:MiniMagistral,sans-serif;font-style:italic;font-size:19px!important}
 body.mini #root[data-screen] .catalog-feature .feature-bottom a{font-family:MiniRoboto,sans-serif;font-style:normal;border-radius:0!important}
-@media(min-width:761px){body.mini #root[data-screen] .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}body.mini #root[data-screen]>.section{padding:36px 24px}body.mini #root[data-screen] .card h3{font-size:20px;min-height:2.46em}body.mini #root[data-screen] .card .price{font-size:23px}body.mini #root[data-screen] .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.mini .bottom{left:50%;right:auto;width:min(100%,1180px);transform:translateX(-50%)}body.mini .bottom a{font-size:14px!important}}
+@media(min-width:761px){body.mini #root[data-screen] .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}body.mini #root[data-screen]>.section{padding:36px 24px}body.mini #root[data-screen] .card h3{font-size:20px;min-height:2.46em}body.mini #root[data-screen] .card .price{font-size:23px}body.mini #root[data-screen] .service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}body.mini .bottom{left:50%;right:auto;width:min(100%,1180px);transform:translateX(-50%)}body.mini .bottom a{font-size:14px!important}}
 @media(prefers-reduced-motion:reduce){body.mini :is(button,.card,.service-card){transition:none!important}}
+
+/* Let the entire price remain readable, including the non-numeric label. */
+body.mini #root[data-screen] .card .price{white-space:normal;overflow-wrap:anywhere;min-width:0}
+body.mini #root[data-screen] .card .price-on-request{font-size:15px;line-height:1.35;letter-spacing:0}
+body.mini #root[data-screen] .card h3{overflow-wrap:anywhere}
+/* Only the painted backing is slanted. The rectangular hit area and focus remain. */
+body.mini #root[data-screen] :is(#apply-filters,.contact button[data-request],.empty .catalog-link),body.mini #site-footer .contact button[data-request]{position:relative;isolation:isolate;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-height:48px;padding:13px 22px;color:var(--mb-bg)!important;overflow:visible;white-space:normal;line-height:1.35}
+body.mini #root[data-screen] :is(#apply-filters,.contact button[data-request],.empty .catalog-link)::before,body.mini #site-footer .contact button[data-request]::before{content:'';display:block!important;position:absolute;inset:0;width:auto;height:auto;border:0;border-radius:0;transform:none!important;z-index:-1;background:var(--mb-text);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);pointer-events:none}
+body.mini #root[data-screen] :is(#apply-filters,.contact button[data-request],.empty .catalog-link):hover::before,body.mini #site-footer .contact button[data-request]:hover::before{background:var(--mb-accent)}
+body.mini #root[data-screen] :is(#apply-filters,.contact button[data-request],.empty .catalog-link):focus-visible,body.mini #site-footer .contact button[data-request]:focus-visible{outline:2px solid var(--mb-accent);outline-offset:4px}
+@media(min-width:761px){body.mini #root[data-screen] .service-card h3{font-size:20px}body.mini #root[data-screen] .service-card p{font-size:15px}body.mini #root[data-screen] .card .price-on-request{font-size:18px}}

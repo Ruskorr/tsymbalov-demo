@@ -1,0 +1,94 @@
+{
+  "checks": [
+    {
+      "width": 360,
+      "theme": "dark",
+      "columns": 2,
+      "pricesFit": true,
+      "namesFit": true,
+      "serviceForm": true,
+      "favorites": true,
+      "filters": true,
+      "focus": true
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "columns": 2,
+      "pricesFit": true,
+      "namesFit": true,
+      "serviceForm": true,
+      "favorites": true,
+      "filters": true,
+      "focus": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "columns": 2,
+      "pricesFit": true,
+      "namesFit": true,
+      "serviceForm": true,
+      "favorites": true,
+      "filters": true,
+      "focus": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "columns": 2,
+      "pricesFit": true,
+      "namesFit": true,
+      "serviceForm": true,
+      "favorites": true,
+      "filters": true,
+      "focus": true
+    },
+    {
+      "width": 430,
+      "theme": "dark",
+      "columns": 2,
+      "pricesFit": true,
+      "namesFit": true,
+      "serviceForm": true,
+      "favorites": true,
+      "filters": true,
+      "focus": true
+    },
+    {
+      "width": 430,
+      "theme": "light",
+      "columns": 2,
+      "pricesFit": true,
+      "namesFit": true,
+      "serviceForm": true,
+      "favorites": true,
+      "filters": true,
+      "focus": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "columns": 3,
+      "pricesFit": true,
+      "namesFit": true,
+      "serviceForm": true,
+      "favorites": true,
+      "filters": true,
+      "focus": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "columns": 3,
+      "pricesFit": true,
+      "namesFit": true,
+      "serviceForm": true,
+      "favorites": true,
+      "filters": true,
+      "focus": true
+    }
+  ],
+  "errors": [],
+  "websiteUnchanged": true
+}
