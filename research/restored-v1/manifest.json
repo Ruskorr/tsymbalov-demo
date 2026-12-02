@@ -4354,5 +4354,14 @@
   {
     "path": "assets/video/porsche-banner-poster.webp",
     "added": "stage3"
+  },
+  {
+    "path": "src/home-reveal.js"
+  },
+  {
+    "path": "assets/fonts/unbounded-variable.ttf"
+  },
+  {
+    "path": "assets/fonts/Unbounded-OFL.txt"
   }
 ]

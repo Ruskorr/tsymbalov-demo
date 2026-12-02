@@ -1,0 +1,49 @@
+{
+  "out": [
+    {
+      "width": 360,
+      "font": true,
+      "overflow": false,
+      "scrollBothWays": true,
+      "returnHome": true
+    },
+    {
+      "width": 390,
+      "font": true,
+      "overflow": false,
+      "scrollBothWays": true,
+      "returnHome": true
+    },
+    {
+      "width": 430,
+      "font": true,
+      "overflow": false,
+      "scrollBothWays": true,
+      "returnHome": true
+    },
+    {
+      "width": 1366,
+      "font": true,
+      "overflow": false,
+      "scrollBothWays": true,
+      "returnHome": true
+    },
+    {
+      "width": 1440,
+      "font": true,
+      "overflow": false,
+      "scrollBothWays": true,
+      "returnHome": true
+    },
+    {
+      "mini": "light",
+      "homeTitleAbsent": true
+    },
+    {
+      "mini": "dark",
+      "homeTitleAbsent": true
+    }
+  ],
+  "errors": [],
+  "reducedMotion": true
+}

@@ -327,3 +327,16 @@ body:not(.mini) header nav a:hover,body:not(.mini) header nav a:active{text-deco
  body:not(.mini) .service-card{border-radius:8px;transition:transform .22s ease,box-shadow .22s ease}
  body:not(.mini) .service-card:hover{transform:scale(1.025);box-shadow:0 0 0 1px #b4d2ef55,0 6px 24px #a9c9ee13}
 }
+
+/* Homepage only: local Cyrillic title and independently composed reveals. */
+@font-face{font-family:Unbounded;src:url('/assets/fonts/unbounded-variable.ttf') format('truetype');font-style:normal;font-weight:200 900;font-display:swap}
+body:not(.mini) #root[data-screen=home] .home-title{font-family:Unbounded,Manrope,sans-serif;font-weight:500;font-size:clamp(36px,3.8vw,60px);line-height:1.22;letter-spacing:-.035em;margin:0 0 30px;overflow-wrap:normal}
+body:not(.mini) #root[data-screen=home] .home-intro{min-width:0}
+body:not(.mini) #root[data-screen=home] .home-lead{font-size:clamp(17px,1.4vw,21px);line-height:1.55;color:var(--silver);margin:0 0 12px;max-width:32em;font-weight:600}
+body:not(.mini) #root[data-screen=home] .home-description{font-size:clamp(16px,1.2vw,18px);line-height:1.75;margin:0;max-width:32em}
+body:not(.mini) #root[data-screen=home] .card{animation:none}
+@media(max-width:760px){
+ body:not(.mini) #root[data-screen=home] .home-title{font-size:clamp(32px,8.5vw,39px);line-height:1.24;letter-spacing:-.035em;margin:8px 0 22px}
+ body:not(.mini) #root[data-screen=home] .home-lead{font-size:17px;line-height:1.55;margin-bottom:10px}
+ body:not(.mini) #root[data-screen=home] .home-description{font-size:16px;line-height:1.65;max-width:34em}
+}
