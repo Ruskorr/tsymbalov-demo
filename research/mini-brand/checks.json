@@ -1,0 +1,91 @@
+{
+  "checks": [
+    {
+      "width": 360,
+      "theme": "dark",
+      "routes": true,
+      "liveScenes": true,
+      "noOverflow": true,
+      "navClear": true,
+      "form": true
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "routes": true,
+      "liveScenes": true,
+      "noOverflow": true,
+      "navClear": true,
+      "form": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "routes": true,
+      "liveScenes": true,
+      "noOverflow": true,
+      "navClear": true,
+      "form": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "routes": true,
+      "liveScenes": true,
+      "noOverflow": true,
+      "navClear": true,
+      "form": true
+    },
+    {
+      "width": 430,
+      "theme": "dark",
+      "routes": true,
+      "liveScenes": true,
+      "noOverflow": true,
+      "navClear": true,
+      "form": true
+    },
+    {
+      "width": 430,
+      "theme": "light",
+      "routes": true,
+      "liveScenes": true,
+      "noOverflow": true,
+      "navClear": true,
+      "form": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "routes": true,
+      "liveScenes": false,
+      "noOverflow": true,
+      "navClear": true,
+      "form": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "routes": true,
+      "liveScenes": false,
+      "noOverflow": true,
+      "navClear": true,
+      "form": true
+    },
+    {
+      "banner": "dark",
+      "pulses": 4,
+      "heldFinal": true,
+      "pausedOffscreen": true
+    },
+    {
+      "banner": "light",
+      "pulses": 4,
+      "heldFinal": true,
+      "pausedOffscreen": true
+    }
+  ],
+  "errors": [],
+  "websiteIsolated": true,
+  "webkitResult": "browserType.launch: Executable doesn't exist at C:\\Users\\User\\AppData\\Local\\ms-playwright\\webkit-2336\\Playwright.exe"
+}

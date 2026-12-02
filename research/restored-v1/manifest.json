@@ -4369,5 +4369,29 @@
   },
   {
     "path": "src/site-theme.js"
+  },
+  {
+    "path": "assets/fonts/mini-magistral-bold-italic.woff2"
+  },
+  {
+    "path": "assets/fonts/mini-roboto-cyrillic-400.woff2"
+  },
+  {
+    "path": "assets/fonts/mini-roboto-cyrillic-500.woff2"
+  },
+  {
+    "path": "assets/fonts/mini-roboto-latin-400.woff2"
+  },
+  {
+    "path": "assets/fonts/mini-roboto-latin-500.woff2"
+  },
+  {
+    "path": "src/mini-brand.css"
+  },
+  {
+    "path": "assets/fonts/mini-fonts-source.txt"
+  },
+  {
+    "path": "assets/fonts/mini-Roboto-OFL.txt"
   }
 ]

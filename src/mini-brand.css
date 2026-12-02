@@ -1,0 +1,88 @@
+/* Mini App only. Based on the inspected company site, 2026-12-02. */
+@font-face{font-family:MiniMagistral;src:url('/assets/fonts/mini-magistral-bold-italic.woff2') format('woff2');font-style:italic;font-weight:700 800;font-display:swap}
+@font-face{font-family:MiniRoboto;src:url('/assets/fonts/mini-roboto-cyrillic-400.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:MiniRoboto;src:url('/assets/fonts/mini-roboto-cyrillic-500.woff2') format('woff2');font-weight:500 700;font-display:swap;unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:MiniRoboto;src:url('/assets/fonts/mini-roboto-latin-400.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-024F,U+2000-206F,U+20A0-20CF}
+@font-face{font-family:MiniRoboto;src:url('/assets/fonts/mini-roboto-latin-500.woff2') format('woff2');font-weight:500 700;font-display:swap;unicode-range:U+0000-024F,U+2000-206F,U+20A0-20CF}
+body.mini{
+ font-family:MiniRoboto,Roboto,Arial,sans-serif;font-size:16px;line-height:1.55;
+ --mb-bg:#0d1623;--mb-surface:#152235;--mb-text:#f2f4f8;--mb-muted:#acb9cc;--mb-line:#34465d;--mb-accent:#a6c8f2;--mb-selected:#284665;
+ --muted:var(--mb-muted);--line:var(--mb-line);--panel:var(--mb-surface);
+ --glass-surface:var(--mb-surface);--glass-line:var(--mb-line);--glass-ink:var(--mb-text);--glass-muted:var(--mb-muted);--glass-shadow:none;--glass-active:var(--mb-selected);
+ --control-bg:var(--mb-surface);--control-hover:var(--mb-selected);--control-border:var(--mb-line);--control-selected:var(--mb-accent);
+ background:linear-gradient(118deg,#1c2b40,#0d1623 65%,#0a111c)!important;background-attachment:fixed!important;color:var(--mb-text)!important;
+}
+body.mini[data-catalog-theme=light]{
+ --mb-bg:#f7f8fa;--mb-surface:#fff;--mb-text:#161925;--mb-muted:#555e70;--mb-line:#d8dce4;--mb-accent:#294e80;--mb-selected:#e8edf5;
+ --muted:var(--mb-muted);--line:var(--mb-line);--panel:var(--mb-surface);
+ --glass-surface:var(--mb-surface);--glass-line:var(--mb-line);--glass-ink:var(--mb-text);--glass-muted:var(--mb-muted);--glass-shadow:none;--glass-active:var(--mb-selected);
+ --control-bg:var(--mb-surface);--control-hover:var(--mb-selected);--control-border:var(--mb-line);--control-selected:var(--mb-accent);
+ background:linear-gradient(118deg,#fff,#f7f8fa 45%,#eef0f3)!important;
+}
+body.mini #root{background:transparent!important;max-width:1180px;margin:auto;padding-bottom:calc(102px + env(safe-area-inset-bottom))}
+body.mini header{background:#07080d!important;color:#fff;border-bottom:1px solid #232634;min-height:76px!important;padding:12px 16px!important;flex-wrap:nowrap}
+body.mini header .brand img{width:110px!important;height:48px!important;filter:none}
+body.mini header .theme-comparison button{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:4px!important;min-width:44px;min-height:44px;color:#fff!important}
+body.mini #root[data-screen]>.section{padding:28px 16px}
+body.mini #root[data-screen] :is(h1,h2,h3,.price),body.mini #site-footer h3,body.mini #request h2{font-family:MiniMagistral,Arial,sans-serif;font-style:italic;font-weight:700;letter-spacing:0;text-transform:uppercase;line-height:1.15;color:var(--mb-text)}
+body.mini #root[data-screen] h1{font-size:clamp(28px,7.3vw,36px);margin:10px 0 24px}
+body.mini #root[data-screen] h2{font-size:26px;margin:26px 0 18px}
+body.mini #root[data-screen] .eyebrow{font-size:11px;font-weight:500;letter-spacing:1.5px;color:var(--mb-muted)}
+body.mini #root[data-screen] .description{font-size:16px;line-height:1.75;color:var(--mb-muted)}
+body.mini #root[data-screen] .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
+body.mini #root[data-screen] .card{background:var(--mb-surface)!important;border:1px solid var(--mb-line)!important;border-radius:3px!important;box-shadow:none!important;backdrop-filter:none!important;padding-bottom:14px;color:var(--mb-text)}
+body.mini #root[data-screen] .card img{aspect-ratio:4/3;border-radius:0}
+body.mini #root[data-screen] .card h3{font-size:17px;line-height:1.23;min-height:3.69em;margin:10px 10px 8px;overflow-wrap:normal}
+body.mini #root[data-screen] .card p{font-size:13px;line-height:1.55;min-height:3.1em;margin:0 10px 12px;color:var(--mb-muted)!important}
+body.mini #root[data-screen] .card .price{font-size:18px;line-height:1.25;letter-spacing:-.3px;margin:auto 10px 0}
+body.mini #root[data-screen] .card .tag{font-family:MiniRoboto,sans-serif;font-size:10px;font-weight:500;letter-spacing:.6px;color:var(--mb-accent);margin:12px 10px 0}
+body.mini #root[data-screen] .card .heart{width:40px;height:40px;min-height:40px;border-radius:4px!important;color:#fff!important;background:#0d1623df!important;border-color:#a2a6b2!important}
+body.mini #root[data-screen] .heart[aria-pressed=true]{background:#294e80!important}
+body.mini :is(button,.button,.contact a,.sorter summary,.filter-param summary,input,textarea,.socials a){border-radius:4px!important;box-shadow:none!important;backdrop-filter:none!important}
+body.mini :is(button,.button,.contact a){min-height:44px}
+body.mini #root[data-screen] :is(.toolbar input,.toolbar button,.sorter summary,.filter-param summary,.filter-actions button){background:var(--mb-surface)!important;color:var(--mb-text)!important;border:1px solid var(--mb-line)!important;box-shadow:none!important;font-size:14px}
+body.mini #root[data-screen] #search{font-size:16px;min-height:48px;padding:12px 14px}
+body.mini #root[data-screen] .sort-options,body.mini #root[data-screen] .parameter-body,body.mini #root[data-screen] .filters{background:var(--mb-surface);color:var(--mb-text);border-color:var(--mb-line);border-radius:4px}
+body.mini #root[data-screen] .sort-options button{background:transparent!important;color:var(--mb-text)!important;font-size:14px}
+body.mini #root[data-screen] .sort-options button[aria-pressed=true]{background:var(--mb-selected)!important}
+body.mini :is(input,textarea){background:var(--mb-surface);color:var(--mb-text);border-color:var(--mb-line);font-size:16px;accent-color:var(--mb-accent)}
+body.mini :is(input,textarea)::placeholder{color:var(--mb-muted)}
+body.mini #root[data-screen] .filter-actions button,body.mini .contact :is(a,button),body.mini .empty .button{font-family:MiniMagistral,Arial,sans-serif;font-style:italic;font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.2px}
+body.mini #root[data-screen] #apply-filters,body.mini .contact button[data-request]{background:var(--mb-text)!important;color:var(--mb-bg)!important;border-color:var(--mb-text)!important}
+body.mini #root[data-screen] .service-grid{grid-template-columns:1fr;gap:24px}
+body.mini #root[data-screen] .service-card{border:1px solid var(--mb-line);border-radius:3px;padding:0 0 18px;background:var(--mb-surface);overflow:hidden}
+body.mini #root[data-screen] .service-card :is(h3,p){margin-left:14px;margin-right:14px}
+body.mini #root[data-screen] .service-card h3{font-size:21px;margin-top:18px;margin-bottom:10px}
+body.mini #root[data-screen] .service-card p{font-size:15px;line-height:1.65;color:var(--mb-muted);margin-bottom:0}
+/* Scene backgrounds, art, cameras and live typography are deliberately unchanged. */
+body.mini .scene{font-family:Manrope,'Segoe UI',sans-serif;line-height:normal}
+body.mini #root[data-screen] .specs{margin:22px 0;color:var(--mb-text)}
+body.mini #root[data-screen] .specs div{padding:14px 0;font-size:15px;border-color:var(--mb-line)}
+body.mini #root[data-screen] .specs small{font-size:13px;color:var(--mb-muted)}
+body.mini #root[data-screen] .detail .price{font-size:27px}
+body.mini #root[data-screen] :is(.socials a,.review a,.footer-route){color:var(--mb-text)!important}
+body.mini .socials a{border-color:var(--mb-line);font-size:16px}
+body.mini #root[data-screen] .review{background:var(--mb-surface);border:1px solid var(--mb-line);padding:18px;border-radius:3px}
+body.mini #root[data-screen] .review :is(blockquote,small,a,.review-head span){color:var(--mb-muted)}
+body.mini #root[data-screen] .review blockquote{font-size:15px;line-height:1.7}
+body.mini #root[data-screen] .youtube-header h3{font-size:20px}
+body.mini #root[data-screen] .video-strip h3{font-size:17px}
+body.mini #site-footer{max-width:1180px;color:var(--mb-text);border-color:var(--mb-line);padding:24px 16px calc(110px + env(safe-area-inset-bottom))}
+body.mini #site-footer :is(a,p){color:var(--mb-muted)!important}body.mini #site-footer .footer-phone{color:var(--mb-text)!important;font-size:23px}
+body.mini #request{background:var(--mb-surface);color:var(--mb-text);border-color:var(--mb-line);border-radius:4px;padding:24px}
+body.mini #request :is(p,label){color:var(--mb-muted)}body.mini #request h2{font-size:25px;padding-right:25px}
+body.mini #lightbox{--glass-ink:#fff;--glass-surface:#0d1623e8;color:#fff}
+body.mini .bottom{background:var(--mb-bg)!important;border-color:var(--mb-line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:3px;box-shadow:none;max-width:none}
+body.mini .bottom a{font-family:MiniRoboto,sans-serif;font-size:12px!important;font-weight:500;color:var(--mb-muted)!important;border-radius:3px!important;padding:12px 2px;min-height:48px}
+body.mini .bottom a.active{background:var(--mb-selected)!important;color:var(--mb-text)!important;border-color:var(--mb-line)!important}
+body.mini :focus-visible{outline:2px solid var(--mb-accent);outline-offset:3px}
+body.mini header :focus-visible{outline-color:#fff}
+body.mini .empty{min-height:0;padding:40px 8px 24px}body.mini .empty h2{font-size:26px}body.mini .empty p{color:var(--mb-muted);font-size:15px}
+/* Banner geometry, film masking, colour matching and lighting stay intact. */
+body.mini #root[data-screen] .catalog-feature{border-radius:4px;box-shadow:none}
+body.mini #root[data-screen] .catalog-feature .feature-copy h2{font-size:21px!important;line-height:1.2;color:#edf4ff!important;margin:0}
+body.mini #root[data-screen] .catalog-feature .feature-copy h2 span{font-family:MiniRoboto,sans-serif;font-style:normal;text-transform:none;font-size:13px!important}
+body.mini #root[data-screen] .catalog-feature .feature-bottom strong{font-family:MiniMagistral,sans-serif;font-style:italic;font-size:19px!important}
+body.mini #root[data-screen] .catalog-feature .feature-bottom a{font-family:MiniRoboto,sans-serif;font-style:normal;border-radius:0!important}
+@media(min-width:761px){body.mini #root[data-screen] .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}body.mini #root[data-screen]>.section{padding:36px 24px}body.mini #root[data-screen] .card h3{font-size:20px;min-height:2.46em}body.mini #root[data-screen] .card .price{font-size:23px}body.mini #root[data-screen] .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}body.mini .bottom{left:50%;right:auto;width:min(100%,1180px);transform:translateX(-50%)}body.mini .bottom a{font-size:14px!important}}
+@media(prefers-reduced-motion:reduce){body.mini :is(button,.card,.service-card){transition:none!important}}
