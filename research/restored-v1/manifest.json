@@ -4363,5 +4363,11 @@
   },
   {
     "path": "assets/fonts/Unbounded-OFL.txt"
+  },
+  {
+    "path": "src/site-theme.css"
+  },
+  {
+    "path": "src/site-theme.js"
   }
 ]

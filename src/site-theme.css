@@ -1,0 +1,48 @@
+/* Loaded by index.html only; Mini App keeps its own theme and layout. */
+body:not(.mini) header > nav{margin-left:auto}
+body .site-theme-toggle{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;padding:10px;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:50%!important;color:inherit!important}
+.site-theme-toggle svg{width:23px;height:23px}
+.site-theme-toggle:focus:not(:focus-visible){outline:none}
+body:not(.mini) #root[data-screen=home] .home-title{font-family:Manrope,sans-serif;font-size:inherit;line-height:1;margin:0 0 28px;width:100%;max-width:620px}
+.accessible-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.home-wordmark{display:block;width:100%;height:auto;overflow:visible}
+/* A self-contained dark hero prevents theme changes from affecting Porsche. */
+body:not(.mini) .hero{color:#edf0f4;color-scheme:dark;--silver:#d9e0e8;--muted:#a2aab5;background:radial-gradient(ellipse at 60% 20%,#282b3080,transparent 70%),linear-gradient(110deg,#0e1319,#182330);padding-top:28px;padding-bottom:28px;min-height:0}
+body:not(.mini) #root[data-screen=home] .home-lead{color:#d9e0e8}
+body:not(.mini) #root[data-screen=home] .home-description{color:#b6bfca;max-width:34em}
+body:not(.mini) .scene:not(.scene-kind-hero){background:#101923!important;color:#edf4ff;color-scheme:dark;--muted:#a2aab5;--glass-ink:#edf4ff}
+body:not(.mini) .scene:not(.scene-kind-hero) .scene-poster{background:#101923}
+html[data-site-theme=light]{background:#edf3f8;color-scheme:light}
+html[data-site-theme=light] body{
+ color:#18334d;color-scheme:light;
+ background:radial-gradient(ellipse at 8% 12%,#ffffffb8,transparent 58%),radial-gradient(ellipse at 92% 70%,#dcebf87a,transparent 62%),linear-gradient(145deg,#f3f7fb,#edf3f8 55%,#f7faff);background-attachment:fixed;
+ --muted:#49627a;--line:#c3d3e2;--panel:#e8f0f7;
+ --glass-surface:linear-gradient(135deg,#ffffffed,#dbe8f3aa);--glass-line:#6886a64d;--glass-ink:#18334d;--glass-muted:#49627a;--glass-shadow:0 8px 24px #23436412,inset 0 1px 0 #ffffff;--glass-active:linear-gradient(135deg,#b2d2f1e6,#86b4e4a6);
+ --control-bg:linear-gradient(135deg,#f7fbff,#e3edf6);--control-hover:linear-gradient(135deg,#e4f0fc,#d3e3f2);--control-border:#6987a54d;--control-selected:#4c7da5aa;
+}
+html[data-site-theme=light] header{background:#f0f6fb;border-color:var(--line);color:#18334d}
+html[data-site-theme=light] :is(header .brand img,.footer-brand img){filter:brightness(.18)}
+html[data-site-theme=light] :is(.description,.eyebrow,.muted,.specs small,.footer-email,.footer-address,.footer-legal,.review blockquote,.review small,.review a,.review-head span,.empty p){color:#49627a}
+html[data-site-theme=light] :is(.socials,.socials a,.footer-route,.catalog-link,.video-strip h3){color:#173e63}
+html[data-site-theme=light] #site-footer{color:#18334d;border-color:var(--line)}
+html[data-site-theme=light] body #root .card{background:linear-gradient(135deg,#fff,#e5eef7)!important}
+html[data-site-theme=light] body #root .card .tag{color:#245b96}
+html[data-site-theme=light] body #root .toolbar input{background:linear-gradient(135deg,#fff,#e8f0f7)!important}
+html[data-site-theme=light] :is(input,textarea){background:#fff;color:#18334d;border-color:#94acc2;accent-color:#245b96}
+html[data-site-theme=light] :is(input,textarea)::placeholder{color:#596b7d}
+html[data-site-theme=light] :is(.filter-panel,.filters,.parameter-body,.sort-options,.sort-menu){background:#edf3f8;color:#18334d;border-color:#a6bdd1}
+html[data-site-theme=light] .sort-options button[aria-pressed=true]{background:var(--glass-active)!important}
+html[data-site-theme=light] .review{background:linear-gradient(135deg,#ffffffb8,#e8f1f8);border-color:#b4c8da}
+html[data-site-theme=light] #request{background:#f0f6fb;color:#18334d;border-color:#94acc2}
+html[data-site-theme=light] .floating-menu{color:#18334d}
+html[data-site-theme=light] :focus-visible{outline-color:#245b96}
+html[data-site-theme=light] .thumbs button[aria-current=true]{border-color:#245b96!important}
+/* Full-screen photography retains its dark surround and readable controls. */
+html[data-site-theme=light] #lightbox{color:#edf4ff;--glass-ink:#edf4ff;--glass-surface:#162333e8;--glass-line:#bfd4e866}
+@media(max-width:760px){
+ body:not(.mini) header{gap:4px}
+ body:not(.mini) header .brand{margin-right:auto}
+ body:not(.mini) #root[data-screen=home] .home-title{width:100%;margin:12px 0 22px}
+ body:not(.mini) .hero{padding-top:24px;padding-bottom:12px}
+ body:not(.mini) .hero .scene{margin-top:-12px}
+}
