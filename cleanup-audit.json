@@ -1,0 +1,3554 @@
+{
+  "beforeBytes": 1085151371,
+  "removedBytes": 243404264,
+  "removed": [
+    {
+      "path": "research/final-mobile/dark-detailing.png",
+      "bytes": 168225
+    },
+    {
+      "path": "research/final-mobile/dark-parts.png",
+      "bytes": 177908
+    },
+    {
+      "path": "research/final-mobile/dark-sale.png",
+      "bytes": 145709
+    },
+    {
+      "path": "research/final-mobile/light-detailing.png",
+      "bytes": 96743
+    },
+    {
+      "path": "research/final-mobile/light-parts.png",
+      "bytes": 104580
+    },
+    {
+      "path": "research/final-mobile/light-sale.png",
+      "bytes": 84326
+    },
+    {
+      "path": "research/final-mobile/menu.png",
+      "bytes": 167191
+    },
+    {
+      "path": "research/header-reveal/1366-dark.png",
+      "bytes": 723815
+    },
+    {
+      "path": "research/header-reveal/1366-light.png",
+      "bytes": 791683
+    },
+    {
+      "path": "research/header-reveal/1440-dark.png",
+      "bytes": 771918
+    },
+    {
+      "path": "research/header-reveal/1440-light.png",
+      "bytes": 842029
+    },
+    {
+      "path": "research/header-reveal/1920-dark.png",
+      "bytes": 940039
+    },
+    {
+      "path": "research/header-reveal/1920-light.png",
+      "bytes": 1031975
+    },
+    {
+      "path": "research/header-reveal/360-dark.png",
+      "bytes": 249328
+    },
+    {
+      "path": "research/header-reveal/360-light.png",
+      "bytes": 266729
+    },
+    {
+      "path": "research/header-reveal/390-dark.png",
+      "bytes": 269248
+    },
+    {
+      "path": "research/header-reveal/390-light.png",
+      "bytes": 289002
+    },
+    {
+      "path": "research/header-reveal/430-dark.png",
+      "bytes": 290793
+    },
+    {
+      "path": "research/header-reveal/430-light.png",
+      "bytes": 309000
+    },
+    {
+      "path": "research/home-title/home-1366.png",
+      "bytes": 738069
+    },
+    {
+      "path": "research/home-title/home-1440.png",
+      "bytes": 774520
+    },
+    {
+      "path": "research/home-title/home-360.png",
+      "bytes": 260112
+    },
+    {
+      "path": "research/home-title/home-390.png",
+      "bytes": 275707
+    },
+    {
+      "path": "research/home-title/home-430.png",
+      "bytes": 292591
+    },
+    {
+      "path": "research/hover-gradient/card-hover.png",
+      "bytes": 534913
+    },
+    {
+      "path": "research/hover-gradient/dark-0.8.png",
+      "bytes": 102741
+    },
+    {
+      "path": "research/hover-gradient/dark-2.4.png",
+      "bytes": 105184
+    },
+    {
+      "path": "research/hover-gradient/dark-4.2.png",
+      "bytes": 107843
+    },
+    {
+      "path": "research/hover-gradient/dark-5.png",
+      "bytes": 107660
+    },
+    {
+      "path": "research/hover-gradient/light-0.8.png",
+      "bytes": 103484
+    },
+    {
+      "path": "research/hover-gradient/light-2.4.png",
+      "bytes": 105848
+    },
+    {
+      "path": "research/hover-gradient/light-4.2.png",
+      "bytes": 108328
+    },
+    {
+      "path": "research/hover-gradient/light-5.png",
+      "bytes": 108329
+    },
+    {
+      "path": "research/hover-gradient/menu-hover.png",
+      "bytes": 910537
+    },
+    {
+      "path": "research/mini-cards-actions/empty-1440-dark.png",
+      "bytes": 249656
+    },
+    {
+      "path": "research/mini-cards-actions/empty-1440-light.png",
+      "bytes": 207386
+    },
+    {
+      "path": "research/mini-cards-actions/empty-360-dark.png",
+      "bytes": 95763
+    },
+    {
+      "path": "research/mini-cards-actions/empty-360-light.png",
+      "bytes": 81698
+    },
+    {
+      "path": "research/mini-cards-actions/empty-390-dark.png",
+      "bytes": 100265
+    },
+    {
+      "path": "research/mini-cards-actions/empty-390-light.png",
+      "bytes": 85736
+    },
+    {
+      "path": "research/mini-cards-actions/empty-430-dark.png",
+      "bytes": 106910
+    },
+    {
+      "path": "research/mini-cards-actions/empty-430-light.png",
+      "bytes": 92082
+    },
+    {
+      "path": "research/mini-cards-actions/filter-1440-dark.png",
+      "bytes": 509281
+    },
+    {
+      "path": "research/mini-cards-actions/filter-1440-light.png",
+      "bytes": 459046
+    },
+    {
+      "path": "research/mini-cards-actions/filter-360-dark.png",
+      "bytes": 112241
+    },
+    {
+      "path": "research/mini-cards-actions/filter-360-light.png",
+      "bytes": 102295
+    },
+    {
+      "path": "research/mini-cards-actions/filter-390-dark.png",
+      "bytes": 116360
+    },
+    {
+      "path": "research/mini-cards-actions/filter-390-light.png",
+      "bytes": 105970
+    },
+    {
+      "path": "research/mini-cards-actions/filter-430-dark.png",
+      "bytes": 120048
+    },
+    {
+      "path": "research/mini-cards-actions/filter-430-light.png",
+      "bytes": 109054
+    },
+    {
+      "path": "research/mini-cards-actions/request-1440-dark.png",
+      "bytes": 128131
+    },
+    {
+      "path": "research/mini-cards-actions/request-1440-light.png",
+      "bytes": 128060
+    },
+    {
+      "path": "research/mini-cards-actions/request-360-dark.png",
+      "bytes": 42826
+    },
+    {
+      "path": "research/mini-cards-actions/request-360-light.png",
+      "bytes": 42743
+    },
+    {
+      "path": "research/mini-cards-actions/request-390-dark.png",
+      "bytes": 48582
+    },
+    {
+      "path": "research/mini-cards-actions/request-390-light.png",
+      "bytes": 48451
+    },
+    {
+      "path": "research/mini-cards-actions/request-430-dark.png",
+      "bytes": 56278
+    },
+    {
+      "path": "research/mini-cards-actions/request-430-light.png",
+      "bytes": 56019
+    },
+    {
+      "path": "research/mini-cards-actions/services-1440-dark.png",
+      "bytes": 394266
+    },
+    {
+      "path": "research/mini-cards-actions/services-1440-light.png",
+      "bytes": 365743
+    },
+    {
+      "path": "research/mini-cards-actions/services-360-dark.png",
+      "bytes": 122019
+    },
+    {
+      "path": "research/mini-cards-actions/services-360-light.png",
+      "bytes": 114301
+    },
+    {
+      "path": "research/mini-cards-actions/services-390-dark.png",
+      "bytes": 133630
+    },
+    {
+      "path": "research/mini-cards-actions/services-390-light.png",
+      "bytes": 125864
+    },
+    {
+      "path": "research/mini-cards-actions/services-430-dark.png",
+      "bytes": 153924
+    },
+    {
+      "path": "research/mini-cards-actions/services-430-light.png",
+      "bytes": 136414
+    },
+    {
+      "path": "research/qa-2026-11-25/app-390-about.png",
+      "bytes": 466659
+    },
+    {
+      "path": "research/qa-2026-11-25/app-390-catalog.png",
+      "bytes": 988517
+    },
+    {
+      "path": "research/qa-2026-11-25/app-390-service-sale.png",
+      "bytes": 213121
+    },
+    {
+      "path": "research/qa-2026-11-25/classic-1440.png",
+      "bytes": 231440
+    },
+    {
+      "path": "research/qa-2026-11-25/classic-390.png",
+      "bytes": 91710
+    },
+    {
+      "path": "research/qa-2026-11-25/classic-motion.gif",
+      "bytes": 812617
+    },
+    {
+      "path": "research/qa-2026-11-25/detailing-1440.png",
+      "bytes": 213730
+    },
+    {
+      "path": "research/qa-2026-11-25/detailing-390.png",
+      "bytes": 72865
+    },
+    {
+      "path": "research/qa-2026-11-25/detailing-motion.gif",
+      "bytes": 1075370
+    },
+    {
+      "path": "research/qa-2026-11-25/footer-1440.png",
+      "bytes": 39987
+    },
+    {
+      "path": "research/qa-2026-11-25/footer-390.png",
+      "bytes": 37936
+    },
+    {
+      "path": "research/qa-2026-11-25/hero-1440.png",
+      "bytes": 208903
+    },
+    {
+      "path": "research/qa-2026-11-25/hero-390.png",
+      "bytes": 82481
+    },
+    {
+      "path": "research/qa-2026-11-25/hero-flash.png",
+      "bytes": 204571
+    },
+    {
+      "path": "research/qa-2026-11-25/hero-motion.gif",
+      "bytes": 1450354
+    },
+    {
+      "path": "research/qa-2026-11-25/hero-motion.webm",
+      "bytes": 1045736
+    },
+    {
+      "path": "research/qa-2026-11-25/import-1440.png",
+      "bytes": 343815
+    },
+    {
+      "path": "research/qa-2026-11-25/import-390.png",
+      "bytes": 71290
+    },
+    {
+      "path": "research/qa-2026-11-25/import-motion.gif",
+      "bytes": 1243549
+    },
+    {
+      "path": "research/qa-2026-11-25/parts-1440.png",
+      "bytes": 187082
+    },
+    {
+      "path": "research/qa-2026-11-25/parts-390.png",
+      "bytes": 72682
+    },
+    {
+      "path": "research/qa-2026-11-25/parts-motion.gif",
+      "bytes": 4381921
+    },
+    {
+      "path": "research/qa-2026-11-25/sale-1440.png",
+      "bytes": 113156
+    },
+    {
+      "path": "research/qa-2026-11-25/sale-390.png",
+      "bytes": 63234
+    },
+    {
+      "path": "research/qa-2026-11-25/sale-motion.gif",
+      "bytes": 997620
+    },
+    {
+      "path": "research/qa-2026-11-25/selection-1440.png",
+      "bytes": 219707
+    },
+    {
+      "path": "research/qa-2026-11-25/selection-390.png",
+      "bytes": 70453
+    },
+    {
+      "path": "research/qa-2026-11-25/selection-motion.gif",
+      "bytes": 1338486
+    },
+    {
+      "path": "research/qa-2026-11-25/selection-open-390.png",
+      "bytes": 73136
+    },
+    {
+      "path": "research/qa-2026-11-25/selection-open.png",
+      "bytes": 233323
+    },
+    {
+      "path": "research/qa-2026-11-25/site-1440-home.png",
+      "bytes": 1593360
+    },
+    {
+      "path": "research/qa-2026-11-25/site-390-home.png",
+      "bytes": 744981
+    },
+    {
+      "path": "research/qa-arrival/classic-1440.png",
+      "bytes": 227927
+    },
+    {
+      "path": "research/qa-arrival/classic-390.png",
+      "bytes": 98982
+    },
+    {
+      "path": "research/qa-arrival/detailing-1440.png",
+      "bytes": 256901
+    },
+    {
+      "path": "research/qa-arrival/detailing-390.png",
+      "bytes": 75564
+    },
+    {
+      "path": "research/qa-arrival/directions-app.png",
+      "bytes": 630053
+    },
+    {
+      "path": "research/qa-arrival/directions-site.png",
+      "bytes": 528663
+    },
+    {
+      "path": "research/qa-arrival/hero-1440-gesture--1.png",
+      "bytes": 426464
+    },
+    {
+      "path": "research/qa-arrival/hero-1440-gesture-1.png",
+      "bytes": 426981
+    },
+    {
+      "path": "research/qa-arrival/hero-1440-start.png",
+      "bytes": 408895
+    },
+    {
+      "path": "research/qa-arrival/hero-1440-stop.png",
+      "bytes": 427644
+    },
+    {
+      "path": "research/qa-arrival/hero-1440-three-cycles.webm",
+      "bytes": 4589799
+    },
+    {
+      "path": "research/qa-arrival/hero-1440.png",
+      "bytes": 185669
+    },
+    {
+      "path": "research/qa-arrival/hero-360-gesture--1.png",
+      "bytes": 199666
+    },
+    {
+      "path": "research/qa-arrival/hero-360-gesture-1.png",
+      "bytes": 202276
+    },
+    {
+      "path": "research/qa-arrival/hero-360-start.png",
+      "bytes": 188148
+    },
+    {
+      "path": "research/qa-arrival/hero-360-stop.png",
+      "bytes": 201058
+    },
+    {
+      "path": "research/qa-arrival/hero-390-gesture--1.png",
+      "bytes": 206204
+    },
+    {
+      "path": "research/qa-arrival/hero-390-gesture-1.png",
+      "bytes": 208965
+    },
+    {
+      "path": "research/qa-arrival/hero-390-start.png",
+      "bytes": 194639
+    },
+    {
+      "path": "research/qa-arrival/hero-390-stop.png",
+      "bytes": 207772
+    },
+    {
+      "path": "research/qa-arrival/hero-390-three-cycles.webm",
+      "bytes": 2689765
+    },
+    {
+      "path": "research/qa-arrival/hero-390.png",
+      "bytes": 88579
+    },
+    {
+      "path": "research/qa-arrival/hero-430-gesture--1.png",
+      "bytes": 208689
+    },
+    {
+      "path": "research/qa-arrival/hero-430-gesture-1.png",
+      "bytes": 209728
+    },
+    {
+      "path": "research/qa-arrival/hero-430-start.png",
+      "bytes": 204447
+    },
+    {
+      "path": "research/qa-arrival/hero-430-stop.png",
+      "bytes": 209129
+    },
+    {
+      "path": "research/qa-arrival/hero-768-gesture--1.png",
+      "bytes": 305641
+    },
+    {
+      "path": "research/qa-arrival/hero-768-gesture-1.png",
+      "bytes": 308257
+    },
+    {
+      "path": "research/qa-arrival/hero-768-start.png",
+      "bytes": 290957
+    },
+    {
+      "path": "research/qa-arrival/hero-768-stop.png",
+      "bytes": 306816
+    },
+    {
+      "path": "research/qa-arrival/import-1440.png",
+      "bytes": 309981
+    },
+    {
+      "path": "research/qa-arrival/import-390.png",
+      "bytes": 70196
+    },
+    {
+      "path": "research/qa-arrival/import-side-inspection.png",
+      "bytes": 215526
+    },
+    {
+      "path": "research/qa-arrival/parts-1440.png",
+      "bytes": 239442
+    },
+    {
+      "path": "research/qa-arrival/parts-390.png",
+      "bytes": 83355
+    },
+    {
+      "path": "research/qa-arrival/sale-1440.png",
+      "bytes": 218245
+    },
+    {
+      "path": "research/qa-arrival/sale-390.png",
+      "bytes": 92047
+    },
+    {
+      "path": "research/qa-arrival/selection-1440.png",
+      "bytes": 200117
+    },
+    {
+      "path": "research/qa-arrival/selection-390.png",
+      "bytes": 68033
+    },
+    {
+      "path": "research/qa-assets-v2/app-390-service-sale.png",
+      "bytes": 244576
+    },
+    {
+      "path": "research/qa-assets-v2/classic-1440.png",
+      "bytes": 222882
+    },
+    {
+      "path": "research/qa-assets-v2/classic-390.png",
+      "bytes": 96638
+    },
+    {
+      "path": "research/qa-assets-v2/classic-motion.gif",
+      "bytes": 788517
+    },
+    {
+      "path": "research/qa-assets-v2/detailing-1440.png",
+      "bytes": 308412
+    },
+    {
+      "path": "research/qa-assets-v2/detailing-390.png",
+      "bytes": 82712
+    },
+    {
+      "path": "research/qa-assets-v2/detailing-motion.gif",
+      "bytes": 1224697
+    },
+    {
+      "path": "research/qa-assets-v2/footer-1440.png",
+      "bytes": 39987
+    },
+    {
+      "path": "research/qa-assets-v2/footer-390.png",
+      "bytes": 37936
+    },
+    {
+      "path": "research/qa-assets-v2/hero-1440.png",
+      "bytes": 210169
+    },
+    {
+      "path": "research/qa-assets-v2/hero-390.png",
+      "bytes": 92443
+    },
+    {
+      "path": "research/qa-assets-v2/hero-motion.gif",
+      "bytes": 1565652
+    },
+    {
+      "path": "research/qa-assets-v2/import-1440.png",
+      "bytes": 313764
+    },
+    {
+      "path": "research/qa-assets-v2/import-390.png",
+      "bytes": 71233
+    },
+    {
+      "path": "research/qa-assets-v2/parts-1440.png",
+      "bytes": 202539
+    },
+    {
+      "path": "research/qa-assets-v2/parts-390.png",
+      "bytes": 74613
+    },
+    {
+      "path": "research/qa-assets-v2/parts-motion.gif",
+      "bytes": 4505372
+    },
+    {
+      "path": "research/qa-assets-v2/sale-1440.png",
+      "bytes": 219788
+    },
+    {
+      "path": "research/qa-assets-v2/sale-390.png",
+      "bytes": 94833
+    },
+    {
+      "path": "research/qa-assets-v2/sale-motion.gif",
+      "bytes": 1254900
+    },
+    {
+      "path": "research/qa-assets-v2/selection-1440.png",
+      "bytes": 199846
+    },
+    {
+      "path": "research/qa-assets-v2/selection-390.png",
+      "bytes": 68118
+    },
+    {
+      "path": "research/qa-assets-v2/site-1440-home.png",
+      "bytes": 1644792
+    },
+    {
+      "path": "research/qa-assets-v2/site-390-home.png",
+      "bytes": 762820
+    },
+    {
+      "path": "research/qa-balance/app-390-service-sale.png",
+      "bytes": 252138
+    },
+    {
+      "path": "research/qa-balance/classic-1440.png",
+      "bytes": 221676
+    },
+    {
+      "path": "research/qa-balance/classic-390.png",
+      "bytes": 96026
+    },
+    {
+      "path": "research/qa-balance/detailing-1440.png",
+      "bytes": 305569
+    },
+    {
+      "path": "research/qa-balance/detailing-390.png",
+      "bytes": 85370
+    },
+    {
+      "path": "research/qa-balance/directions-app.png",
+      "bytes": 663250
+    },
+    {
+      "path": "research/qa-balance/directions-site.png",
+      "bytes": 562622
+    },
+    {
+      "path": "research/qa-balance/footer-1440.png",
+      "bytes": 39987
+    },
+    {
+      "path": "research/qa-balance/footer-390.png",
+      "bytes": 37936
+    },
+    {
+      "path": "research/qa-balance/hero-1440.png",
+      "bytes": 198938
+    },
+    {
+      "path": "research/qa-balance/hero-390.png",
+      "bytes": 95197
+    },
+    {
+      "path": "research/qa-balance/hero-motion.webm",
+      "bytes": 1838376
+    },
+    {
+      "path": "research/qa-balance/hero-moving.png",
+      "bytes": 204887
+    },
+    {
+      "path": "research/qa-balance/import-1440.png",
+      "bytes": 304329
+    },
+    {
+      "path": "research/qa-balance/import-390.png",
+      "bytes": 70397
+    },
+    {
+      "path": "research/qa-balance/import-motion.webm",
+      "bytes": 2016150
+    },
+    {
+      "path": "research/qa-balance/import-moving.png",
+      "bytes": 296272
+    },
+    {
+      "path": "research/qa-balance/import-side-inspection.png",
+      "bytes": 216390
+    },
+    {
+      "path": "research/qa-balance/parts-1440.png",
+      "bytes": 261979
+    },
+    {
+      "path": "research/qa-balance/parts-390.png",
+      "bytes": 93165
+    },
+    {
+      "path": "research/qa-balance/sale-1440.png",
+      "bytes": 262499
+    },
+    {
+      "path": "research/qa-balance/sale-390.png",
+      "bytes": 108442
+    },
+    {
+      "path": "research/qa-balance/selection-1440.png",
+      "bytes": 198466
+    },
+    {
+      "path": "research/qa-balance/selection-390.png",
+      "bytes": 67663
+    },
+    {
+      "path": "research/qa-balance/site-1440-home.png",
+      "bytes": 1664189
+    },
+    {
+      "path": "research/qa-balance/site-390-home.png",
+      "bytes": 775852
+    },
+    {
+      "path": "research/qa-continuous/app-1440-final.png",
+      "bytes": 481112
+    },
+    {
+      "path": "research/qa-continuous/app-390-final.png",
+      "bytes": 207520
+    },
+    {
+      "path": "research/qa-continuous/hero-1440-cycles.webm",
+      "bytes": 8295257
+    },
+    {
+      "path": "research/qa-continuous/hero-1440-gesture--1.png",
+      "bytes": 455003
+    },
+    {
+      "path": "research/qa-continuous/hero-1440-gesture-1.png",
+      "bytes": 453320
+    },
+    {
+      "path": "research/qa-continuous/hero-1440-start.png",
+      "bytes": 453446
+    },
+    {
+      "path": "research/qa-continuous/hero-1440-stop.png",
+      "bytes": 455322
+    },
+    {
+      "path": "research/qa-continuous/hero-360-gesture--1.png",
+      "bytes": 199490
+    },
+    {
+      "path": "research/qa-continuous/hero-360-gesture-1.png",
+      "bytes": 201107
+    },
+    {
+      "path": "research/qa-continuous/hero-360-start.png",
+      "bytes": 190582
+    },
+    {
+      "path": "research/qa-continuous/hero-390-cycles.webm",
+      "bytes": 6334284
+    },
+    {
+      "path": "research/qa-continuous/hero-390-gesture--1.png",
+      "bytes": 205954
+    },
+    {
+      "path": "research/qa-continuous/hero-390-gesture-1.png",
+      "bytes": 207971
+    },
+    {
+      "path": "research/qa-continuous/hero-390-start.png",
+      "bytes": 196560
+    },
+    {
+      "path": "research/qa-continuous/hero-390-stop.png",
+      "bytes": 207016
+    },
+    {
+      "path": "research/qa-continuous/hero-430-gesture--1.png",
+      "bytes": 210967
+    },
+    {
+      "path": "research/qa-continuous/hero-430-gesture-1.png",
+      "bytes": 211621
+    },
+    {
+      "path": "research/qa-continuous/hero-430-start.png",
+      "bytes": 206741
+    },
+    {
+      "path": "research/qa-continuous/hero-768-gesture--1.png",
+      "bytes": 289092
+    },
+    {
+      "path": "research/qa-continuous/hero-768-gesture-1.png",
+      "bytes": 290791
+    },
+    {
+      "path": "research/qa-continuous/hero-768-start.png",
+      "bytes": 278918
+    },
+    {
+      "path": "research/qa-continuous/hero-final.png",
+      "bytes": 185344
+    },
+    {
+      "path": "research/qa-continuous/site-1440-final.png",
+      "bytes": 455322
+    },
+    {
+      "path": "research/qa-continuous/site-390-final.png",
+      "bytes": 207016
+    },
+    {
+      "path": "research/qa-final-v4/app-390-service-sale.png",
+      "bytes": 248466
+    },
+    {
+      "path": "research/qa-final-v4/classic-1440.png",
+      "bytes": 222891
+    },
+    {
+      "path": "research/qa-final-v4/classic-390.png",
+      "bytes": 96639
+    },
+    {
+      "path": "research/qa-final-v4/classic-motion.gif",
+      "bytes": 836067
+    },
+    {
+      "path": "research/qa-final-v4/detailing-1440.png",
+      "bytes": 273402
+    },
+    {
+      "path": "research/qa-final-v4/detailing-390.png",
+      "bytes": 75779
+    },
+    {
+      "path": "research/qa-final-v4/detailing-motion.gif",
+      "bytes": 312661
+    },
+    {
+      "path": "research/qa-final-v4/footer-1440.png",
+      "bytes": 39987
+    },
+    {
+      "path": "research/qa-final-v4/footer-390.png",
+      "bytes": 37936
+    },
+    {
+      "path": "research/qa-final-v4/hero-1440.png",
+      "bytes": 208677
+    },
+    {
+      "path": "research/qa-final-v4/hero-390.png",
+      "bytes": 94816
+    },
+    {
+      "path": "research/qa-final-v4/hero-motion.gif",
+      "bytes": 1549927
+    },
+    {
+      "path": "research/qa-final-v4/hero-motion.webm",
+      "bytes": 1813351
+    },
+    {
+      "path": "research/qa-final-v4/hero-moving.png",
+      "bytes": 212302
+    },
+    {
+      "path": "research/qa-final-v4/hover-off.png",
+      "bytes": 304787
+    },
+    {
+      "path": "research/qa-final-v4/hover-on.png",
+      "bytes": 306010
+    },
+    {
+      "path": "research/qa-final-v4/hover-states.gif",
+      "bytes": 230747
+    },
+    {
+      "path": "research/qa-final-v4/import-1440.png",
+      "bytes": 308409
+    },
+    {
+      "path": "research/qa-final-v4/import-390.png",
+      "bytes": 71000
+    },
+    {
+      "path": "research/qa-final-v4/import-motion.webm",
+      "bytes": 2008672
+    },
+    {
+      "path": "research/qa-final-v4/import-moving.png",
+      "bytes": 299828
+    },
+    {
+      "path": "research/qa-final-v4/parts-1440.png",
+      "bytes": 237024
+    },
+    {
+      "path": "research/qa-final-v4/parts-390.png",
+      "bytes": 82925
+    },
+    {
+      "path": "research/qa-final-v4/parts-motion.gif",
+      "bytes": 4792639
+    },
+    {
+      "path": "research/qa-final-v4/sale-1440.png",
+      "bytes": 239307
+    },
+    {
+      "path": "research/qa-final-v4/sale-390.png",
+      "bytes": 98808
+    },
+    {
+      "path": "research/qa-final-v4/sale-motion.gif",
+      "bytes": 1096631
+    },
+    {
+      "path": "research/qa-final-v4/selection-1440.png",
+      "bytes": 199905
+    },
+    {
+      "path": "research/qa-final-v4/selection-390.png",
+      "bytes": 68114
+    },
+    {
+      "path": "research/qa-final-v4/selection-motion.gif",
+      "bytes": 1358367
+    },
+    {
+      "path": "research/qa-final-v4/site-1440-home.png",
+      "bytes": 1656270
+    },
+    {
+      "path": "research/qa-final-v4/site-390-home.png",
+      "bytes": 772071
+    },
+    {
+      "path": "research/qa-final-v4/tap-off.png",
+      "bytes": 75779
+    },
+    {
+      "path": "research/qa-final-v4/tap-on.png",
+      "bytes": 67259
+    },
+    {
+      "path": "research/qa-final-v4/tap-states.gif",
+      "bytes": 165366
+    },
+    {
+      "path": "research/qa-fit/app-390-service-import.png",
+      "bytes": 280561
+    },
+    {
+      "path": "research/qa-fit/app-390-service-selection.png",
+      "bytes": 225292
+    },
+    {
+      "path": "research/qa-fit/classic-1440.png",
+      "bytes": 205114
+    },
+    {
+      "path": "research/qa-fit/classic-390.png",
+      "bytes": 90668
+    },
+    {
+      "path": "research/qa-fit/detailing-1440.png",
+      "bytes": 305569
+    },
+    {
+      "path": "research/qa-fit/detailing-390.png",
+      "bytes": 85370
+    },
+    {
+      "path": "research/qa-fit/directions-app.png",
+      "bytes": 665497
+    },
+    {
+      "path": "research/qa-fit/directions-site.png",
+      "bytes": 564971
+    },
+    {
+      "path": "research/qa-fit/footer-1440.png",
+      "bytes": 39769
+    },
+    {
+      "path": "research/qa-fit/footer-390.png",
+      "bytes": 37936
+    },
+    {
+      "path": "research/qa-fit/hero-1440-end.png",
+      "bytes": 421568
+    },
+    {
+      "path": "research/qa-fit/hero-1440-gesture--1.png",
+      "bytes": 422344
+    },
+    {
+      "path": "research/qa-fit/hero-1440-gesture-1.png",
+      "bytes": 420159
+    },
+    {
+      "path": "research/qa-fit/hero-1440-start.png",
+      "bytes": 427929
+    },
+    {
+      "path": "research/qa-fit/hero-1440-turn.png",
+      "bytes": 424570
+    },
+    {
+      "path": "research/qa-fit/hero-1440.png",
+      "bytes": 179458
+    },
+    {
+      "path": "research/qa-fit/hero-360-end.png",
+      "bytes": 196287
+    },
+    {
+      "path": "research/qa-fit/hero-360-gesture--1.png",
+      "bytes": 194283
+    },
+    {
+      "path": "research/qa-fit/hero-360-gesture-1.png",
+      "bytes": 197601
+    },
+    {
+      "path": "research/qa-fit/hero-360-start.png",
+      "bytes": 194071
+    },
+    {
+      "path": "research/qa-fit/hero-360-turn.png",
+      "bytes": 194309
+    },
+    {
+      "path": "research/qa-fit/hero-390-end.png",
+      "bytes": 202471
+    },
+    {
+      "path": "research/qa-fit/hero-390-gesture--1.png",
+      "bytes": 200193
+    },
+    {
+      "path": "research/qa-fit/hero-390-gesture-1.png",
+      "bytes": 204006
+    },
+    {
+      "path": "research/qa-fit/hero-390-start.png",
+      "bytes": 199925
+    },
+    {
+      "path": "research/qa-fit/hero-390-turn.png",
+      "bytes": 200537
+    },
+    {
+      "path": "research/qa-fit/hero-390.png",
+      "bytes": 88316
+    },
+    {
+      "path": "research/qa-fit/hero-430-end.png",
+      "bytes": 195815
+    },
+    {
+      "path": "research/qa-fit/hero-430-gesture--1.png",
+      "bytes": 194995
+    },
+    {
+      "path": "research/qa-fit/hero-430-gesture-1.png",
+      "bytes": 195810
+    },
+    {
+      "path": "research/qa-fit/hero-430-start.png",
+      "bytes": 196076
+    },
+    {
+      "path": "research/qa-fit/hero-430-turn.png",
+      "bytes": 195683
+    },
+    {
+      "path": "research/qa-fit/hero-768-end.png",
+      "bytes": 276617
+    },
+    {
+      "path": "research/qa-fit/hero-768-gesture--1.png",
+      "bytes": 276742
+    },
+    {
+      "path": "research/qa-fit/hero-768-gesture-1.png",
+      "bytes": 275221
+    },
+    {
+      "path": "research/qa-fit/hero-768-start.png",
+      "bytes": 277466
+    },
+    {
+      "path": "research/qa-fit/hero-768-turn.png",
+      "bytes": 276866
+    },
+    {
+      "path": "research/qa-fit/hero-motion.webm",
+      "bytes": 1843637
+    },
+    {
+      "path": "research/qa-fit/hero-moving.png",
+      "bytes": 184913
+    },
+    {
+      "path": "research/qa-fit/import-1440.png",
+      "bytes": 285547
+    },
+    {
+      "path": "research/qa-fit/import-390.png",
+      "bytes": 65435
+    },
+    {
+      "path": "research/qa-fit/import-motion.webm",
+      "bytes": 2010640
+    },
+    {
+      "path": "research/qa-fit/import-moving.png",
+      "bytes": 276725
+    },
+    {
+      "path": "research/qa-fit/import-side-inspection.png",
+      "bytes": 198821
+    },
+    {
+      "path": "research/qa-fit/parts-1440.png",
+      "bytes": 261979
+    },
+    {
+      "path": "research/qa-fit/parts-390.png",
+      "bytes": 93165
+    },
+    {
+      "path": "research/qa-fit/sale-1440.png",
+      "bytes": 262499
+    },
+    {
+      "path": "research/qa-fit/sale-390.png",
+      "bytes": 108442
+    },
+    {
+      "path": "research/qa-fit/selection-1440.png",
+      "bytes": 182972
+    },
+    {
+      "path": "research/qa-fit/selection-390.png",
+      "bytes": 62826
+    },
+    {
+      "path": "research/qa-mini/about-footer.png",
+      "bytes": 41935
+    },
+    {
+      "path": "research/qa-mini/desktop-after-catalog.png",
+      "bytes": 1028042
+    },
+    {
+      "path": "research/qa-mini/desktop-after-services.png",
+      "bytes": 513948
+    },
+    {
+      "path": "research/qa-mini/desktop-before-catalog.png",
+      "bytes": 1028045
+    },
+    {
+      "path": "research/qa-mini/desktop-before-services.png",
+      "bytes": 513948
+    },
+    {
+      "path": "research/qa-mini/directions-list.png",
+      "bytes": 406856
+    },
+    {
+      "path": "research/qa-mini/final-about.png",
+      "bytes": 194739
+    },
+    {
+      "path": "research/qa-mini/final-catalog.png",
+      "bytes": 248477
+    },
+    {
+      "path": "research/qa-mini/final-favorites.png",
+      "bytes": 100423
+    },
+    {
+      "path": "research/qa-mini/final-service-sale.png",
+      "bytes": 136847
+    },
+    {
+      "path": "research/qa-mini/final-services.png",
+      "bytes": 152852
+    },
+    {
+      "path": "research/qa-mini/screen-classic.png",
+      "bytes": 114642
+    },
+    {
+      "path": "research/qa-mini/screen-detailing.png",
+      "bytes": 130955
+    },
+    {
+      "path": "research/qa-mini/screen-import.png",
+      "bytes": 125521
+    },
+    {
+      "path": "research/qa-mini/screen-parts.png",
+      "bytes": 140773
+    },
+    {
+      "path": "research/qa-mini/screen-sale.png",
+      "bytes": 102812
+    },
+    {
+      "path": "research/qa-mini/screen-selection.png",
+      "bytes": 119334
+    },
+    {
+      "path": "research/qa-mini/transitions-slow-390.webm",
+      "bytes": 2346674
+    },
+    {
+      "path": "research/qa-once/final-1440.png",
+      "bytes": 458157
+    },
+    {
+      "path": "research/qa-once/final-390.png",
+      "bytes": 209399
+    },
+    {
+      "path": "research/qa-pause/app-1440-1.png",
+      "bytes": 194570
+    },
+    {
+      "path": "research/qa-pause/app-1440-4.63.png",
+      "bytes": 204717
+    },
+    {
+      "path": "research/qa-pause/app-1440-6.png",
+      "bytes": 203392
+    },
+    {
+      "path": "research/qa-pause/app-1440-final.png",
+      "bytes": 484066
+    },
+    {
+      "path": "research/qa-pause/app-390-1.png",
+      "bytes": 73448
+    },
+    {
+      "path": "research/qa-pause/app-390-4.63.png",
+      "bytes": 78284
+    },
+    {
+      "path": "research/qa-pause/app-390-6.png",
+      "bytes": 79169
+    },
+    {
+      "path": "research/qa-pause/app-390-final.png",
+      "bytes": 209399
+    },
+    {
+      "path": "research/qa-pause/hero-final.png",
+      "bytes": 186744
+    },
+    {
+      "path": "research/qa-pause/site-1440-1.png",
+      "bytes": 179905
+    },
+    {
+      "path": "research/qa-pause/site-1440-4.63.png",
+      "bytes": 189815
+    },
+    {
+      "path": "research/qa-pause/site-1440-6.png",
+      "bytes": 189583
+    },
+    {
+      "path": "research/qa-pause/site-1440-final.png",
+      "bytes": 458157
+    },
+    {
+      "path": "research/qa-pause/site-390-1.png",
+      "bytes": 73129
+    },
+    {
+      "path": "research/qa-pause/site-390-4.63.png",
+      "bytes": 77823
+    },
+    {
+      "path": "research/qa-pause/site-390-6.png",
+      "bytes": 78842
+    },
+    {
+      "path": "research/qa-pause/site-390-final.png",
+      "bytes": 208811
+    },
+    {
+      "path": "research/qa-precision/classic-1440.png",
+      "bytes": 227928
+    },
+    {
+      "path": "research/qa-precision/classic-390.png",
+      "bytes": 98982
+    },
+    {
+      "path": "research/qa-precision/detailing-1440.png",
+      "bytes": 249189
+    },
+    {
+      "path": "research/qa-precision/detailing-390.png",
+      "bytes": 76969
+    },
+    {
+      "path": "research/qa-precision/directions-app.png",
+      "bytes": 625794
+    },
+    {
+      "path": "research/qa-precision/directions-site.png",
+      "bytes": 525167
+    },
+    {
+      "path": "research/qa-precision/hero-1440-gesture--1.png",
+      "bytes": 427182
+    },
+    {
+      "path": "research/qa-precision/hero-1440-gesture-1.png",
+      "bytes": 427697
+    },
+    {
+      "path": "research/qa-precision/hero-1440-pause.png",
+      "bytes": 423755
+    },
+    {
+      "path": "research/qa-precision/hero-1440-start.png",
+      "bytes": 418486
+    },
+    {
+      "path": "research/qa-precision/hero-1440-stop.png",
+      "bytes": 428153
+    },
+    {
+      "path": "research/qa-precision/hero-1440-three-cycles.webm",
+      "bytes": 7766234
+    },
+    {
+      "path": "research/qa-precision/hero-1440.png",
+      "bytes": 186637
+    },
+    {
+      "path": "research/qa-precision/hero-360-gesture--1.png",
+      "bytes": 200179
+    },
+    {
+      "path": "research/qa-precision/hero-360-gesture-1.png",
+      "bytes": 202634
+    },
+    {
+      "path": "research/qa-precision/hero-360-start.png",
+      "bytes": 186371
+    },
+    {
+      "path": "research/qa-precision/hero-390-gesture--1.png",
+      "bytes": 206789
+    },
+    {
+      "path": "research/qa-precision/hero-390-gesture-1.png",
+      "bytes": 209648
+    },
+    {
+      "path": "research/qa-precision/hero-390-pause.png",
+      "bytes": 200410
+    },
+    {
+      "path": "research/qa-precision/hero-390-start.png",
+      "bytes": 195360
+    },
+    {
+      "path": "research/qa-precision/hero-390-stop.png",
+      "bytes": 208319
+    },
+    {
+      "path": "research/qa-precision/hero-390-three-cycles.webm",
+      "bytes": 4791894
+    },
+    {
+      "path": "research/qa-precision/hero-390.png",
+      "bytes": 89088
+    },
+    {
+      "path": "research/qa-precision/hero-430-gesture--1.png",
+      "bytes": 210102
+    },
+    {
+      "path": "research/qa-precision/hero-430-gesture-1.png",
+      "bytes": 209997
+    },
+    {
+      "path": "research/qa-precision/hero-430-start.png",
+      "bytes": 205097
+    },
+    {
+      "path": "research/qa-precision/hero-768-gesture--1.png",
+      "bytes": 305398
+    },
+    {
+      "path": "research/qa-precision/hero-768-gesture-1.png",
+      "bytes": 308080
+    },
+    {
+      "path": "research/qa-precision/hero-768-start.png",
+      "bytes": 285353
+    },
+    {
+      "path": "research/qa-precision/import-1440.png",
+      "bytes": 299310
+    },
+    {
+      "path": "research/qa-precision/import-390.png",
+      "bytes": 68855
+    },
+    {
+      "path": "research/qa-precision/import-side-inspection.png",
+      "bytes": 215134
+    },
+    {
+      "path": "research/qa-precision/parts-1440.png",
+      "bytes": 244972
+    },
+    {
+      "path": "research/qa-precision/parts-390.png",
+      "bytes": 89479
+    },
+    {
+      "path": "research/qa-precision/sale-1440.png",
+      "bytes": 195952
+    },
+    {
+      "path": "research/qa-precision/sale-390.png",
+      "bytes": 89496
+    },
+    {
+      "path": "research/qa-precision/selection-1440.png",
+      "bytes": 200117
+    },
+    {
+      "path": "research/qa-precision/selection-390.png",
+      "bytes": 68033
+    },
+    {
+      "path": "research/qa-style-2026-11-25/app-390-service-sale.png",
+      "bytes": 210730
+    },
+    {
+      "path": "research/qa-style-2026-11-25/classic-1440.png",
+      "bytes": 222038
+    },
+    {
+      "path": "research/qa-style-2026-11-25/classic-390.png",
+      "bytes": 93042
+    },
+    {
+      "path": "research/qa-style-2026-11-25/detailing-1440.png",
+      "bytes": 214671
+    },
+    {
+      "path": "research/qa-style-2026-11-25/detailing-390.png",
+      "bytes": 73858
+    },
+    {
+      "path": "research/qa-style-2026-11-25/footer-1440.png",
+      "bytes": 39987
+    },
+    {
+      "path": "research/qa-style-2026-11-25/footer-390.png",
+      "bytes": 37936
+    },
+    {
+      "path": "research/qa-style-2026-11-25/hero-1440.png",
+      "bytes": 206003
+    },
+    {
+      "path": "research/qa-style-2026-11-25/hero-390.png",
+      "bytes": 88822
+    },
+    {
+      "path": "research/qa-style-2026-11-25/hero-before.png",
+      "bytes": 208903
+    },
+    {
+      "path": "research/qa-style-2026-11-25/hero-motion.webm",
+      "bytes": 1801699
+    },
+    {
+      "path": "research/qa-style-2026-11-25/hero-moving.png",
+      "bytes": 211395
+    },
+    {
+      "path": "research/qa-style-2026-11-25/import-1440.png",
+      "bytes": 313764
+    },
+    {
+      "path": "research/qa-style-2026-11-25/import-390.png",
+      "bytes": 71233
+    },
+    {
+      "path": "research/qa-style-2026-11-25/import-before.png",
+      "bytes": 343815
+    },
+    {
+      "path": "research/qa-style-2026-11-25/import-motion.webm",
+      "bytes": 2011211
+    },
+    {
+      "path": "research/qa-style-2026-11-25/import-moving.png",
+      "bytes": 304876
+    },
+    {
+      "path": "research/qa-style-2026-11-25/parts-1440.png",
+      "bytes": 188034
+    },
+    {
+      "path": "research/qa-style-2026-11-25/parts-390.png",
+      "bytes": 72885
+    },
+    {
+      "path": "research/qa-style-2026-11-25/sale-1440.png",
+      "bytes": 113202
+    },
+    {
+      "path": "research/qa-style-2026-11-25/sale-390.png",
+      "bytes": 60963
+    },
+    {
+      "path": "research/qa-style-2026-11-25/selection-1440.png",
+      "bytes": 199846
+    },
+    {
+      "path": "research/qa-style-2026-11-25/selection-390.png",
+      "bytes": 68118
+    },
+    {
+      "path": "research/qa-style-2026-11-25/site-1440-home.png",
+      "bytes": 1589324
+    },
+    {
+      "path": "research/qa-style-2026-11-25/site-390-home.png",
+      "bytes": 742674
+    },
+    {
+      "path": "research/recordings/classic.webm",
+      "bytes": 750508
+    },
+    {
+      "path": "research/recordings/detailing.webm",
+      "bytes": 2062783
+    },
+    {
+      "path": "research/recordings/hero.webm",
+      "bytes": 1195399
+    },
+    {
+      "path": "research/recordings/import.webm",
+      "bytes": 1142650
+    },
+    {
+      "path": "research/recordings/parts.webm",
+      "bytes": 1961983
+    },
+    {
+      "path": "research/recordings/sale.webm",
+      "bytes": 1285223
+    },
+    {
+      "path": "research/recordings/selection.webm",
+      "bytes": 1949971
+    },
+    {
+      "path": "research/screenshots/about-mobile.png",
+      "bytes": 691691
+    },
+    {
+      "path": "research/screenshots/app-1280.png",
+      "bytes": 841113
+    },
+    {
+      "path": "research/screenshots/app-1440.png",
+      "bytes": 892737
+    },
+    {
+      "path": "research/screenshots/app-1920.png",
+      "bytes": 1109036
+    },
+    {
+      "path": "research/screenshots/app-360.png",
+      "bytes": 245590
+    },
+    {
+      "path": "research/screenshots/app-390.png",
+      "bytes": 270388
+    },
+    {
+      "path": "research/screenshots/app-430.png",
+      "bytes": 298353
+    },
+    {
+      "path": "research/screenshots/app-desktop.png",
+      "bytes": 604925
+    },
+    {
+      "path": "research/screenshots/app-mobile.png",
+      "bytes": 111393
+    },
+    {
+      "path": "research/screenshots/desktop-home-final.png",
+      "bytes": 982078
+    },
+    {
+      "path": "research/screenshots/f90-hood-open.png",
+      "bytes": 432367
+    },
+    {
+      "path": "research/screenshots/f90-normalized.png",
+      "bytes": 462813
+    },
+    {
+      "path": "research/screenshots/final-classic.png",
+      "bytes": 231534
+    },
+    {
+      "path": "research/screenshots/final-detailing.png",
+      "bytes": 236345
+    },
+    {
+      "path": "research/screenshots/final-hero.png",
+      "bytes": 197517
+    },
+    {
+      "path": "research/screenshots/final-import.png",
+      "bytes": 246277
+    },
+    {
+      "path": "research/screenshots/final-parts.png",
+      "bytes": 207578
+    },
+    {
+      "path": "research/screenshots/final-sale.png",
+      "bytes": 222351
+    },
+    {
+      "path": "research/screenshots/final-selection.png",
+      "bytes": 231640
+    },
+    {
+      "path": "research/screenshots/headlight-sequence.png",
+      "bytes": 75830
+    },
+    {
+      "path": "research/screenshots/hero-replay.png",
+      "bytes": 172588
+    },
+    {
+      "path": "research/screenshots/hero-rotated.png",
+      "bytes": 186825
+    },
+    {
+      "path": "research/screenshots/hero-zoom.png",
+      "bytes": 193880
+    },
+    {
+      "path": "research/screenshots/mini-catalog-final.png",
+      "bytes": 207288
+    },
+    {
+      "path": "research/screenshots/mobile-classic.png",
+      "bytes": 68285
+    },
+    {
+      "path": "research/screenshots/mobile-detailing.png",
+      "bytes": 73302
+    },
+    {
+      "path": "research/screenshots/mobile-home.png",
+      "bytes": 246164
+    },
+    {
+      "path": "research/screenshots/mobile-import.png",
+      "bytes": 61123
+    },
+    {
+      "path": "research/screenshots/mobile-parts.png",
+      "bytes": 86516
+    },
+    {
+      "path": "research/screenshots/mobile-sale.png",
+      "bytes": 74981
+    },
+    {
+      "path": "research/screenshots/mobile-selection.png",
+      "bytes": 70435
+    },
+    {
+      "path": "research/screenshots/redesign-detail-1440.png",
+      "bytes": 2091123
+    },
+    {
+      "path": "research/screenshots/scene-motion-sheet.png",
+      "bytes": 550094
+    },
+    {
+      "path": "research/screenshots/services-mobile.png",
+      "bytes": 175436
+    },
+    {
+      "path": "research/screenshots/site-1280.png",
+      "bytes": 738612
+    },
+    {
+      "path": "research/screenshots/site-1440.png",
+      "bytes": 781032
+    },
+    {
+      "path": "research/screenshots/site-1920.png",
+      "bytes": 877293
+    },
+    {
+      "path": "research/screenshots/site-360.png",
+      "bytes": 264026
+    },
+    {
+      "path": "research/screenshots/site-390.png",
+      "bytes": 286804
+    },
+    {
+      "path": "research/screenshots/site-430.png",
+      "bytes": 303533
+    },
+    {
+      "path": "research/screenshots/site-desktop.png",
+      "bytes": 485215
+    },
+    {
+      "path": "research/screenshots/surface-home.png",
+      "bytes": 806051
+    },
+    {
+      "path": "research/screenshots/video-f90-7s.png",
+      "bytes": 207061
+    },
+    {
+      "path": "research/site-theme/about-light.png",
+      "bytes": 511926
+    },
+    {
+      "path": "research/site-theme/filters-light.png",
+      "bytes": 211325
+    },
+    {
+      "path": "research/site-theme/form-dark.png",
+      "bytes": 45688
+    },
+    {
+      "path": "research/site-theme/form-light.png",
+      "bytes": 47793
+    },
+    {
+      "path": "research/site-theme/home-1366-dark.png",
+      "bytes": 727634
+    },
+    {
+      "path": "research/site-theme/home-1366-light.png",
+      "bytes": 791773
+    },
+    {
+      "path": "research/site-theme/home-1440-dark.png",
+      "bytes": 773696
+    },
+    {
+      "path": "research/site-theme/home-1440-light.png",
+      "bytes": 841355
+    },
+    {
+      "path": "research/site-theme/home-360-dark.png",
+      "bytes": 251614
+    },
+    {
+      "path": "research/site-theme/home-360-light.png",
+      "bytes": 268713
+    },
+    {
+      "path": "research/site-theme/home-390-dark.png",
+      "bytes": 270925
+    },
+    {
+      "path": "research/site-theme/home-390-light.png",
+      "bytes": 290583
+    },
+    {
+      "path": "research/site-theme/home-430-dark.png",
+      "bytes": 292509
+    },
+    {
+      "path": "research/site-theme/home-430-light.png",
+      "bytes": 311390
+    },
+    {
+      "path": "research/site-theme/scene-1440-classic-dark.png",
+      "bytes": 245421
+    },
+    {
+      "path": "research/site-theme/scene-1440-classic-light.png",
+      "bytes": 387117
+    },
+    {
+      "path": "research/site-theme/scene-1440-detailing-dark.png",
+      "bytes": 262612
+    },
+    {
+      "path": "research/site-theme/scene-1440-detailing-light.png",
+      "bytes": 371280
+    },
+    {
+      "path": "research/site-theme/scene-1440-import-dark.png",
+      "bytes": 287057
+    },
+    {
+      "path": "research/site-theme/scene-1440-import-light.png",
+      "bytes": 394849
+    },
+    {
+      "path": "research/site-theme/scene-1440-parts-dark.png",
+      "bytes": 272287
+    },
+    {
+      "path": "research/site-theme/scene-1440-parts-light.png",
+      "bytes": 434490
+    },
+    {
+      "path": "research/site-theme/scene-1440-sale-dark.png",
+      "bytes": 255375
+    },
+    {
+      "path": "research/site-theme/scene-1440-sale-light.png",
+      "bytes": 453254
+    },
+    {
+      "path": "research/site-theme/scene-1440-selection-dark.png",
+      "bytes": 237156
+    },
+    {
+      "path": "research/site-theme/scene-1440-selection-light.png",
+      "bytes": 345129
+    },
+    {
+      "path": "research/site-theme/scene-390-classic-dark.png",
+      "bytes": 136039
+    },
+    {
+      "path": "research/site-theme/scene-390-classic-light.png",
+      "bytes": 224883
+    },
+    {
+      "path": "research/site-theme/scene-390-detailing-dark.png",
+      "bytes": 144027
+    },
+    {
+      "path": "research/site-theme/scene-390-detailing-light.png",
+      "bytes": 236527
+    },
+    {
+      "path": "research/site-theme/scene-390-import-dark.png",
+      "bytes": 133852
+    },
+    {
+      "path": "research/site-theme/scene-390-import-light.png",
+      "bytes": 228346
+    },
+    {
+      "path": "research/site-theme/scene-390-parts-dark.png",
+      "bytes": 147661
+    },
+    {
+      "path": "research/site-theme/scene-390-parts-light.png",
+      "bytes": 238194
+    },
+    {
+      "path": "research/site-theme/scene-390-sale-dark.png",
+      "bytes": 105486
+    },
+    {
+      "path": "research/site-theme/scene-390-sale-light.png",
+      "bytes": 145852
+    },
+    {
+      "path": "research/site-theme/scene-390-selection-dark.png",
+      "bytes": 133291
+    },
+    {
+      "path": "research/site-theme/scene-390-selection-light.png",
+      "bytes": 224653
+    },
+    {
+      "path": "research/stage1/app-dark.png",
+      "bytes": 181713
+    },
+    {
+      "path": "research/stage1/app-light.png",
+      "bytes": 111670
+    },
+    {
+      "path": "research/stage1/featured.png",
+      "bytes": 913916
+    },
+    {
+      "path": "research/stage1/menu.png",
+      "bytes": 88726
+    },
+    {
+      "path": "research/stage1/site-1440.png",
+      "bytes": 738532
+    },
+    {
+      "path": "research/stage1/site-360.png",
+      "bytes": 252811
+    },
+    {
+      "path": "research/stage1/site-390.png",
+      "bytes": 270454
+    },
+    {
+      "path": "research/stage1/site-430.png",
+      "bytes": 293153
+    },
+    {
+      "path": "research/stage3/banner-360.png",
+      "bytes": 1244220
+    },
+    {
+      "path": "research/stage3/banner-390.png",
+      "bytes": 1296255
+    },
+    {
+      "path": "research/stage3/banner-430.png",
+      "bytes": 1403521
+    },
+    {
+      "path": "research/stage3/light-banner-360.png",
+      "bytes": 1243560
+    },
+    {
+      "path": "research/stage3/light-banner-390.png",
+      "bytes": 1295572
+    },
+    {
+      "path": "research/stage3/light-banner-430.png",
+      "bytes": 1386200
+    },
+    {
+      "path": "research/stage3/light-scene-360.png",
+      "bytes": 1190446
+    },
+    {
+      "path": "research/stage3/light-scene-390.png",
+      "bytes": 1229780
+    },
+    {
+      "path": "research/stage3/light-scene-430.png",
+      "bytes": 1267113
+    },
+    {
+      "path": "research/stage3/light-services-360.png",
+      "bytes": 1403492
+    },
+    {
+      "path": "research/stage3/light-services-390.png",
+      "bytes": 1466380
+    },
+    {
+      "path": "research/stage3/light-services-430.png",
+      "bytes": 1558375
+    },
+    {
+      "path": "research/mini-brand/1440-about-dark.png",
+      "bytes": 413176
+    },
+    {
+      "path": "research/mini-brand/1440-about-light.png",
+      "bytes": 349641
+    },
+    {
+      "path": "research/mini-brand/1440-catalog-dark.png",
+      "bytes": 565006
+    },
+    {
+      "path": "research/mini-brand/1440-catalog-light.png",
+      "bytes": 532416
+    },
+    {
+      "path": "research/mini-brand/1440-favorites-dark.png",
+      "bytes": 245894
+    },
+    {
+      "path": "research/mini-brand/1440-favorites-light.png",
+      "bytes": 202988
+    },
+    {
+      "path": "research/mini-brand/1440-form-dark.png",
+      "bytes": 103198
+    },
+    {
+      "path": "research/mini-brand/1440-form-light.png",
+      "bytes": 102035
+    },
+    {
+      "path": "research/mini-brand/1440-services-dark.png",
+      "bytes": 394266
+    },
+    {
+      "path": "research/mini-brand/1440-services-light.png",
+      "bytes": 365743
+    },
+    {
+      "path": "research/mini-brand/360-about-dark.png",
+      "bytes": 152712
+    },
+    {
+      "path": "research/mini-brand/360-about-light.png",
+      "bytes": 132568
+    },
+    {
+      "path": "research/mini-brand/360-catalog-dark.png",
+      "bytes": 213296
+    },
+    {
+      "path": "research/mini-brand/360-catalog-light.png",
+      "bytes": 196920
+    },
+    {
+      "path": "research/mini-brand/360-favorites-dark.png",
+      "bytes": 95333
+    },
+    {
+      "path": "research/mini-brand/360-favorites-light.png",
+      "bytes": 81875
+    },
+    {
+      "path": "research/mini-brand/360-form-dark.png",
+      "bytes": 35674
+    },
+    {
+      "path": "research/mini-brand/360-form-light.png",
+      "bytes": 34227
+    },
+    {
+      "path": "research/mini-brand/360-services-dark.png",
+      "bytes": 122019
+    },
+    {
+      "path": "research/mini-brand/360-services-light.png",
+      "bytes": 114301
+    },
+    {
+      "path": "research/mini-brand/390-about-dark.png",
+      "bytes": 160248
+    },
+    {
+      "path": "research/mini-brand/390-about-light.png",
+      "bytes": 139450
+    },
+    {
+      "path": "research/mini-brand/390-catalog-dark.png",
+      "bytes": 224346
+    },
+    {
+      "path": "research/mini-brand/390-catalog-light.png",
+      "bytes": 213422
+    },
+    {
+      "path": "research/mini-brand/390-favorites-dark.png",
+      "bytes": 99892
+    },
+    {
+      "path": "research/mini-brand/390-favorites-light.png",
+      "bytes": 85768
+    },
+    {
+      "path": "research/mini-brand/390-form-dark.png",
+      "bytes": 36597
+    },
+    {
+      "path": "research/mini-brand/390-form-light.png",
+      "bytes": 35018
+    },
+    {
+      "path": "research/mini-brand/390-services-dark.png",
+      "bytes": 133630
+    },
+    {
+      "path": "research/mini-brand/390-services-light.png",
+      "bytes": 125864
+    },
+    {
+      "path": "research/mini-brand/430-about-dark.png",
+      "bytes": 171761
+    },
+    {
+      "path": "research/mini-brand/430-about-light.png",
+      "bytes": 151799
+    },
+    {
+      "path": "research/mini-brand/430-catalog-dark.png",
+      "bytes": 238472
+    },
+    {
+      "path": "research/mini-brand/430-catalog-light.png",
+      "bytes": 226444
+    },
+    {
+      "path": "research/mini-brand/430-favorites-dark.png",
+      "bytes": 106604
+    },
+    {
+      "path": "research/mini-brand/430-favorites-light.png",
+      "bytes": 91928
+    },
+    {
+      "path": "research/mini-brand/430-form-dark.png",
+      "bytes": 36636
+    },
+    {
+      "path": "research/mini-brand/430-form-light.png",
+      "bytes": 35047
+    },
+    {
+      "path": "research/mini-brand/430-services-dark.png",
+      "bytes": 144307
+    },
+    {
+      "path": "research/mini-brand/430-services-light.png",
+      "bytes": 136414
+    },
+    {
+      "path": "research/mini-brand/light-filter-sort.png",
+      "bytes": 161812
+    },
+    {
+      "path": "research/mini-brand/live-classic-dark.png",
+      "bytes": 149192
+    },
+    {
+      "path": "research/mini-brand/live-classic-light.png",
+      "bytes": 138563
+    },
+    {
+      "path": "research/mini-brand/live-detailing-dark.png",
+      "bytes": 134826
+    },
+    {
+      "path": "research/mini-brand/live-detailing-light.png",
+      "bytes": 114966
+    },
+    {
+      "path": "research/mini-brand/live-import-dark.png",
+      "bytes": 152087
+    },
+    {
+      "path": "research/mini-brand/live-import-light.png",
+      "bytes": 143255
+    },
+    {
+      "path": "research/mini-brand/live-parts-dark.png",
+      "bytes": 160202
+    },
+    {
+      "path": "research/mini-brand/live-parts-light.png",
+      "bytes": 137866
+    },
+    {
+      "path": "research/mini-brand/live-sale-dark.png",
+      "bytes": 116041
+    },
+    {
+      "path": "research/mini-brand/live-sale-light.png",
+      "bytes": 101999
+    },
+    {
+      "path": "research/mini-brand/live-selection-dark.png",
+      "bytes": 136287
+    },
+    {
+      "path": "research/mini-brand/live-selection-light.png",
+      "bytes": 125934
+    }
+  ],
+  "retained": "All assets, historical photo references and models retained: uncertain source value and dynamic dependencies. Git and runtime preserved.",
+  "afterBytesBeforeCommit": 842081990,
+  "retainedOutsideManifest": [
+    {
+      "path": "assets/scenes/damper-model.glb.gz",
+      "bytes": 438134
+    },
+    {
+      "path": "assets/scenes/detailing-model.glb.gz",
+      "bytes": 9200888
+    },
+    {
+      "path": "assets/scenes/detailing-preview.webp",
+      "bytes": 19414
+    },
+    {
+      "path": "assets/scenes/parts-model.glb.gz",
+      "bytes": 3499407
+    },
+    {
+      "path": "assets/scenes/parts-preview.webp",
+      "bytes": 16430
+    },
+    {
+      "path": "assets/scenes/sale-model.glb.gz",
+      "bytes": 10118719
+    },
+    {
+      "path": "assets/scenes/sale-preview.webp",
+      "bytes": 16918
+    },
+    {
+      "path": "assets/video/bmw-m5-arrival.mp4",
+      "bytes": 754350
+    },
+    {
+      "path": "assets/video/bmw-m5-cutout.webm",
+      "bytes": 1182969
+    },
+    {
+      "path": "assets/video/bmw-m5-still.png",
+      "bytes": 570431
+    },
+    {
+      "path": "assets/video/kling-arrival.mp4",
+      "bytes": 1422658
+    },
+    {
+      "path": "assets/video/kling-wheels.mp4",
+      "bytes": 911793
+    },
+    {
+      "path": "assets/video/porsche-arrival-poster.webp",
+      "bytes": 27136
+    },
+    {
+      "path": "assets/video/porsche-arrival.mp4",
+      "bytes": 901888
+    },
+    {
+      "path": "assets/video/porsche-door-close.mp4",
+      "bytes": 126219
+    },
+    {
+      "path": "assets/video/porsche-door-open.mp4",
+      "bytes": 126339
+    },
+    {
+      "path": "assets/video/porsche-door-open.webp",
+      "bytes": 22646
+    },
+    {
+      "path": "assets/cars/3184/01.webp",
+      "bytes": 89282
+    },
+    {
+      "path": "assets/cars/3184/02.webp",
+      "bytes": 86752
+    },
+    {
+      "path": "assets/cars/3184/03.webp",
+      "bytes": 53308
+    },
+    {
+      "path": "assets/cars/3184/04.webp",
+      "bytes": 94600
+    },
+    {
+      "path": "assets/cars/3184/05.webp",
+      "bytes": 119554
+    },
+    {
+      "path": "assets/cars/3184/06.webp",
+      "bytes": 83766
+    },
+    {
+      "path": "assets/cars/3184/07.webp",
+      "bytes": 127134
+    },
+    {
+      "path": "assets/cars/3184/08.webp",
+      "bytes": 107528
+    },
+    {
+      "path": "assets/cars/3184/09.webp",
+      "bytes": 51208
+    },
+    {
+      "path": "assets/cars/3184/10.webp",
+      "bytes": 51360
+    },
+    {
+      "path": "assets/cars/3184/11.webp",
+      "bytes": 79378
+    },
+    {
+      "path": "assets/cars/3184/12.webp",
+      "bytes": 61794
+    },
+    {
+      "path": "assets/cars/3184/13.webp",
+      "bytes": 88452
+    },
+    {
+      "path": "assets/cars/3184/14.webp",
+      "bytes": 67702
+    },
+    {
+      "path": "assets/cars/3184/15.webp",
+      "bytes": 77088
+    },
+    {
+      "path": "assets/cars/3184/16.webp",
+      "bytes": 85992
+    },
+    {
+      "path": "assets/cars/3184/17.webp",
+      "bytes": 45598
+    },
+    {
+      "path": "assets/cars/3184/18.webp",
+      "bytes": 37278
+    },
+    {
+      "path": "assets/cars/3184/19.webp",
+      "bytes": 64518
+    },
+    {
+      "path": "assets/cars/3184/20.webp",
+      "bytes": 92192
+    },
+    {
+      "path": "assets/cars/3184/21.webp",
+      "bytes": 56516
+    },
+    {
+      "path": "assets/cars/3184/22.webp",
+      "bytes": 117048
+    },
+    {
+      "path": "assets/cars/3184/23.webp",
+      "bytes": 100656
+    },
+    {
+      "path": "assets/cars/3184/24.webp",
+      "bytes": 71818
+    },
+    {
+      "path": "assets/cars/4223/01.webp",
+      "bytes": 54812
+    },
+    {
+      "path": "assets/cars/4223/02.webp",
+      "bytes": 51666
+    },
+    {
+      "path": "assets/cars/4223/03.webp",
+      "bytes": 64428
+    },
+    {
+      "path": "assets/cars/4223/04.webp",
+      "bytes": 67806
+    },
+    {
+      "path": "assets/cars/4378/01.webp",
+      "bytes": 77636
+    },
+    {
+      "path": "assets/cars/4378/02.webp",
+      "bytes": 79382
+    },
+    {
+      "path": "assets/cars/4378/03.webp",
+      "bytes": 78388
+    },
+    {
+      "path": "assets/cars/4378/04.webp",
+      "bytes": 106864
+    },
+    {
+      "path": "assets/cars/4378/05.webp",
+      "bytes": 66684
+    },
+    {
+      "path": "assets/cars/4378/06.webp",
+      "bytes": 45098
+    },
+    {
+      "path": "assets/cars/4378/07.webp",
+      "bytes": 51698
+    },
+    {
+      "path": "assets/cars/4378/08.webp",
+      "bytes": 65036
+    },
+    {
+      "path": "assets/cars/4378/09.webp",
+      "bytes": 116364
+    },
+    {
+      "path": "assets/cars/4378/10.webp",
+      "bytes": 95386
+    },
+    {
+      "path": "assets/cars/4378/11.webp",
+      "bytes": 98018
+    },
+    {
+      "path": "assets/cars/4378/12.webp",
+      "bytes": 92926
+    },
+    {
+      "path": "assets/cars/4378/13.webp",
+      "bytes": 95474
+    },
+    {
+      "path": "assets/cars/4378/14.webp",
+      "bytes": 111688
+    },
+    {
+      "path": "assets/cars/4378/15.webp",
+      "bytes": 69588
+    },
+    {
+      "path": "assets/cars/4378/16.webp",
+      "bytes": 69164
+    },
+    {
+      "path": "assets/cars/4378/17.webp",
+      "bytes": 34010
+    },
+    {
+      "path": "assets/cars/4378/18.webp",
+      "bytes": 61810
+    },
+    {
+      "path": "assets/cars/4378/19.webp",
+      "bytes": 57106
+    },
+    {
+      "path": "assets/video/kling-door/01.webp",
+      "bytes": 31340
+    },
+    {
+      "path": "assets/video/kling-door/02.webp",
+      "bytes": 31268
+    },
+    {
+      "path": "assets/video/kling-door/03.webp",
+      "bytes": 31108
+    },
+    {
+      "path": "assets/video/kling-door/04.webp",
+      "bytes": 31216
+    },
+    {
+      "path": "assets/video/kling-door/05.webp",
+      "bytes": 31034
+    },
+    {
+      "path": "assets/video/kling-door/06.webp",
+      "bytes": 31382
+    },
+    {
+      "path": "assets/video/kling-door/07.webp",
+      "bytes": 31248
+    },
+    {
+      "path": "assets/video/kling-door/08.webp",
+      "bytes": 31184
+    },
+    {
+      "path": "assets/video/kling-door/09.webp",
+      "bytes": 31300
+    },
+    {
+      "path": "assets/video/kling-door/10.webp",
+      "bytes": 30498
+    },
+    {
+      "path": "assets/video/kling-door/11.webp",
+      "bytes": 30276
+    },
+    {
+      "path": "assets/video/kling-door/12.webp",
+      "bytes": 30074
+    },
+    {
+      "path": "assets/video/kling-door/13.webp",
+      "bytes": 30004
+    },
+    {
+      "path": "assets/video/kling-door/14.webp",
+      "bytes": 30038
+    },
+    {
+      "path": "assets/video/kling-door/15.webp",
+      "bytes": 29718
+    },
+    {
+      "path": "assets/video/kling-door/16.webp",
+      "bytes": 29540
+    },
+    {
+      "path": "assets/video/kling-door/17.webp",
+      "bytes": 29730
+    },
+    {
+      "path": "assets/video/kling-door/18.webp",
+      "bytes": 29040
+    },
+    {
+      "path": "assets/video/kling-door/19.webp",
+      "bytes": 28826
+    },
+    {
+      "path": "assets/video/kling-door/20.webp",
+      "bytes": 28774
+    },
+    {
+      "path": "assets/video/kling-door/21.webp",
+      "bytes": 28924
+    },
+    {
+      "path": "assets/video/kling-door/22.webp",
+      "bytes": 29224
+    },
+    {
+      "path": "assets/video/kling-door/23.webp",
+      "bytes": 28782
+    },
+    {
+      "path": "assets/video/kling-door/24.webp",
+      "bytes": 28668
+    },
+    {
+      "path": "assets/video/kling-door/25.webp",
+      "bytes": 28792
+    },
+    {
+      "path": "research/500e-transit.txt",
+      "bytes": 111
+    },
+    {
+      "path": "research/additional-albums.json",
+      "bytes": 105715
+    },
+    {
+      "path": "research/additional-offers.json",
+      "bytes": 29549
+    },
+    {
+      "path": "research/album-audit.json",
+      "bytes": 773815
+    },
+    {
+      "path": "research/album-check-2026-11-22.json",
+      "bytes": 77547
+    },
+    {
+      "path": "research/album-pages.json",
+      "bytes": 562408
+    },
+    {
+      "path": "research/announcements.json",
+      "bytes": 298653
+    },
+    {
+      "path": "research/archive-manifest.json",
+      "bytes": 154264
+    },
+    {
+      "path": "research/availability-2026-11-22.json",
+      "bytes": 178826
+    },
+    {
+      "path": "research/availability-list.json",
+      "bytes": 13314
+    },
+    {
+      "path": "research/bmw-f90-source-structure.json",
+      "bytes": 95093
+    },
+    {
+      "path": "research/channel-list.jpg",
+      "bytes": 303278
+    },
+    {
+      "path": "research/cleanup-2026-11-22.json",
+      "bytes": 2466
+    },
+    {
+      "path": "research/cleanup-2026-11-23.json",
+      "bytes": 7746
+    },
+    {
+      "path": "research/cleanup-current.json",
+      "bytes": 2333
+    },
+    {
+      "path": "research/cleanup-totals-2026-11-23.json",
+      "bytes": 105
+    },
+    {
+      "path": "research/current-list.json",
+      "bytes": 13240
+    },
+    {
+      "path": "research/CURRENT-SOURCE-NOTES.md",
+      "bytes": 8538
+    },
+    {
+      "path": "research/current-status-audit.json",
+      "bytes": 65495
+    },
+    {
+      "path": "research/design-contract.md",
+      "bytes": 1481
+    },
+    {
+      "path": "research/design-evidence.json",
+      "bytes": 3856
+    },
+    {
+      "path": "research/final-checks.json",
+      "bytes": 367
+    },
+    {
+      "path": "research/font-source.css",
+      "bytes": 872
+    },
+    {
+      "path": "research/fresh-offers-2026-11-22.json",
+      "bytes": 7105
+    },
+    {
+      "path": "research/gallery-conversion-2026-11-22.json",
+      "bytes": 7360
+    },
+    {
+      "path": "research/instagram-profile.jpg",
+      "bytes": 73833
+    },
+    {
+      "path": "research/instagram.json",
+      "bytes": 2516
+    },
+    {
+      "path": "research/latest-offers.json",
+      "bytes": 34399
+    },
+    {
+      "path": "research/missing-photos.json",
+      "bytes": 22396
+    },
+    {
+      "path": "research/model-archive-inventory-2026-11-23.json",
+      "bytes": 3106
+    },
+    {
+      "path": "research/new-car-media.json",
+      "bytes": 26683
+    },
+    {
+      "path": "research/new-media.json",
+      "bytes": 5537
+    },
+    {
+      "path": "research/photo-chain-2026-11-22.json",
+      "bytes": 683
+    },
+    {
+      "path": "research/photo-manifest.json",
+      "bytes": 282748
+    },
+    {
+      "path": "research/photo-validation.json",
+      "bytes": 105843
+    },
+    {
+      "path": "research/pin-current.json",
+      "bytes": 2301
+    },
+    {
+      "path": "research/pin-verification.json",
+      "bytes": 2512
+    },
+    {
+      "path": "research/porsche-992-structure.json",
+      "bytes": 12789
+    },
+    {
+      "path": "research/qa-2026-11-23.json",
+      "bytes": 16341
+    },
+    {
+      "path": "research/qa-final-layout-2026-11-23.json",
+      "bytes": 25691
+    },
+    {
+      "path": "research/qa-final-ui-2026-11-23.json",
+      "bytes": 881
+    },
+    {
+      "path": "research/qa-functional-2026-11-22.json",
+      "bytes": 881
+    },
+    {
+      "path": "research/qa-layout-2026-11-22.json",
+      "bytes": 23237
+    },
+    {
+      "path": "research/QA-NOTES-2026-11-22.md",
+      "bytes": 5194
+    },
+    {
+      "path": "research/quality-audit.json",
+      "bytes": 1603
+    },
+    {
+      "path": "research/redesign-checks.json",
+      "bytes": 1185
+    },
+    {
+      "path": "research/refresh-decisions.json",
+      "bytes": 1166
+    },
+    {
+      "path": "research/review-decisions.json",
+      "bytes": 6533
+    },
+    {
+      "path": "research/scene-archive-manifest.json",
+      "bytes": 638
+    },
+    {
+      "path": "research/SCENE-SOURCES-2026-11-23.md",
+      "bytes": 5983
+    },
+    {
+      "path": "research/services-posts.json",
+      "bytes": 72941
+    },
+    {
+      "path": "research/size-final-2026-11-23.json",
+      "bytes": 441
+    },
+    {
+      "path": "research/sls-source-structure.json",
+      "bytes": 12148
+    },
+    {
+      "path": "research/sources.md",
+      "bytes": 3443
+    },
+    {
+      "path": "research/start-stop-2026-11-22.json",
+      "bytes": 77
+    },
+    {
+      "path": "research/storage-2026-11-22.json",
+      "bytes": 1420
+    },
+    {
+      "path": "research/storage-current.json",
+      "bytes": 675
+    },
+    {
+      "path": "research/storage-source.html",
+      "bytes": 7406
+    },
+    {
+      "path": "research/three-months.json",
+      "bytes": 619933
+    },
+    {
+      "path": "research/visual-update-2026-11-23.md",
+      "bytes": 978
+    },
+    {
+      "path": "research/w223-optimization.json",
+      "bytes": 49
+    },
+    {
+      "path": "research/w223-source-structure.json",
+      "bytes": 485509
+    },
+    {
+      "path": "research/website-desktop.jpg",
+      "bytes": 141258
+    },
+    {
+      "path": "research/website.json",
+      "bytes": 8710
+    },
+    {
+      "path": "research/yandex-current.json",
+      "bytes": 42088
+    },
+    {
+      "path": "research/youtube-current.json",
+      "bytes": 1083
+    },
+    {
+      "path": "research/final-mobile/interactions.json",
+      "bytes": 763
+    },
+    {
+      "path": "research/header-reveal/checks.json",
+      "bytes": 1748
+    },
+    {
+      "path": "research/home-title/checks.json",
+      "bytes": 856
+    },
+    {
+      "path": "research/mini-brand/catalog-links.json",
+      "bytes": 1766
+    },
+    {
+      "path": "research/mini-brand/checks.json",
+      "bytes": 1823
+    },
+    {
+      "path": "research/mini-brand/reference-car.png",
+      "bytes": 725040
+    },
+    {
+      "path": "research/mini-brand/reference-cards.png",
+      "bytes": 1017479
+    },
+    {
+      "path": "research/mini-brand/reference-catalog.png",
+      "bytes": 447145
+    },
+    {
+      "path": "research/mini-brand/reference-contacts.png",
+      "bytes": 350224
+    },
+    {
+      "path": "research/mini-brand/reference-home.png",
+      "bytes": 879098
+    },
+    {
+      "path": "research/mini-brand/reference-rules.json",
+      "bytes": 17788
+    },
+    {
+      "path": "research/mini-brand/reference-service.png",
+      "bytes": 475834
+    },
+    {
+      "path": "research/mini-brand/reference.json",
+      "bytes": 34218
+    },
+    {
+      "path": "research/mini-cards-actions/checks.json",
+      "bytes": 1830
+    },
+    {
+      "path": "research/qa-2026-11-25/classic-sequence.jpg",
+      "bytes": 40998
+    },
+    {
+      "path": "research/qa-2026-11-25/cleanup.json",
+      "bytes": 29618
+    },
+    {
+      "path": "research/qa-2026-11-25/detailing-sequence.jpg",
+      "bytes": 32542
+    },
+    {
+      "path": "research/qa-2026-11-25/final-check.json",
+      "bytes": 301
+    },
+    {
+      "path": "research/qa-2026-11-25/hero-sequence.jpg",
+      "bytes": 34182
+    },
+    {
+      "path": "research/qa-2026-11-25/import-sequence.jpg",
+      "bytes": 33361
+    },
+    {
+      "path": "research/qa-2026-11-25/interactions.json",
+      "bytes": 545
+    },
+    {
+      "path": "research/qa-2026-11-25/layout.json",
+      "bytes": 34394
+    },
+    {
+      "path": "research/qa-2026-11-25/motion.json",
+      "bytes": 1681
+    },
+    {
+      "path": "research/qa-2026-11-25/parts-sequence.jpg",
+      "bytes": 24233
+    },
+    {
+      "path": "research/qa-2026-11-25/sale-sequence.jpg",
+      "bytes": 31116
+    },
+    {
+      "path": "research/qa-2026-11-25/selection-sequence.jpg",
+      "bytes": 27772
+    },
+    {
+      "path": "research/qa-2026-11-25/size-before-cleanup.json",
+      "bytes": 102
+    },
+    {
+      "path": "research/qa-2026-11-25/ui.json",
+      "bytes": 880
+    },
+    {
+      "path": "research/qa-arrival/cleanup.json",
+      "bytes": 46
+    },
+    {
+      "path": "research/qa-arrival/continuous-recording-frames.jpg",
+      "bytes": 61523
+    },
+    {
+      "path": "research/qa-arrival/hero-bounds.json",
+      "bytes": 877
+    },
+    {
+      "path": "research/qa-arrival/hero-cycles.json",
+      "bytes": 562907
+    },
+    {
+      "path": "research/qa-arrival/hero-start-stop.jpg",
+      "bytes": 109153
+    },
+    {
+      "path": "research/qa-arrival/layout.json",
+      "bytes": 34394
+    },
+    {
+      "path": "research/qa-arrival/lifecycle.json",
+      "bytes": 221
+    },
+    {
+      "path": "research/qa-arrival/RESULT.md",
+      "bytes": 8081
+    },
+    {
+      "path": "research/qa-arrival/six-directions.jpg",
+      "bytes": 85742
+    },
+    {
+      "path": "research/qa-arrival/sizes.json",
+      "bytes": 70
+    },
+    {
+      "path": "research/qa-arrival/ui.json",
+      "bytes": 880
+    },
+    {
+      "path": "research/qa-assets-v2/classic-comparison.jpg",
+      "bytes": 47961
+    },
+    {
+      "path": "research/qa-assets-v2/classic-sequence.jpg",
+      "bytes": 45406
+    },
+    {
+      "path": "research/qa-assets-v2/detailing-comparison.jpg",
+      "bytes": 32820
+    },
+    {
+      "path": "research/qa-assets-v2/detailing-sequence.jpg",
+      "bytes": 25882
+    },
+    {
+      "path": "research/qa-assets-v2/hero-comparison.jpg",
+      "bytes": 85858
+    },
+    {
+      "path": "research/qa-assets-v2/hero-sequence.jpg",
+      "bytes": 73679
+    },
+    {
+      "path": "research/qa-assets-v2/layout.json",
+      "bytes": 34457
+    },
+    {
+      "path": "research/qa-assets-v2/motion.json",
+      "bytes": 1126
+    },
+    {
+      "path": "research/qa-assets-v2/parts-comparison.jpg",
+      "bytes": 25647
+    },
+    {
+      "path": "research/qa-assets-v2/parts-sequence.jpg",
+      "bytes": 20731
+    },
+    {
+      "path": "research/qa-assets-v2/RESULT.md",
+      "bytes": 4741
+    },
+    {
+      "path": "research/qa-assets-v2/sale-comparison.jpg",
+      "bytes": 34403
+    },
+    {
+      "path": "research/qa-assets-v2/sale-sequence.jpg",
+      "bytes": 27081
+    },
+    {
+      "path": "research/qa-assets-v2/ui.json",
+      "bytes": 880
+    },
+    {
+      "path": "research/qa-balance/layout.json",
+      "bytes": 34457
+    },
+    {
+      "path": "research/qa-balance/RESULT.md",
+      "bytes": 3873
+    },
+    {
+      "path": "research/qa-balance/six-directions.jpg",
+      "bytes": 80646
+    },
+    {
+      "path": "research/qa-balance/ui.json",
+      "bytes": 880
+    },
+    {
+      "path": "research/qa-continuous/cleanup.json",
+      "bytes": 44
+    },
+    {
+      "path": "research/qa-continuous/hero-bounds.json",
+      "bytes": 887
+    },
+    {
+      "path": "research/qa-continuous/hero-cycles.json",
+      "bytes": 753767
+    },
+    {
+      "path": "research/qa-continuous/layout.json",
+      "bytes": 5439
+    },
+    {
+      "path": "research/qa-continuous/recording-frames.jpg",
+      "bytes": 60028
+    },
+    {
+      "path": "research/qa-continuous/RESULT.md",
+      "bytes": 3999
+    },
+    {
+      "path": "research/qa-final-v4/classic-sequence.jpg",
+      "bytes": 46063
+    },
+    {
+      "path": "research/qa-final-v4/cleanup.json",
+      "bytes": 25749
+    },
+    {
+      "path": "research/qa-final-v4/detailing-comparison.jpg",
+      "bytes": 30224
+    },
+    {
+      "path": "research/qa-final-v4/detailing-sequence.jpg",
+      "bytes": 23267
+    },
+    {
+      "path": "research/qa-final-v4/hero-comparison.jpg",
+      "bytes": 93697
+    },
+    {
+      "path": "research/qa-final-v4/hero-sequence.jpg",
+      "bytes": 81551
+    },
+    {
+      "path": "research/qa-final-v4/import-comparison.jpg",
+      "bytes": 49921
+    },
+    {
+      "path": "research/qa-final-v4/interaction.json",
+      "bytes": 234
+    },
+    {
+      "path": "research/qa-final-v4/layout.json",
+      "bytes": 34457
+    },
+    {
+      "path": "research/qa-final-v4/motion-import.json",
+      "bytes": 252
+    },
+    {
+      "path": "research/qa-final-v4/motion.json",
+      "bytes": 1678
+    },
+    {
+      "path": "research/qa-final-v4/parts-comparison.jpg",
+      "bytes": 24570
+    },
+    {
+      "path": "research/qa-final-v4/parts-sequence.jpg",
+      "bytes": 21579
+    },
+    {
+      "path": "research/qa-final-v4/RESULT.md",
+      "bytes": 6851
+    },
+    {
+      "path": "research/qa-final-v4/sale-comparison.jpg",
+      "bytes": 36250
+    },
+    {
+      "path": "research/qa-final-v4/sale-sequence.jpg",
+      "bytes": 28068
+    },
+    {
+      "path": "research/qa-final-v4/selection-sequence.jpg",
+      "bytes": 33156
+    },
+    {
+      "path": "research/qa-final-v4/ui.json",
+      "bytes": 880
+    },
+    {
+      "path": "research/qa-fit/cleanup.json",
+      "bytes": 45
+    },
+    {
+      "path": "research/qa-fit/hero-bounds.json",
+      "bytes": 877
+    },
+    {
+      "path": "research/qa-fit/hero-extremes.jpg",
+      "bytes": 148261
+    },
+    {
+      "path": "research/qa-fit/layout.json",
+      "bytes": 34394
+    },
+    {
+      "path": "research/qa-fit/RESULT.md",
+      "bytes": 6303
+    },
+    {
+      "path": "research/qa-fit/six-directions.jpg",
+      "bytes": 81806
+    },
+    {
+      "path": "research/qa-fit/ui.json",
+      "bytes": 880
+    },
+    {
+      "path": "research/qa-mini/bottom-space.json",
+      "bytes": 1526
+    },
+    {
+      "path": "research/qa-mini/checks.json",
+      "bytes": 5540
+    },
+    {
+      "path": "research/qa-mini/cleanup.json",
+      "bytes": 49
+    },
+    {
+      "path": "research/qa-mini/motion.json",
+      "bytes": 64
+    },
+    {
+      "path": "research/qa-mini/RESULT.md",
+      "bytes": 7773
+    },
+    {
+      "path": "research/qa-mini/slow-checks.json",
+      "bytes": 1876
+    },
+    {
+      "path": "research/qa-mini/transition-frames.jpg",
+      "bytes": 265551
+    },
+    {
+      "path": "research/qa-mini/ui.json",
+      "bytes": 251
+    },
+    {
+      "path": "research/qa-once/checks.json",
+      "bytes": 1409
+    },
+    {
+      "path": "research/qa-once/RESULT.md",
+      "bytes": 1709
+    },
+    {
+      "path": "research/qa-pause/checks.json",
+      "bytes": 1510
+    },
+    {
+      "path": "research/qa-pause/layout.json",
+      "bytes": 5439
+    },
+    {
+      "path": "research/qa-pause/RESULT.md",
+      "bytes": 2924
+    },
+    {
+      "path": "research/qa-precision/cleanup.json",
+      "bytes": 46
+    },
+    {
+      "path": "research/qa-precision/deck-check.json",
+      "bytes": 81
+    },
+    {
+      "path": "research/qa-precision/hero-bounds.json",
+      "bytes": 876
+    },
+    {
+      "path": "research/qa-precision/hero-cycles.json",
+      "bytes": 687658
+    },
+    {
+      "path": "research/qa-precision/layout.json",
+      "bytes": 34394
+    },
+    {
+      "path": "research/qa-precision/lifecycle.json",
+      "bytes": 238
+    },
+    {
+      "path": "research/qa-precision/phases.json",
+      "bytes": 1380
+    },
+    {
+      "path": "research/qa-precision/porsche-stops.jpg",
+      "bytes": 115311
+    },
+    {
+      "path": "research/qa-precision/recording-frames.jpg",
+      "bytes": 70943
+    },
+    {
+      "path": "research/qa-precision/RESULT.md",
+      "bytes": 7666
+    },
+    {
+      "path": "research/qa-precision/six-directions.jpg",
+      "bytes": 83578
+    },
+    {
+      "path": "research/qa-precision/ui.json",
+      "bytes": 880
+    },
+    {
+      "path": "research/qa-style-2026-11-25/hero-comparison.jpg",
+      "bytes": 62021
+    },
+    {
+      "path": "research/qa-style-2026-11-25/import-comparison.jpg",
+      "bytes": 43603
+    },
+    {
+      "path": "research/qa-style-2026-11-25/layout.json",
+      "bytes": 34394
+    },
+    {
+      "path": "research/qa-style-2026-11-25/RESULT.md",
+      "bytes": 5188
+    },
+    {
+      "path": "research/qa-style-2026-11-25/ui.json",
+      "bytes": 880
+    },
+    {
+      "path": "research/restored-v1/comparison.json",
+      "bytes": 481
+    },
+    {
+      "path": "research/restored-v1/local-app.png",
+      "bytes": 681505
+    },
+    {
+      "path": "research/restored-v1/local-mobile.png",
+      "bytes": 223637
+    },
+    {
+      "path": "research/restored-v1/local-site.png",
+      "bytes": 914226
+    },
+    {
+      "path": "research/restored-v1/manifest.json",
+      "bytes": 150003
+    },
+    {
+      "path": "research/restored-v1/published-app.png",
+      "bytes": 681595
+    },
+    {
+      "path": "research/restored-v1/published-mobile.png",
+      "bytes": 223637
+    },
+    {
+      "path": "research/restored-v1/published-site.png",
+      "bytes": 914231
+    },
+    {
+      "path": "research/screenshots/final-scenes-sheet.jpg",
+      "bytes": 56025
+    },
+    {
+      "path": "research/site-theme/checks.json",
+      "bytes": 3332
+    },
+    {
+      "path": "research/stage1/checks.json",
+      "bytes": 187
+    },
+    {
+      "path": "research/stage3/checks.json",
+      "bytes": 722
+    },
+    {
+      "path": "research/stage3/lifecycle.json",
+      "bytes": 761
+    },
+    {
+      "path": "research/update-2026-11-25/TASK.html",
+      "bytes": 16842
+    },
+    {
+      "path": "research/update-2026-11-25/TASK.md",
+      "bytes": 14184
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/manifest.json",
+      "bytes": 1611
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/PREVIEW.html",
+      "bytes": 3015
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/PROMPTS.json",
+      "bytes": 3061
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/README.md",
+      "bytes": 746
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/TASK.md",
+      "bytes": 15101
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/commission-covered-car.png",
+      "bytes": 1089291
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/detail-microfiber.png",
+      "bytes": 1293844
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/detail-pad-fiber.png",
+      "bytes": 1574744
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/detail-pad-smooth.png",
+      "bytes": 920717
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/detail-pad-waffle.png",
+      "bytes": 1447946
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/detail-polisher.png",
+      "bytes": 1014499
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/detail-sprayer.png",
+      "bytes": 1085164
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/part-battery.png",
+      "bytes": 1450595
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/part-brake.png",
+      "bytes": 1442377
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/part-piston.png",
+      "bytes": 1246628
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/part-spring.png",
+      "bytes": 1142674
+    },
+    {
+      "path": "research/final-v4/tsymbalov-final-v4/assets/part-wheel.png",
+      "bytes": 1793847
+    },
+    {
+      "path": "research/update-2026-11-25/references/01-wheel.png",
+      "bytes": 2558358
+    },
+    {
+      "path": "research/update-2026-11-25/references/02-brake-disc-caliper.png",
+      "bytes": 1402616
+    },
+    {
+      "path": "research/update-2026-11-25/references/03-piston-rod.png",
+      "bytes": 374635
+    },
+    {
+      "path": "research/update-2026-11-25/references/04-battery.png",
+      "bytes": 248503
+    },
+    {
+      "path": "research/update-2026-11-25/references/05-spring.jpg",
+      "bytes": 264872
+    },
+    {
+      "path": "research/update-2026-11-25/references/06-detailing.png",
+      "bytes": 1378349
+    },
+    {
+      "path": "research/update-2026-11-25/references/07-parking-bmw.png",
+      "bytes": 1747919
+    },
+    {
+      "path": "research/update-2026-11-25/references/08-parking-mercedes-main.png",
+      "bytes": 1895750
+    },
+    {
+      "path": "research/update-2026-11-25/references/09-parking-aisle.png",
+      "bytes": 2057769
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/manifest.json",
+      "bytes": 2240
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/PREVIEW.html",
+      "bytes": 3901
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/PROMPTS.json",
+      "bytes": 6599
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/README.md",
+      "bytes": 1510
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/TASK.md",
+      "bytes": 12335
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/commission-covered-car.png",
+      "bytes": 1392613
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/detail-microfiber.png",
+      "bytes": 2699017
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/detail-pads.png",
+      "bytes": 2772247
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/detail-polisher.png",
+      "bytes": 1267458
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/detail-sprayer.png",
+      "bytes": 1406806
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/part-battery.png",
+      "bytes": 1918141
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/part-brake.png",
+      "bytes": 2172775
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/part-piston.png",
+      "bytes": 947877
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/part-spring.png",
+      "bytes": 1517652
+    },
+    {
+      "path": "research/visual-assets-v2/tsymbalov-visual-assets-v2/assets/part-wheel.png",
+      "bytes": 2160462
+    }
+  ]
+}
